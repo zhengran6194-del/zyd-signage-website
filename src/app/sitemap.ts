@@ -75,7 +75,7 @@ const lastModifiedByRoute: Record<string, string> = {
   "/products/custom-halo-lit-letters": "2026-10-29",
   "/products/custom-landscape-furniture": "2026-10-29",
   "/products/custom-led-neon-sign": "2026-10-29",
-  "/products/medical-care-signage": "2026-10-29",
+  "/products/medical-care-signage": "2026-11-27",
   "/products/metal-acrylic-logo-sign": "2026-11-27",
   "/products/outdoor-pylon-monument-sign": "2026-11-06",
   "/products/ultra-slim-led-light-box": "2026-10-29",

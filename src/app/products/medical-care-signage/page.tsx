@@ -61,6 +61,9 @@ export default function MedicalSignagePage() {
                 </Link>
                 <WhatsAppCta label="Check Feasibility" message="Hi Aaron, can you check feasibility for a medical care signage system?" brief={{ product: 'a medical care signage system', items: ['Floor/department plans', 'Sign types, dimensions and quantities', 'Artwork, finish and accessibility notes', 'Mounting/site photos and ship-to country'] }} />
               </div>
+              <p className="mt-5 text-sm text-slate-300">
+                MOQ 1 set <span className="px-2 text-blue-400">·</span> Typical production 7–15 days after artwork and specifications are confirmed
+              </p>
             </div>
             <div className="reveal visible relative">
               <div className="absolute -inset-4 bg-blue-500/20 blur-3xl rounded-full"></div>
