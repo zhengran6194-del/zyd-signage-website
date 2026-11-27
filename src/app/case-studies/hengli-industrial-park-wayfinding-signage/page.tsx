@@ -224,7 +224,7 @@ export default function HengliIndustrialParkCaseStudy() {
     url: CASE_STUDY_URL,
     mainEntityOfPage: CASE_STUDY_URL,
     author: { '@type': 'Person', name: 'Aaron' },
-    dateModified: '2026-09-29',
+    dateModified: '2026-10-26',
     image: Object.values(IMAGES).map((image) => `https://www.zydsign.com${image.src}`),
     articleSection: 'Case Studies',
     about: {
