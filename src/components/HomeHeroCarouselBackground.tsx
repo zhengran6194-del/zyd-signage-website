@@ -15,6 +15,7 @@ const slides = [
 export default function HomeHeroCarouselBackground() {
   const [activeSlide, setActiveSlide] = useState(0);
   const [paused, setPaused] = useState(false);
+  const renderedSlideIndexes = [activeSlide, (activeSlide + 1) % slides.length];
 
   useEffect(() => {
     if (paused || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
@@ -58,18 +59,28 @@ export default function HomeHeroCarouselBackground() {
   return (
     <>
       <div className="absolute inset-0 -z-20" aria-hidden="true">
-        {slides.map((slide, index) => (
-          <Image
-            key={slide.src}
-            src={slide.src}
-            alt=""
-            fill
-            priority={index === 0}
-            fetchPriority={index === 0 ? 'high' : 'auto'}
-            sizes="100vw"
-            className={`object-cover object-center transition-opacity duration-1000 ease-in-out motion-reduce:transition-none ${index === activeSlide ? 'opacity-100' : 'opacity-0'}`}
-          />
-        ))}
+        {renderedSlideIndexes.map((slideIndex, position) => {
+          const slide = slides[slideIndex];
+          const isActive = position === 0;
+          const loadProps = activeSlide === 0 && isActive
+            ? { preload: true as const }
+            : {
+                loading: isActive ? 'eager' as const : 'lazy' as const,
+                ...(isActive ? { fetchPriority: 'high' as const } : {}),
+              };
+
+          return (
+            <Image
+              key={slide.src}
+              src={slide.src}
+              alt=""
+              fill
+              {...loadProps}
+              sizes="100vw"
+              className={`object-cover object-center transition-opacity duration-1000 ease-in-out motion-reduce:transition-none ${isActive ? 'opacity-100' : 'opacity-0'}`}
+            />
+          );
+        })}
       </div>
       <div
         className="pointer-events-none absolute inset-y-0 z-10 flex w-full items-center justify-between px-4 sm:px-7 lg:px-10"
