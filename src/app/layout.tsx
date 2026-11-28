@@ -7,6 +7,7 @@ import Footer from "@/components/Footer";
 import InternalTestNotice from "@/components/InternalTestNotice";
 import JsonLd from "@/components/JsonLd";
 import DocumentShell from "@/components/DocumentShell";
+import ContactIntentTracker from "@/components/ContactIntentTracker";
 import { buildPageMetadata, homePageLanguages, siteConfig } from "@/config/site";
 
 // Self-hosted at build time, so no external stylesheet blocks first paint.
@@ -163,6 +164,7 @@ export default function RootLayout({
         Skip to main content
       </a>
       <InternalTestNotice />
+      <ContactIntentTracker />
       <Header />
       {/* Keyboard entry point for the skip link. tabIndex={-1} lets focus land
           here while keeping the wrapper out of the sequential tab order. */}

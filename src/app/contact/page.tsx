@@ -13,6 +13,7 @@ import InquiryNextSteps from '@/components/InquiryNextSteps';
 import Link from 'next/link';
 import JsonLd from '@/components/JsonLd';
 import ProductInterestField, { productInterests, ProductInterestSelect } from '@/components/ProductInterestField';
+import { pushContactIntent } from '@/lib/contact-intent';
 
 /**
  * Page-level structured data. The contact page described itself only through
@@ -102,6 +103,9 @@ export default function ContactPage() {
     const validated = validateForm();
     if (!validated) return;
 
+    const selectedProduct = String(inquiryFormRef.current ? new FormData(inquiryFormRef.current).get('productInterest') ?? '' : '');
+    pushContactIntent('form_start', selectedProduct);
+
     setIsSubmitting(true);
     setLeadReceived(false);
     setSubmitMessageType('success');
@@ -136,6 +140,8 @@ export default function ContactPage() {
     const validated = validateForm();
     if (!validated) return;
 
+    pushContactIntent('email');
+
     const { fullName, email, company, details } = validated;
     const subject = 'Project Inquiry from ZYD Website';
     const body = `Name: ${fullName}\nEmail: ${email || 'N/A'}\nCompany: ${company || 'N/A'}\nDetails: ${details}`;
@@ -144,11 +150,13 @@ export default function ContactPage() {
   };
 
   const handleDirectWhatsApp = () => {
+    pushContactIntent('whatsapp');
     const url = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent("Hi Aaron, I would like to chat about a signage project.")}`;
     window.open(url, '_blank');
   };
 
   const handleFactoryLocation = () => {
+    pushContactIntent('whatsapp');
     const message = "Hi Aaron, I would like to discuss a signage project and learn more about your factory.";
     const url = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(message)}`;
     window.open(url, '_blank');
