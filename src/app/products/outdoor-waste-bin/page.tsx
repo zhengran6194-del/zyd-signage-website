@@ -32,6 +32,35 @@ const faqJsonLd = {
   })),
 };
 
+// Add future catalogue sheets here after placing the image in public/assets/images/waste-bin/catalog/.
+const wasteBinCatalogPages = [
+  {
+    src: '/assets/images/waste-bin/catalog/waste-bin-models-t0001-t0009.jpg',
+    alt: 'Outdoor waste bin catalogue sheet showing models ZYD-T0001 to ZYD-T0009',
+    label: 'Models T0001–T0009',
+  },
+  {
+    src: '/assets/images/waste-bin/catalog/waste-bin-models-t0010-t0018.jpg',
+    alt: 'Outdoor waste bin catalogue sheet showing models ZYD-T0010 to ZYD-T0018',
+    label: 'Models T0010–T0018',
+  },
+  {
+    src: '/assets/images/waste-bin/catalog/waste-bin-models-t0019-t0025.jpg',
+    alt: 'Outdoor waste bin catalogue sheet showing models ZYD-T0019 to ZYD-T0025',
+    label: 'Models T0019–T0025',
+  },
+  {
+    src: '/assets/images/waste-bin/catalog/waste-bin-models-t0026-t0027.jpg',
+    alt: 'Outdoor waste bin catalogue sheet showing models ZYD-T0026 and ZYD-T0027 in multiple views',
+    label: 'Models T0026–T0027',
+  },
+  {
+    src: '/assets/images/waste-bin/catalog/waste-bin-model-t0028.jpg',
+    alt: 'Outdoor waste bin catalogue sheet showing multiple views of model ZYD-T0028',
+    label: 'Model T0028',
+  },
+];
+
 export default function OutdoorWasteBinPage() {
   return (
     <>
@@ -62,7 +91,32 @@ export default function OutdoorWasteBinPage() {
           </div>
         </section>
 
-        {/* 2. Direct answer */}
+        {/* 2. Product range catalogue pages, converted from the supplied PDF into web images */}
+        <section className="section bg-white">
+          <div className="container">
+            <div className="mx-auto mb-10 max-w-3xl text-center">
+              <p className="eyebrow mb-3 font-black uppercase tracking-[0.24em] text-blue-700">Outdoor waste bin range</p>
+              <h2 className="mb-4 text-3xl font-black uppercase tracking-tight text-slate-900 lg:text-4xl">Explore 28 custom bin models</h2>
+              <p className="leading-relaxed text-slate-600">Browse catalogue sheets for models ZYD-T0001 to ZYD-T0028. Select a sheet to open a larger image, then share the model number, quantity, finish direction and destination for a project quotation.</p>
+            </div>
+            <div className="grid grid-cols-1 gap-6 md:grid-cols-2 xl:grid-cols-3">
+              {wasteBinCatalogPages.map((page) => (
+                <figure key={page.src} className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50 shadow-sm">
+                  <a href={page.src} target="_blank" rel="noreferrer" aria-label={`Open full-size catalogue image: ${page.label}`} className="block focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
+                    <Image src={page.src} alt={page.alt} width={1061} height={1500} sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw" className="h-auto w-full transition-opacity hover:opacity-95" />
+                  </a>
+                  <figcaption className="flex items-center justify-between gap-3 px-5 py-4 text-sm font-bold text-slate-900">
+                    <span>{page.label}</span>
+                    <span className="text-xs font-semibold text-blue-700">Open full image ↗</span>
+                  </figcaption>
+                </figure>
+              ))}
+            </div>
+            <p className="mx-auto mt-8 max-w-3xl text-center text-sm leading-relaxed text-slate-500">Need another size, opening style, material or colour? These catalogue models can be discussed alongside project-specific dimensions, collection needs and site conditions.</p>
+          </div>
+        </section>
+
+        {/* 3. Direct answer */}
         <section className="section bg-slate-100">
           <div className="container max-w-6xl">
             <div className="bg-slate-950 text-white rounded-[3rem] p-10 lg:p-14 relative overflow-hidden">
@@ -75,7 +129,7 @@ export default function OutdoorWasteBinPage() {
           </div>
         </section>
 
-        {/* 3. Buyer-question sections */}
+        {/* 4. Buyer-question sections */}
         <section className="section bg-slate-100 pt-0">
           <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
@@ -120,7 +174,7 @@ export default function OutdoorWasteBinPage() {
           </div>
         </section>
 
-        {/* 4. Specification selection guide */}
+        {/* 5. Specification selection guide */}
         <section className="section bg-slate-100 pt-0">
           <div className="container">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-14">
@@ -175,7 +229,7 @@ export default function OutdoorWasteBinPage() {
           </div>
         </section>
 
-        {/* 5. Related reading */}
+        {/* 6. Related reading */}
         <section className="section bg-white pt-0">
           <div className="container max-w-4xl">
             <div className="eyebrow text-blue-600 font-black tracking-widest uppercase mb-4 text-xs">Related Reading</div>
@@ -193,7 +247,7 @@ export default function OutdoorWasteBinPage() {
           </div>
         </section>
 
-        {/* 6. FAQ */}
+        {/* 7. FAQ */}
         <section className="section bg-slate-100 pt-0">
           <div className="container max-w-5xl">
             <h2 className="text-3xl font-black text-slate-900 mb-10 uppercase tracking-tight">Frequently asked questions</h2>
@@ -208,7 +262,7 @@ export default function OutdoorWasteBinPage() {
           </div>
         </section>
 
-        {/* 7. CTA */}
+        {/* 8. CTA */}
         <section className="bg-slate-50 py-20">
           <div className="container text-center">
             <h2 className="text-3xl font-black uppercase tracking-tight text-slate-900 mb-4">Planning a waste and recycling package?</h2>

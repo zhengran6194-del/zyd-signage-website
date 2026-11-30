@@ -3,7 +3,7 @@ import { buildPageMetadata, ogImages } from "@/config/site";
 import ProductJsonLd from "@/components/ProductJsonLd";
 
 const name = "Custom Outdoor Waste Bins for Public Spaces";
-const description = "Custom outdoor waste bins for hospitality, commercial, and public-space projects, with project-specific appearance and logo coordination.";
+const description = "Explore 28 custom outdoor waste bin models for hospitality, commercial, and public spaces. Compare catalogue designs, then confirm dimensions, finish, quantity, and delivery for your project.";
 const path = "/products/outdoor-waste-bin";
 const image = "/assets/images/outdoor-waste-bin.jpg";
 
