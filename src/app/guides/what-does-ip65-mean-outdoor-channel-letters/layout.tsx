@@ -4,9 +4,10 @@ import JsonLd from "@/components/JsonLd";
 
 const path = "/guides/what-does-ip65-mean-outdoor-channel-letters";
 const title = "What Does IP65 Mean for Outdoor Channel Letters? Protection Ratings and Installation Conditions";
-const description = "How to interpret IP65 for outdoor channel letters, distinguish component ratings from complete-sign protection, and specify installation conditions, evidence and limitations.";
+const seoTitle = "IP65 for Outdoor Channel Letters: What It Means";
+const description = "Learn what IP65 means for outdoor channel letters, why component ratings do not certify the full sign, and what installation evidence to request.";
 
-export const metadata: Metadata = buildPageMetadata({ title, description, path, image: ogImages.channelLetters, type: "article" });
+export const metadata: Metadata = buildPageMetadata({ title: seoTitle, description, path, image: ogImages.channelLetters, type: "article" });
 
 export default function Layout({ children }: Readonly<{ children: React.ReactNode }>) {
   const url = `${siteConfig.url}${path}`;

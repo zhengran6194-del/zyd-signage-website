@@ -3,7 +3,7 @@ import GuideArticle, { type GuideArticleData } from '@/components/GuideArticle';
 const guide: GuideArticleData = {
   title: 'What Does IP65 Mean for Outdoor Channel Letters? Protection Ratings and Installation Conditions',
   category: 'Illuminated Sign Protection',
-  description: 'How to interpret IP65 for outdoor channel letters, distinguish component ratings from complete-sign protection, and specify installation conditions, evidence and limitations.',
+  description: 'Learn what IP65 means for outdoor channel letters, why component ratings do not certify the full sign, and what installation evidence to request.',
   updated: 'Oct 22, 2026',
   directAnswer: 'IP65 means an enclosure is dust-tight and protected against water jets under specified test conditions. It does not mean a sign is suitable for immersion, pressure washing or every outdoor environment. An IP rating for an LED module or power supply does not automatically apply to the complete sign.',
   sections: [

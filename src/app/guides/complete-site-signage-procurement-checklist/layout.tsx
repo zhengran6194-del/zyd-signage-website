@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd";
 
 const path = "/guides/complete-site-signage-procurement-checklist";
 const title = "Complete Site Signage Procurement Checklist";
-const description = "A stage-by-stage procurement checklist for complete site signage: brief, site survey, drawings and specification, materials and finish, lighting and electrical, mounting, QA and acceptance, packing, commercial terms and handover.";
+const description = "Use this site signage procurement checklist to plan surveys, drawings, materials, lighting, installation, quality checks, packing and handover.";
 
 export const metadata: Metadata = buildPageMetadata({ title, description, path, image: ogImages.wayfinding, type: "article" });
 

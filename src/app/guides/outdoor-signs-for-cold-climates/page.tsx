@@ -3,7 +3,7 @@ import GuideArticle, { type GuideArticleData } from '@/components/GuideArticle';
 const guide: GuideArticleData = {
   title: 'Outdoor Signs for Cold Climates: Materials, Power Supplies and Structural Considerations',
   category: 'Cold-Climate Signage',
-  description: 'How to specify outdoor signage for freezing conditions: site temperatures, metal and acrylic selection, low-temperature LED power supplies, drainage and structural review.',
+  description: 'Specify outdoor signs for freezing climates: review site temperatures, materials, low-temperature LED power supplies, drainage and structural requirements.',
   updated: 'Oct 23, 2026',
   directAnswer: 'Outdoor signs for cold climates need more than a waterproof rating. Buyers should specify the expected temperature range, verify electrical performance at low temperatures and coordinate materials, drainage and structural design for the installation site.',
   introParagraphs: [
@@ -304,6 +304,8 @@ const guide: GuideArticleData = {
   relatedLinks: [
     { href: '/products/custom-channel-letters', label: 'Custom illuminated channel letters' },
     { href: '/guides/signage-material-selection-guide', label: 'Signage material selection guide' },
+    { href: '/guides/outdoor-sign-finishes-liquid-paint-powder-coating-electroplating', label: 'Compare outdoor sign finishes' },
+    { href: '/guides/what-does-ip65-mean-outdoor-channel-letters', label: 'Understand IP65 protection limits' },
     { href: '/contact', label: 'Discuss a cold-climate sign specification' },
   ],
   asideTitle: 'Send the site conditions, not just the city',

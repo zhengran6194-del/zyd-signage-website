@@ -168,6 +168,8 @@ const guide: GuideArticleData = {
     { href: '/guides/signage-material-selection-guide', label: 'Materials and finishes' },
     { href: '/guides/ada-braille-signage-planning-guide', label: 'ADA and Braille planning' },
     { href: '/guides/hotel-signage', label: 'Hotel signage systems' },
+    { href: '/guides/office-door-sign-materials', label: 'Compare office door sign materials' },
+    { href: '/guides/custom-braille-door-signs', label: 'Plan tactile and Braille room signs' },
     { href: '/contact', label: 'Discuss a hotel signage project' },
   ],
   asideTitle: 'Send the room list, drawings and wall conditions',

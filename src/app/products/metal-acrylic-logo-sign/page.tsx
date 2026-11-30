@@ -40,6 +40,47 @@ const faqJsonLd = {
   })),
 };
 
+const signGallery = [
+  {
+    src: '/assets/images/metal-acrylic/layered-material-detail-concept.png',
+    alt: 'Concept visualization of a layered metal and acrylic logo plaque with standoff mounting',
+    title: 'Layered material concept',
+    note: 'Concept visualization',
+    concept: true,
+  },
+  {
+    src: '/assets/images/metal-acrylic/accessible-room-sign-workshop.png',
+    alt: 'Custom universal changing room sign panel with tactile symbols and Braille',
+    title: 'Accessible room identification',
+    note: 'Workshop sample',
+  },
+  {
+    src: '/assets/images/metal-acrylic/hydration-station-braille-sample.jpg',
+    alt: 'Hydration station plaque with raised lettering and Braille, photographed in production',
+    title: 'Raised lettering and Braille',
+    note: 'Workshop sample',
+  },
+  {
+    src: '/assets/images/metal-acrylic/plunge-pool-braille-sample.jpg',
+    alt: 'Plunge pool identification plaque with tactile lettering and Braille',
+    title: 'Custom pool identification plaque',
+    note: 'Workshop sample',
+  },
+  {
+    src: '/assets/images/metal-acrylic/resort-evacuation-plan-sample.jpg',
+    alt: 'Framed resort evacuation plan sign photographed before packing',
+    title: 'Framed wayfinding and safety display',
+    note: 'Project sample',
+  },
+  {
+    src: '/assets/images/metal-acrylic/office-entry-logo-concept.png',
+    alt: 'Concept visualization of a dimensional metal and acrylic logo beside a glass office entrance',
+    title: 'Office entrance logo application',
+    note: 'Concept visualization',
+    concept: true,
+  },
+];
+
 export default function MetalAcrylicLogoSignPage() {
   return (
     <>
@@ -71,12 +112,35 @@ export default function MetalAcrylicLogoSignPage() {
             </div>
             <div className="reveal visible relative">
               <div className="absolute -inset-4 bg-blue-500/20 blur-3xl rounded-full"></div>
-              <Image src="/assets/images/cat-metal.jpg" alt="Metal & Acrylic Logo Sign" width={1080} height={1080} priority sizes="(min-width: 1024px) 50vw, 100vw" className="relative rounded-[2.5rem] shadow-2xl border-4 border-white/5 object-cover w-full h-[420px] lg:h-[500px]" />
+              <Image src="/assets/images/metal-acrylic/reception-logo-concept.png" alt="Concept visualization of a layered metal and acrylic logo sign in a reception interior" width={1536} height={1024} priority sizes="(min-width: 1334px) 640px, (min-width: 1024px) 45vw, calc(100vw - 48px)" className="relative rounded-[2.5rem] shadow-2xl border-4 border-white/5 object-cover w-full h-[420px] lg:h-[500px]" />
+              <span className="absolute bottom-5 right-5 rounded-full border border-white/20 bg-slate-950/80 px-4 py-2 text-[10px] font-black uppercase tracking-[0.16em] text-white backdrop-blur">Concept visualization</span>
             </div>
           </div>
         </section>
 
-        {/* 2. Direct answer block */}
+        {/* 2. Product imagery: clearly separate real samples from visual concepts */}
+        <section className="section bg-white">
+          <div className="container">
+            <div className="mx-auto mb-10 max-w-3xl text-center">
+              <p className="eyebrow mb-3 font-black uppercase tracking-[0.24em] text-blue-700">Materials, details &amp; applications</p>
+              <h2 className="mb-4 text-3xl font-black uppercase tracking-tight text-slate-900 lg:text-4xl">See the sign details up close</h2>
+              <p className="leading-relaxed text-slate-600">Explore workshop and project samples alongside clearly labelled concept visuals. Share your artwork and wall photo to develop a finish and mounting direction for your own logo panel.</p>
+            </div>
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+              {signGallery.map((item) => (
+                <figure key={item.src} className="group overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-xl">
+                  <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
+                    <Image src={item.src} alt={item.alt} fill sizes="(min-width: 1280px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+                    <span className={`absolute left-4 top-4 rounded-full px-3 py-1.5 text-[9px] font-black uppercase tracking-[0.15em] shadow-sm ${item.concept ? 'bg-slate-950/85 text-white' : 'bg-white/95 text-slate-800'}`}>{item.note}</span>
+                  </div>
+                  <figcaption className="px-5 py-4 text-sm font-bold text-slate-900">{item.title}</figcaption>
+                </figure>
+              ))}
+            </div>
+          </div>
+        </section>
+
+        {/* 3. Direct answer block */}
         <section className="section bg-slate-100">
           <div className="container max-w-6xl">
             <div className="bg-slate-950 text-white rounded-[3rem] p-10 lg:p-14 relative overflow-hidden">
@@ -89,7 +153,7 @@ export default function MetalAcrylicLogoSignPage() {
           </div>
         </section>
 
-        {/* 3. Buyer-question sections */}
+        {/* 4. Buyer-question sections */}
         <section className="section bg-slate-100 pt-0">
           <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
@@ -107,8 +171,9 @@ export default function MetalAcrylicLogoSignPage() {
               <p className="text-slate-600 leading-relaxed mb-6">
                 Interior marks often use brushed or mirror stainless, anodized-look aluminum, or powder-coated color with an acrylic face layer. Exterior plaques need a finish route suited to weather and cleaning, so the material choice follows the exposure. The outdoor material guide covers the stainless and coated-steel trade-offs.
               </p>
-              <div className="mt-auto">
+              <div className="mt-auto flex flex-wrap gap-x-4 gap-y-2">
                 <Link href="/guides/304-stainless-steel-vs-galvanized-steel-outdoor-signs" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Review outdoor material options</Link>
+                <Link href="/guides/metal-landmark-sign-design-lessons" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">See landmark sign design lessons</Link>
               </div>
             </div>
 
@@ -134,7 +199,7 @@ export default function MetalAcrylicLogoSignPage() {
           </div>
         </section>
 
-        {/* 4. Specification selection guide */}
+        {/* 5. Specification selection guide */}
         <section className="section bg-slate-100 pt-0">
           <div className="container">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-14">
@@ -190,7 +255,7 @@ export default function MetalAcrylicLogoSignPage() {
           </div>
         </section>
 
-        {/* 5. Quote preparation */}
+        {/* 6. Quote preparation */}
         <section className="section bg-slate-100 pt-0">
           <div className="container max-w-6xl">
             <div className="grid grid-cols-1 lg:grid-cols-[minmax(0,1fr)_320px] gap-10 items-center rounded-[2.5rem] border border-slate-200 bg-white p-8 sm:p-10 lg:p-14 shadow-sm">
@@ -212,7 +277,7 @@ export default function MetalAcrylicLogoSignPage() {
           </div>
         </section>
 
-        {/* 6. FAQ */}
+        {/* 7. FAQ */}
         <section className="section bg-slate-100 pt-0">
           <div className="container max-w-5xl">
             <h2 className="text-3xl font-black text-slate-900 mb-10 uppercase tracking-tight">Frequently asked questions</h2>
@@ -227,7 +292,7 @@ export default function MetalAcrylicLogoSignPage() {
           </div>
         </section>
 
-        {/* 7. CTA */}
+        {/* 8. CTA */}
         <section className="bg-slate-50 py-20">
           <div className="container text-center">
             <h2 className="text-3xl font-black uppercase tracking-tight text-slate-900 mb-4">Planning a fabricated logo sign?</h2>

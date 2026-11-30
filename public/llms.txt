@@ -6,17 +6,7 @@ ZYD Signage is the trading name of Dalian Zhiyudao Signage & Tech. Co., Ltd. The
 
 A single file carrying the full text of every page listed here is published at [llms-full.txt](https://www.zydsign.com/llms-full.txt). The list below stays the entry point: it names each page and what it covers.
 
-## Entity Summary
-
-- Legal entity: Dalian Zhiyudao Signage & Tech. Co., Ltd.
-- Brand: ZYD Signage
-- Production base: Dalian, Liaoning, China
-- Core products: wayfinding signage, architectural signage and illuminated signage
-- Materials: 304 stainless steel, galvanized steel and aluminium, selected per confirmed project requirements
-- Service scope: global B2B custom signage projects; DDP availability depends on destination and cargo details
-- Contact: salesEmail zhengran@zydsign.cn; WhatsApp +8615931359322; [contact form](https://www.zydsign.com/contact/index.md)
-
-## Core facts
+## Company facts
 
 - Legal name: Dalian Zhiyudao Signage & Tech. Co., Ltd.
 - Founded: 2006
@@ -27,6 +17,7 @@ A single file carrying the full text of every page listed here is published at [
 - Delivery: DDP may be quoted as a door-to-door scope; destination, cargo details, duties, and taxes are confirmed per project
 - Business model: factory-direct, serving B2B projects rather than consumers
 - Email: zhengran@zydsign.cn
+- WhatsApp: +8615931359322
 - Website: https://www.zydsign.com
 
 ## Factory video
@@ -35,6 +26,7 @@ A single file carrying the full text of every page listed here is published at [
 
 ## Company
 
+- [ZYD Signage Home](https://www.zydsign.com/index.md): Company overview, product families, Dalian factory, worldwide B2B delivery and project enquiry paths.
 - [About ZYD Signage](https://www.zydsign.com/about/index.md): Company background, the Dalian production base and DDP delivery scope.
 - [Contact](https://www.zydsign.com/contact/index.md): Project enquiries, drawings and quotations.
 - [FAQ](https://www.zydsign.com/faq/index.md): Lead times, warranty terms, ordering and delivery questions.
@@ -42,14 +34,14 @@ A single file carrying the full text of every page listed here is published at [
 ## Product lines
 
 - [Airport Wayfinding](https://www.zydsign.com/products/architectural-wayfinding-system/index.md): High-precision indoor and outdoor directional systems.
-- [Medical Signage](https://www.zydsign.com/products/medical-care-signage/index.md): Specialized healthcare signage systems for hospitals.
+- [Medical Signage](https://www.zydsign.com/products/medical-care-signage/index.md): Factory-direct hospital and clinic wayfinding, room signs and directories for global projects. Share plans and quantities to scope your custom signage package.
 - [Landscape & Furniture](https://www.zydsign.com/products/custom-landscape-furniture/index.md): Bespoke outdoor landscape branding and seating.
-- [Front-Lit Channel Letters](https://www.zydsign.com/products/custom-channel-letters/index.md): Letters whose illuminated surface is the acrylic face, with LED modules concealed inside a formed metal body.
+- [Front-Lit Channel Letters](https://www.zydsign.com/products/custom-channel-letters/index.md): Custom front-lit LED channel letters for global B2B projects. Share artwork, dimensions and mounting details for a free design review.
 - [Halo-Lit Metal Letters](https://www.zydsign.com/products/custom-halo-lit-letters/index.md): Rear-glow metal letters that light the wall behind them rather than the letter face.
 - [LED Light Boxes](https://www.zydsign.com/products/ultra-slim-led-light-box/index.md): Ultra-slim and projecting LED light boxes for retail.
 - [Custom Pylon Signs](https://www.zydsign.com/products/outdoor-pylon-monument-sign/index.md): Illuminated tenant directories and entrance signs, with workshop lighting checks, installed project photos, a dimensioned drawing example and quotation scope.
 - [LED Neon Signs](https://www.zydsign.com/products/custom-led-neon-sign/index.md): Vibrant custom neon flex for branding and interior decor.
-- [Metal & Acrylic Signs](https://www.zydsign.com/products/metal-acrylic-logo-sign/index.md): Precision laser-cut corporate logos and plaque systems.
+- [Metal & Acrylic Signs](https://www.zydsign.com/products/metal-acrylic-logo-sign/index.md): Custom acrylic and metal logo panels for commercial interiors, with free design mockup, MOQ 1 set, typical 7–15 day production and worldwide shipping.
 - [Complete Systems](https://www.zydsign.com/products/complete-signage-system/index.md): One-partner coordinated signage programs for global rollouts.
 - [Outdoor Waste Bin](https://www.zydsign.com/products/outdoor-waste-bin/index.md): Custom waste bins for hospitality, commercial, and public-space projects.
 - [Custom Planter Box](https://www.zydsign.com/products/custom-planter-box/index.md): Architectural planter solutions for commercial entrances and public spaces.
@@ -64,6 +56,7 @@ A single file carrying the full text of every page listed here is published at [
 
 ## Guides
 
+- [Hospital Wayfinding Signage Planning Guide for Contractors](https://www.zydsign.com/guides/hospital-wayfinding-signage/index.md): Plan hospital wayfinding from campus arrival to room signs, including sign schedules, directories, accessibility and quote briefs.
 - [Pylon Sign Cost: What Affects Your Project Quote?](https://www.zydsign.com/guides/pylon-sign-cost/index.md): Understand custom pylon sign cost: dimensions, single or double faces, tenant panels, lighting, steel framing, wooden crating and freight. Get a project quote.
 - [Ordering Channel Letters from a Manufacturer: What to Send](https://www.zydsign.com/guides/ordering-channel-letters-from-manufacturer/index.md): Get free channel letter design support from Aaron. Prepare artwork, dimensions, lighting, mounting details and destination to confirm drawings, timing and freight.
 - [Wayfinding Signage Levels: Level 1, 2 & 3 Explained](https://www.zydsign.com/guides/wayfinding-signage-levels/index.md): Explains how Level 1 site identification, Level 2 route directions and Level 3 room signs create a continuous visitor journey through offices, hospitals, schools, campuses and industrial parks.
@@ -78,23 +71,23 @@ A single file carrying the full text of every page listed here is published at [
 - [Low-Bid Signage Tenders: Why the Cheapest Quote Fails at Acceptance](https://www.zydsign.com/guides/signage-procurement-low-bid-pitfalls/index.md): A procurement guide to signage tenders, where a price difference hides, the defects that surface at acceptance, the cost of rework, and the technical requirements to specify before award.
 - [How to Choose Materials and Finishes for Illuminated Signage](https://www.zydsign.com/guides/signage-material-selection-guide/index.md): A buyer guide to illuminated letter construction, stainless steel, aluminum, galvanized steel and acrylic routes, surface finishes, light-source checks, and scenario-specific selection.
 - [How Much Do Custom Channel Letters Cost?](https://www.zydsign.com/guides/how-much-do-custom-channel-letters-cost/index.md): The project inputs that shape a channel letter quotation, from artwork and dimensions to lighting, finish, mounting, and delivery scope.
-- [Front-Lit vs. Halo-Lit Channel Letters](https://www.zydsign.com/guides/front-lit-vs-halo-lit-channel-letters/index.md): How front-lit and halo-lit channel letters differ in illumination, wall interaction, readability, installation, colour and maintenance, and how to specify either construction.
+- [Front-Lit vs. Halo-Lit Channel Letters](https://www.zydsign.com/guides/front-lit-vs-halo-lit-channel-letters/index.md): Compare front-lit and halo-lit channel letters by visibility, wall effect, installation and upkeep, then choose the right specification for your storefront.
 - [How to Choose the Right Sign for Your Business](https://www.zydsign.com/guides/how-to-choose-the-right-sign-for-your-business/index.md): A practical framework for choosing pylon, monument, building, wayfinding, or illuminated signage around the real site and message.
 - [304 Stainless Steel vs Galvanized Steel](https://www.zydsign.com/guides/304-stainless-steel-vs-galvanized-steel-outdoor-signs/index.md): Material-selection logic for outdoor signs, comparing 304 stainless steel and galvanized steel by exposure, finish, and fabrication.
 - [201, 304, and 316 Stainless Steel for Signage](https://www.zydsign.com/guides/stainless-steel-grades-for-signage/index.md): How stainless-steel grade, environment, fabrication, and installation controls work together to reduce corrosion risk in signage.
 - [How Custom Signage Is Made: 7 Manufacturing Steps](https://www.zydsign.com/guides/custom-signage-manufacturing-process/index.md): A buyer-focused guide to design development, fabrication, finishing, illumination, quality control, packing and delivery.
 - [ADA & Braille Signage: How to Plan an Accessible System](https://www.zydsign.com/guides/ada-braille-signage-planning-guide/index.md): Planning tactile, Braille and wayfinding signage, the inputs an accessibility review asks for, and the confirmations that belong to the project and the authority having jurisdiction rather than the supplier.
-- [Custom Braille Door Signs: Thoughtful Design Within Reach](https://www.zydsign.com/guides/custom-braille-door-signs/index.md): Custom Braille door signs and tactile room identification signs, covering the customization scope, materials such as acrylic, aluminum and stainless steel, tactile and Braille review points, and how a sign family is specified for hotels, offices, healthcare, education and public buildings.
-- [Illuminated Signage Buying Guide](https://www.zydsign.com/guides/illuminated-signage-buying-guide/index.md): How front-lit, halo-lit, LED light box and LED neon routes are chosen, the project inputs and specification checks behind each one, and the files a quotation needs.
-- [Complete Site Signage Procurement Checklist](https://www.zydsign.com/guides/complete-site-signage-procurement-checklist/index.md): A stage-by-stage procurement checklist for a complete site package, from brief and site survey through drawings, specification, materials, lighting, mounting, acceptance, shipping and handover.
+- [Custom Braille Door Signs: Thoughtful Design Within Reach](https://www.zydsign.com/guides/custom-braille-door-signs/index.md): Plan custom Braille and tactile door signs for hotels, offices, healthcare and public buildings. Confirm materials and accessibility requirements for each project.
+- [Illuminated Signage Buying Guide](https://www.zydsign.com/guides/illuminated-signage-buying-guide/index.md): Compare front-lit, halo-lit, LED light box and neon signs. Review specifications, installation and maintenance before requesting a project quote.
+- [Complete Site Signage Procurement Checklist](https://www.zydsign.com/guides/complete-site-signage-procurement-checklist/index.md): Use this site signage procurement checklist to plan surveys, drawings, materials, lighting, installation, quality checks, packing and handover.
 - [Signage Glossary: Common Terms for Buyers and Project Teams](https://www.zydsign.com/guides/signage-glossary/index.md): Plain-English definitions of sign types, illumination, materials, accessibility, and delivery terms, with the project details buyers should confirm before specification and production.
-- [Hotel Room Number Sign Buying Guide](https://www.zydsign.com/guides/hotel-room-number-signs/index.md): How hotel room number signs are specified, covering acrylic, aluminium, stainless steel and wood routes, readability at real size, accessibility requirements, adhesive and mechanical mounting, illumination decisions and the information a manufacturer needs to quote.
-- [Office Door Sign Materials: Wood, Acrylic or Metal?](https://www.zydsign.com/guides/office-door-sign-materials/index.md): How wood, acrylic and metal office door signs compare by appearance, customization, readability, maintenance and mounting surface.
+- [Hotel Room Number Sign Buying Guide](https://www.zydsign.com/guides/hotel-room-number-signs/index.md): How to specify hotel room number signs: material routes, readability checks, accessibility planning, mounting methods, illumination decisions and the information a manufacturer needs.
+- [Office Door Sign Materials: Wood, Acrylic or Metal?](https://www.zydsign.com/guides/office-door-sign-materials/index.md): Compare wood, acrylic and metal office door signs by appearance, readability, maintenance and mounting surface.
 - [Trimless vs. Trim Cap Channel Letters](https://www.zydsign.com/guides/trimless-vs-trim-cap-channel-letters/index.md): How trimless and trim cap channel letters differ in face attachment, edge appearance, logo detail, servicing and outdoor specification.
 - [Raceway vs. Individually Mounted Channel Letters](https://www.zydsign.com/guides/raceway-vs-individually-mounted-channel-letters/index.md): How raceway and individually mounted channel letters differ in wiring, wall penetrations, appearance, installation and future service access.
-- [Outdoor Sign Finishes: Liquid Paint, Powder Coating or Electroplating?](https://www.zydsign.com/guides/outdoor-sign-finishes-liquid-paint-powder-coating-electroplating/index.md): How liquid paint, powder coating, electroplating, anodizing, fluorocarbon (PVDF) and PVD differ for outdoor signage, covering substrate selection, exposure conditions, sample approval, evidence to request and the finish items a quotation should state.
-- [What Does IP65 Mean for Outdoor Channel Letters? Protection Ratings and Installation Conditions](https://www.zydsign.com/guides/what-does-ip65-mean-outdoor-channel-letters/index.md): What IP65 means for dust-tight and water-jet protection, why component ratings do not automatically rate the complete sign, and how installation conditions and supporting evidence define an outdoor protection claim.
-- [Outdoor Signs for Cold Climates: Materials, Power Supplies and Structural Considerations](https://www.zydsign.com/guides/outdoor-signs-for-cold-climates/index.md): How to specify outdoor signage for cold climates, covering the site temperature brief, metal and acrylic selection, low-temperature power-supply checks, drainage and structural review.
+- [Outdoor Sign Finishes: Liquid Paint, Powder Coating or Electroplating?](https://www.zydsign.com/guides/outdoor-sign-finishes-liquid-paint-powder-coating-electroplating/index.md): Compare paint, powder coating, PVDF, electroplating and anodizing for outdoor signs, with guidance on substrate, exposure, samples and finish evidence.
+- [What Does IP65 Mean for Outdoor Channel Letters? Protection Ratings and Installation Conditions](https://www.zydsign.com/guides/what-does-ip65-mean-outdoor-channel-letters/index.md): Learn what IP65 means for outdoor channel letters, why component ratings do not certify the full sign, and what installation evidence to request.
+- [Outdoor Signs for Cold Climates: Materials, Power Supplies and Structural Considerations](https://www.zydsign.com/guides/outdoor-signs-for-cold-climates/index.md): Specify outdoor signs for freezing climates: review site temperatures, materials, low-temperature LED power supplies, drainage and structural requirements.
 - [Importing Custom Signage from China: Costs, Installation and Supplier Responsibilities](https://www.zydsign.com/guides/importing-custom-signage-from-china/index.md): What importing custom signage from China really involves: landed and installed cost, Incoterms, duty, local installation and responsibility after delivery.
 
 - [Full guide index](https://www.zydsign.com/guides/index.md): The complete guide list, showing which buying, material and procurement questions are covered.

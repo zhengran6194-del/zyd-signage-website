@@ -22,13 +22,13 @@ const guides = [
   {
     tag: 'Comparison',
     title: 'Front-Lit vs. Halo-Lit Channel Letters: Which Suits Your Storefront?',
-    desc: 'How front-lit and halo-lit channel letters differ in illumination, wall interaction, readability, installation, colour and maintenance, and how to specify either construction.',
+    desc: 'Compare front-lit and halo-lit channel letters by visibility, wall effect, installation and upkeep, then choose the right specification for your storefront.',
     href: '/guides/front-lit-vs-halo-lit-channel-letters',
   },
   {
     tag: 'Buying Guide',
     title: 'Illuminated Signage Buying Guide',
-    desc: 'How to choose between front-lit, halo-lit, LED light box and LED neon signage: the project inputs, specification checks, installation and maintenance questions, and the files a quotation needs.',
+    desc: 'Compare front-lit, halo-lit, LED light box and neon signs. Review specifications, installation and maintenance before requesting a project quote.',
     href: '/guides/illuminated-signage-buying-guide',
   },
   {

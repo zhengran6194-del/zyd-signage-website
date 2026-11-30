@@ -12,6 +12,7 @@ import HomeHeroCarouselBackground from '@/components/HomeHeroCarouselBackground'
 import PylonWeatherScene from '@/components/PylonWeatherScene';
 import BrandLogoMarquee from '@/components/BrandLogoMarquee';
 import { siteConfig } from '@/config/site';
+import { pushContactIntent } from '@/lib/contact-intent';
 
 const englishHomeJsonLd = {
   '@context': 'https://schema.org',
@@ -50,6 +51,7 @@ export default function Home() {
   // Anti-abuse fields are populated after mount so server and client markup match.
   const honeypotRef = useRef<HTMLInputElement>(null);
   const startedAtRef = useRef<HTMLInputElement>(null);
+  const formStartTrackedRef = useRef(false);
 
   useEffect(() => {
     if (startedAtRef.current) startedAtRef.current.value = String(Date.now());
@@ -70,6 +72,17 @@ export default function Home() {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
     if (submitMessageType === 'error') setSubmitMessage('');
+  };
+
+  const handleInquiryFocus = (e: React.FocusEvent<HTMLFormElement>) => {
+    if (formStartTrackedRef.current) return;
+    const target = e.target;
+    if (!(target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement || target instanceof HTMLSelectElement)) return;
+    if (target instanceof HTMLInputElement && target.type === 'hidden') return;
+
+    formStartTrackedRef.current = true;
+    if (startedAtRef.current) startedAtRef.current.value = String(Date.now());
+    pushContactIntent('form_start');
   };
 
   const validateInquiry = () => {
@@ -123,6 +136,7 @@ export default function Home() {
     setSubmitMessage(response.message + ' Our team will reply by email within 8 hours to confirm your requirements and any missing details. Design and quotation timing will be agreed after reviewing your information.');
     setFormData({ fullName: '', email: '', company: '', details: '' });
     if (startedAtRef.current) startedAtRef.current.value = String(Date.now());
+    formStartTrackedRef.current = false;
     setIsSubmitting(false);
   };
 
@@ -744,7 +758,7 @@ export default function Home() {
                 <h2 className="text-3xl lg:text-4xl font-black text-slate-950 uppercase tracking-tight">Project Inquiry</h2>
               </div>
               <InquiryNextSteps />
-              <form className="space-y-5" onSubmit={handleInquirySubmit}>
+              <form className="space-y-5" onSubmit={handleInquirySubmit} onFocusCapture={handleInquiryFocus}>
                 {/* Anti-abuse fields. Kept off-screen and untabbable, never shown to visitors. */}
                 <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', overflow: 'hidden' }}>
                   <label htmlFor="home-company-website">Company website</label>

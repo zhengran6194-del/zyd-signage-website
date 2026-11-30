@@ -4,9 +4,10 @@ import JsonLd from "@/components/JsonLd";
 
 const path = "/guides/outdoor-signs-for-cold-climates";
 const title = "Outdoor Signs for Cold Climates: Materials, Power Supplies and Structural Considerations";
-const description = "How to specify outdoor signage for freezing conditions: site temperatures, metal and acrylic selection, low-temperature LED power supplies, drainage and structural review.";
+const seoTitle = "Outdoor Signs for Cold Climates: Materials & Power";
+const description = "Specify outdoor signs for freezing climates: review site temperatures, materials, low-temperature LED power supplies, drainage and structural requirements.";
 
-export const metadata: Metadata = buildPageMetadata({ title, description, path, image: ogImages.channelLetters, type: "article" });
+export const metadata: Metadata = buildPageMetadata({ title: seoTitle, description, path, image: ogImages.channelLetters, type: "article" });
 
 export default function Layout({ children }: Readonly<{ children: React.ReactNode }>) {
   const url = `${siteConfig.url}${path}`;

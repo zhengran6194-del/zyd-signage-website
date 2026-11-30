@@ -136,6 +136,8 @@ const guide: GuideArticleData = {
     { href: '/guides/signage-glossary', label: 'Signage Glossary' },
     { href: '/guides/signage-material-selection-guide', label: 'Signage Material Selection Guide' },
     { href: '/guides/ada-braille-signage-planning-guide', label: 'ADA & Braille Signage Planning Guide' },
+    { href: '/guides/custom-braille-door-signs', label: 'Plan custom Braille door signs' },
+    { href: '/guides/hotel-room-number-signs', label: 'Plan hotel room number signs' },
     { href: '/contact', label: 'Contact ZYD Signage' },
   ],
   asideTitle: 'Specify with a sample',

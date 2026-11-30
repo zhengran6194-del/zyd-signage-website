@@ -60,6 +60,7 @@ export default function ContactPage() {
   const inquiryFormRef = useRef<HTMLFormElement>(null);
   const honeypotRef = useRef<HTMLInputElement>(null);
   const startedAtRef = useRef<HTMLInputElement>(null);
+  const formStartTrackedRef = useRef(false);
 
   useEffect(() => {
     if (startedAtRef.current) startedAtRef.current.value = String(Date.now());
@@ -69,6 +70,18 @@ export default function ContactPage() {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
     if (submitMessageType === 'error') setSubmitMessage('');
+  };
+
+  const handleInquiryFocus = (e: React.FocusEvent<HTMLFormElement>) => {
+    if (formStartTrackedRef.current) return;
+    const target = e.target;
+    if (!(target instanceof HTMLInputElement || target instanceof HTMLTextAreaElement || target instanceof HTMLSelectElement)) return;
+    if (target instanceof HTMLInputElement && target.type === 'hidden') return;
+
+    formStartTrackedRef.current = true;
+    if (startedAtRef.current) startedAtRef.current.value = String(Date.now());
+    const productKey = String(new FormData(e.currentTarget).get('productInterest') ?? '');
+    pushContactIntent('form_start', productKey);
   };
 
   const validateForm = () => {
@@ -103,9 +116,6 @@ export default function ContactPage() {
     const validated = validateForm();
     if (!validated) return;
 
-    const selectedProduct = String(inquiryFormRef.current ? new FormData(inquiryFormRef.current).get('productInterest') ?? '' : '');
-    pushContactIntent('form_start', selectedProduct);
-
     setIsSubmitting(true);
     setLeadReceived(false);
     setSubmitMessageType('success');
@@ -133,6 +143,7 @@ export default function ContactPage() {
     setSubmitMessage(response.message + ' Our team will reply by email within 8 hours to confirm your requirements and any missing details. Design and quotation timing will be agreed after reviewing your information.');
     setFormData({ fullName: '', email: '', company: '', details: '' });
     if (startedAtRef.current) startedAtRef.current.value = String(Date.now());
+    formStartTrackedRef.current = false;
     setIsSubmitting(false);
   };
 
@@ -181,7 +192,7 @@ export default function ContactPage() {
             <div className="bg-white min-w-0 p-6 sm:p-10 lg:p-16 rounded-[2rem] sm:rounded-[4rem] shadow-2xl border border-slate-100 reveal visible">
               <h2 className="text-3xl font-black mb-10 uppercase tracking-tight">Project Inquiry</h2>
               <InquiryNextSteps />
-              <form ref={inquiryFormRef} className="space-y-8" onSubmit={handleSubmit}>
+              <form ref={inquiryFormRef} className="space-y-8" onSubmit={handleSubmit} onFocusCapture={handleInquiryFocus}>
                 <Suspense fallback={<ProductInterestSelect />}><ProductInterestField /></Suspense>
                 {/* Anti-abuse fields. Kept off-screen and untabbable, never shown to visitors. */}
                 <div aria-hidden="true" style={{ position: 'absolute', left: '-9999px', width: '1px', height: '1px', overflow: 'hidden' }}>

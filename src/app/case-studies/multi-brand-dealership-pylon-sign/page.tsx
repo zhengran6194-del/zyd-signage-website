@@ -6,8 +6,9 @@ import PackingDeliverySummary from '@/components/PackingDeliverySummary';
 import { buildPageMetadata, siteConfig } from '@/config/site';
 const route='/case-studies/multi-brand-dealership-pylon-sign';
 const title='Multi-Brand Dealership Pylon Sign: Drawing & Production';
-const description='A dealership directory pylon from dimensioned elevations to unlit and illuminated workshop views. Custom signage design, fabrication and supply without site installation.';
-export const metadata:Metadata=buildPageMetadata({title,description,path:route,type:'article',image:{path:'/assets/images/pylon-dealership-lighting-check.jpg',width:1080,height:1440,alt:'Multi-brand dealership pylon sign during a workshop lighting check'}});
+const seoTitle='Multi-Brand Pylon Sign | Dealership Case Study';
+const description='A dealership pylon case study showing design drawings and workshop lighting checks. ZYD supplies the custom sign; local installation is arranged separately.';
+export const metadata:Metadata=buildPageMetadata({title:seoTitle,description,path:route,type:'article',image:{path:'/assets/images/pylon-dealership-lighting-check.jpg',width:1080,height:1440,alt:'Multi-brand dealership pylon sign during a workshop lighting check'}});
 export default function DealershipPylonCase(){
  const url=siteConfig.url+route;
  return <main id="main" className="pt-32 pb-24 bg-slate-100">

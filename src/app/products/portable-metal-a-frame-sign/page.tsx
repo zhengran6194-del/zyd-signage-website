@@ -121,7 +121,7 @@ export default function PortableMetalAFrameSignPage() {
                   width={1254}
                   height={1254}
                   priority
-                  sizes="(min-width: 1024px) 50vw, 100vw"
+                  sizes="(min-width: 1334px) 640px, (min-width: 1024px) 45vw, calc(100vw - 48px)"
                   className="object-contain w-full h-full"
                 />
               </div>

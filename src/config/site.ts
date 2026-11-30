@@ -62,10 +62,10 @@ export const ogImages = {
     alt: 'Outdoor pylon and monument signage',
   },
   metalLogo: {
-    path: '/assets/images/cat-metal.jpg',
-    width: 1080,
-    height: 1080,
-    alt: 'Metal and acrylic logo signage',
+    path: '/assets/images/metal-acrylic/reception-logo-concept.png',
+    width: 1536,
+    height: 1024,
+    alt: 'Concept visualization of a dimensional metal and acrylic logo sign in a reception interior',
   },
   neon: {
     path: '/assets/images/cat-neon.webp',

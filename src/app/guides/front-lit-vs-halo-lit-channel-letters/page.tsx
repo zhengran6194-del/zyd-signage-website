@@ -3,7 +3,7 @@ import GuideArticle, { type GuideArticleData } from '@/components/GuideArticle';
 const guide: GuideArticleData = {
   title: 'Front-Lit vs. Halo-Lit Channel Letters: Which Suits Your Storefront?',
   category: 'Illuminated Signage Comparison',
-  description: 'How front-lit and halo-lit channel letters differ in illumination, wall interaction, readability, installation, colour and maintenance, and how to specify either construction.',
+  description: 'Compare front-lit and halo-lit channel letters by visibility, wall effect, installation and upkeep, then choose the right specification for your storefront.',
   updated: 'Oct 19, 2026',
   directAnswer: 'Front-lit channel letters illuminate the letter faces, while halo-lit channel letters cast light onto the surface behind them. Front-lit letters are often a practical choice when clear, direct illumination is the priority. Halo-lit letters suit projects seeking a softer outline of light around solid letter faces.',
   sections: [
@@ -165,6 +165,8 @@ const guide: GuideArticleData = {
     { href: '/guides/how-much-do-custom-channel-letters-cost', label: 'See what affects channel letter cost' },
     { href: '/products/custom-led-neon-sign', label: 'See custom LED neon signs' },
     { href: '/guides/illuminated-signage-buying-guide', label: 'Read the illuminated signage buying guide' },
+    { href: '/guides/trimless-vs-trim-cap-channel-letters', label: 'Compare trimless and trim-cap faces' },
+    { href: '/guides/raceway-vs-individually-mounted-channel-letters', label: 'Compare channel letter mounting options' },
     { href: '/guides/signage-glossary', label: 'Signage glossary' },
     { href: '/contact', label: 'Compare construction and lighting options' },
   ],

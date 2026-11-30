@@ -51,6 +51,7 @@ const siteJsonLd = {
         "Illuminated channel letters and halo-lit letters",
         "LED light boxes and illuminated signs",
         "Metal and acrylic logo signs",
+        "Healthcare signage for hospitals and clinics, including wayfinding, department directories, and room identification",
         "Custom signage planning, fabrication, packing, and export delivery",
       ],
       logo: `${siteConfig.url}/assets/images/logo-correct.png`,

@@ -63,7 +63,7 @@ export default function HaloLitLettersPage() {
             </div>
             <div className="reveal visible relative">
               <div className="absolute -inset-4 bg-blue-500/20 blur-3xl rounded-full"></div>
-              <Image src="/assets/images/halo-letters-infinite-workshop.jpg" alt="Custom halo-lit channel letters with warm rear glow during a workshop lighting check" width={1706} height={1279} priority sizes="(min-width: 1024px) 50vw, 100vw" className="relative rounded-[2rem] shadow-2xl border border-white/10 h-auto w-full" />
+              <Image src="/assets/images/halo-letters-infinite-workshop.jpg" alt="Custom halo-lit channel letters with warm rear glow during a workshop lighting check" width={1706} height={1279} priority sizes="(min-width: 1334px) 640px, (min-width: 1024px) 45vw, calc(100vw - 48px)" className="relative rounded-[2rem] shadow-2xl border border-white/10 h-auto w-full" />
               <p className="relative mt-4 text-sm text-slate-400">Workshop lighting check. All dimensions are customised to the approved project drawing.</p>
             </div>
           </div>

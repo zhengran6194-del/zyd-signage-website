@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd";
 
 const path = "/guides/illuminated-signage-buying-guide";
 const title = "Illuminated Signage Buying Guide";
-const description = "How to choose between front-lit, halo-lit, LED light box and LED neon signage: the project inputs, specification checks, installation and maintenance questions, and the files a quotation needs.";
+const description = "Compare front-lit, halo-lit, LED light box and neon signs. Review specifications, installation and maintenance before requesting a project quote.";
 
 export const metadata: Metadata = buildPageMetadata({ title, description, path, image: ogImages.channelLetters, type: "article" });
 

@@ -4,7 +4,7 @@ import JsonLd from '@/components/JsonLd';
 
 const path = '/guides/custom-braille-door-signs';
 const title = 'Custom Braille Door Signs: Thoughtful Design Within Reach';
-const description = 'Custom Braille door signs and tactile room identification signs for hotels, offices, healthcare, education, and public buildings, with materials and accessibility requirements confirmed per project.';
+const description = 'Plan custom Braille and tactile door signs for hotels, offices, healthcare and public buildings. Confirm materials and accessibility requirements for each project.';
 
 export const metadata: Metadata = buildPageMetadata({ title, description, path, image: ogImages.wayfinding, type: 'article' });
 

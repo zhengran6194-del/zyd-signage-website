@@ -3,7 +3,7 @@ import GuideArticle, { type GuideArticleData } from '@/components/GuideArticle';
 const guide: GuideArticleData = {
   title: 'Outdoor Sign Finishes: Liquid Paint, Powder Coating or Electroplating?',
   category: 'Metal Sign Finishing',
-  description: 'How liquid paint, powder coating, fluorocarbon (PVDF) coating, electroplating and anodizing compare for outdoor signage, and what to specify for substrate, exposure, samples and evidence.',
+  description: 'Compare paint, powder coating, PVDF, electroplating and anodizing for outdoor signs, with guidance on substrate, exposure, samples and finish evidence.',
   updated: 'Oct 21, 2026',
   directAnswer: 'Liquid paint offers flexible colors and finishing options. Powder coating can provide a durable exterior finish when the correct system is specified. Electroplating deposits a metallic layer for a particular decorative or functional result.',
   sections: [

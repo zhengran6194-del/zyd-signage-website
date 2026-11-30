@@ -4,7 +4,7 @@ import JsonLd from "@/components/JsonLd";
 
 const path = "/guides/hospital-wayfinding-signage";
 const title = "Hospital Wayfinding Signage Planning Guide for Contractors";
-const description = "Plan hospital wayfinding signs from campus arrival to room identification. Use this contractor checklist for sign schedules, directories, accessibility review and quotation briefs.";
+const description = "Plan hospital wayfinding from campus arrival to room signs. This contractor guide covers sign schedules, directories, accessibility and quote briefs.";
 
 export const metadata: Metadata = buildPageMetadata({ title, description, path, image: ogImages.medical, type: "article" });
 

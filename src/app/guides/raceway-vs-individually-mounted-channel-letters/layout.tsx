@@ -4,9 +4,10 @@ import JsonLd from "@/components/JsonLd";
 
 const path = "/guides/raceway-vs-individually-mounted-channel-letters";
 const title = "Raceway vs. Individually Mounted Channel Letters: Wiring, Wall Fixings and Installation Planning";
+const seoTitle = "Raceway vs Individually Mounted Channel Letters";
 const description = "How raceway and individually mounted channel letters differ in wiring routes, wall penetrations, fixings, servicing and installation planning.";
 
-export const metadata: Metadata = buildPageMetadata({ title, description, path, image: ogImages.channelLetters, type: "article" });
+export const metadata: Metadata = buildPageMetadata({ title: seoTitle, description, path, image: ogImages.channelLetters, type: "article" });
 
 export default function Layout({ children }: Readonly<{ children: React.ReactNode }>) {
   const url = `${siteConfig.url}${path}`;

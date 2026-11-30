@@ -116,7 +116,7 @@ export default function AcrylicDeskSignPage() {
                 width={1000}
                 height={1000}
                 priority
-                sizes="(min-width: 1024px) 50vw, 100vw"
+                sizes="(min-width: 1334px) 640px, (min-width: 1024px) 45vw, calc(100vw - 48px)"
                 className="relative rounded-[2.5rem] shadow-2xl border-4 border-white/5 object-cover w-full h-[420px] lg:h-[500px]"
               />
             </div>

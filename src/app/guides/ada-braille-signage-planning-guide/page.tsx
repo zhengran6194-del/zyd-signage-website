@@ -154,6 +154,7 @@ const guide: GuideArticleData = {
   relatedLinks: [
     { href: '/products/architectural-wayfinding-system', label: 'See wayfinding systems' },
     { href: '/products/medical-care-signage', label: 'See healthcare signage' },
+    { href: '/guides/custom-braille-door-signs', label: 'Plan custom Braille door signs' },
     { href: '/guides/how-to-choose-the-right-sign-for-your-business', label: 'Start with the sign-selection guide' },
     { href: '/contact', label: 'Send your sign schedule' },
   ],

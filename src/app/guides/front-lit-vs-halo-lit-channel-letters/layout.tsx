@@ -4,9 +4,10 @@ import JsonLd from "@/components/JsonLd";
 
 const path = "/guides/front-lit-vs-halo-lit-channel-letters";
 const title = "Front-Lit vs. Halo-Lit Channel Letters: Which Suits Your Storefront?";
-const description = "How front-lit and halo-lit channel letters differ in illumination, wall interaction, readability, installation, colour and maintenance, and how to specify either construction.";
+const seoTitle = "Front-Lit vs. Halo-Lit Channel Letters";
+const description = "Compare front-lit and halo-lit channel letters by visibility, wall effect, installation and upkeep, then choose the right specification for your storefront.";
 
-export const metadata: Metadata = buildPageMetadata({ title, description, path, image: ogImages.channelLetters, type: "article" });
+export const metadata: Metadata = buildPageMetadata({ title: seoTitle, description, path, image: ogImages.channelLetters, type: "article" });
 
 export default function Layout({ children }: Readonly<{ children: React.ReactNode }>) {
   const url = `${siteConfig.url}${path}`;
