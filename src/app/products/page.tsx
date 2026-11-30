@@ -78,7 +78,9 @@ export default function ProductsPage() {
             {products.map((p, i) => (
               <div key={i} className="reveal group flex flex-col bg-white border border-slate-100 p-6 rounded-[1.5rem] shadow-sm hover:shadow-xl transition-all duration-300">
                 <div className="relative overflow-hidden rounded-[1rem] mb-6 h-72 bg-slate-100 border border-slate-50">
-                  <Image src={`/assets/images/${p.img}`} alt={p.title} fill sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                  <Link href={`/products/${p.id}`} className="absolute inset-0 block rounded-[1rem] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600" aria-label={`View ${p.title} details`}>
+                    <Image src={`/assets/images/${p.img}`} alt={p.title} fill sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                  </Link>
                 </div>
                 <h3 className="text-xl font-black mb-3 text-slate-900 uppercase">{p.title}</h3>
                 <p className="text-slate-500 text-sm leading-relaxed mb-8 font-medium">{p.desc}</p>
