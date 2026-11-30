@@ -110,10 +110,9 @@ export default function MetalAcrylicLogoSignPage() {
                 MOQ 1 set <span className="px-2 text-blue-400">·</span> Free design mockup <span className="px-2 text-blue-400">·</span> Typical production 7–15 days after specification approval
               </p>
             </div>
-            <div className="reveal visible relative">
+            <div className="reveal visible relative mx-auto w-full max-w-[500px]">
               <div className="absolute -inset-4 bg-blue-500/20 blur-3xl rounded-full"></div>
-              <Image src="/assets/images/metal-acrylic/reception-logo-concept.png" alt="Concept visualization of a layered metal and acrylic logo sign in a reception interior" width={1536} height={1024} priority sizes="(min-width: 1334px) 640px, (min-width: 1024px) 45vw, calc(100vw - 48px)" className="relative rounded-[2.5rem] shadow-2xl border-4 border-white/5 object-cover w-full h-[420px] lg:h-[500px]" />
-              <span className="absolute bottom-5 right-5 rounded-full border border-white/20 bg-slate-950/80 px-4 py-2 text-[10px] font-black uppercase tracking-[0.16em] text-white backdrop-blur">Concept visualization</span>
+              <Image src="/assets/images/cat-metal.jpg" alt="Black metal and acrylic accessible restroom sign with raised lettering and Braille" width={1080} height={1080} priority sizes="(min-width: 1024px) 500px, calc(100vw - 48px)" className="relative aspect-square w-full rounded-[2.5rem] border-4 border-white/5 object-cover shadow-2xl" />
             </div>
           </div>
         </section>

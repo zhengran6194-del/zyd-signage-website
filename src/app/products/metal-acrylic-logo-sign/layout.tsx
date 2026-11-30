@@ -16,7 +16,7 @@ export default function Layout({ children }: Readonly<{ children: React.ReactNod
         name="Custom Acrylic & Metal Logo Panels"
         description="Factory-direct acrylic and metal logo panels and dimensional signs for reception areas, branded interiors, and commercial projects."
         path="/products/metal-acrylic-logo-sign"
-         image="/assets/images/metal-acrylic/reception-logo-concept.png"
+         image="/assets/images/cat-metal.jpg"
          category="Custom metal and acrylic logo panels and logo signs"
          material="Stainless steel, aluminum, coated sheet and acrylic"
        />
