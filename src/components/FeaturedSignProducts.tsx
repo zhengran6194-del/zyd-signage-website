@@ -43,18 +43,25 @@ const products = [
     "image": "custom-planter-box.jpg",
     "path": "custom-planter-box",
     "product": "planter"
+  },
+  {
+    "title": "Outdoor Waste Bins",
+    "text": "Custom outdoor litter and recycling bins for commercial sites.",
+    "image": "waste-bin/products/zyd-ch-0001.webp",
+    "path": "outdoor-waste-bin",
+    "product": "waste"
   }
 ];
 
 export default function FeaturedSignProducts() {
   return <section className="bg-white py-10 lg:py-14" aria-labelledby="featured-sign-products">
-    <div className="w-[92%] max-w-[1440px] mx-auto">
+    <div className="w-[92%] max-w-[1740px] mx-auto">
       <p className="text-xs font-black uppercase tracking-widest text-blue-700 mb-2">Commercial products</p>
       <div className="flex flex-wrap items-end justify-between gap-3 mb-6">
         <h2 id="featured-sign-products" className="text-2xl lg:text-3xl font-black text-slate-950">Built for your commercial project</h2>
         <Link href="/products" className="text-sm font-bold text-blue-700 underline underline-offset-4">All products →</Link>
       </div>
-      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-6 gap-3 lg:gap-4">
+      <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 2xl:grid-cols-7 gap-3 lg:gap-4">
         {products.map((product) => <article key={product.product} className="group min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-white flex flex-col shadow-sm transition-shadow hover:shadow-md">
           <Link href={'/products/' + product.path} className="block relative aspect-square overflow-hidden bg-slate-100"><Image src={'/assets/images/' + product.image} alt={product.title} fill sizes="(min-width: 1536px) 225px, (min-width: 1024px) 16vw, (min-width: 640px) 31vw, 46vw" className="object-cover transition-transform duration-300 group-hover:scale-105" /></Link>
           <div className="p-3 lg:p-4 flex flex-col flex-1">
