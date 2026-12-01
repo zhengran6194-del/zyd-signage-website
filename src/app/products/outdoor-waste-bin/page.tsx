@@ -81,15 +81,15 @@ export default function OutdoorWasteBinPage() {
               <h2 className="mb-4 text-3xl font-black uppercase tracking-tight text-slate-900 lg:text-4xl">Explore 48 outdoor bin designs</h2>
               <p className="leading-relaxed text-slate-600">Each product photo has a reference code from ZYD-CH-0001 to ZYD-CH-0048. Click an image to view it larger, then mention its code, quantity, finish direction and destination when requesting a project quotation.</p>
             </div>
-            <div className="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 2xl:grid-cols-6">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 2xl:grid-cols-4">
               {wasteBinProducts.map((product) => (
                 <figure key={product.code} className="overflow-hidden rounded-2xl border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-lg">
                   <a href={product.src} target="_blank" rel="noreferrer" aria-label={`Open full-size product image ${product.code}`} className="relative block aspect-[4/3] bg-slate-50 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600">
-                    <Image src={product.src} alt={product.alt} fill sizes="(min-width: 1536px) 16vw, (min-width: 1024px) 25vw, (min-width: 640px) 33vw, 50vw" className="object-contain p-2 transition-transform duration-300 hover:scale-[1.03]" />
+                    <Image src={product.src} alt={product.alt} fill sizes="(min-width: 1280px) 25vw, (min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-contain p-4 transition-transform duration-300 hover:scale-[1.03]" />
                   </a>
-                  <figcaption className="flex items-center justify-between gap-2 px-3 py-3 sm:px-4">
-                    <span className="text-xs font-black tracking-wide text-slate-900 sm:text-sm">{product.code}</span>
-                    <span className="text-[10px] font-semibold text-blue-700 sm:text-xs">View image ↗</span>
+                  <figcaption className="flex items-center justify-between gap-2 px-4 py-4 sm:px-5">
+                    <span className="text-sm font-black tracking-wide text-slate-900 sm:text-base">{product.code}</span>
+                    <span className="text-xs font-semibold text-blue-700 sm:text-sm">View image ↗</span>
                   </figcaption>
                 </figure>
               ))}
