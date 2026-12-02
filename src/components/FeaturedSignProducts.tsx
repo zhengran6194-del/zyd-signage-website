@@ -47,7 +47,7 @@ const products = [
   {
     "title": "Outdoor Waste Bins",
     "text": "Custom outdoor litter and recycling bins for commercial sites.",
-    "image": "waste-bin/products/zyd-ch-0001.webp",
+    "image": "waste-bin/homepage-custom-logo-bin.webp",
     "path": "outdoor-waste-bin",
     "product": "waste"
   }
