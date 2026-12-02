@@ -117,6 +117,20 @@ export default function MetalAcrylicLogoSignPage() {
           </div>
         </section>
 
+        {/* Direct buyer answer placed near the top for people and text-first crawlers. */}
+        <section className="section bg-slate-100">
+          <div className="container max-w-6xl">
+            <div className="bg-slate-950 text-white rounded-[3rem] p-10 lg:p-14 relative overflow-hidden">
+              <div className="absolute -top-16 -right-16 w-64 h-64 bg-blue-500/10 blur-3xl rounded-full"></div>
+              <h2 className="text-blue-400 font-black uppercase tracking-[0.12em] text-xl lg:text-2xl mb-5">What are custom acrylic and metal logo panels?</h2>
+              <p className="text-lg lg:text-xl text-slate-200 leading-relaxed font-semibold max-w-4xl">
+                They are made-to-order dimensional brand signs that combine metal parts with acrylic faces or layers for reception walls, boardrooms, storefronts and commercial interiors. ZYD manufactures them in Dalian, China. Minimum order is 1 set; typical production takes 7–15 days after artwork and specifications are approved. Final price depends on dimensions, material, finish, mounting and quantity, so each project is quoted to its scope.
+              </p>
+              <p className="mt-5 text-xs font-semibold text-slate-400"><time dateTime="2026-12-02">Reviewed 2 December 2026</time></p>
+            </div>
+          </div>
+        </section>
+
         {/* 2. Product imagery: clearly separate real samples from visual concepts */}
         <section className="section bg-white">
           <div className="container">
@@ -139,20 +153,7 @@ export default function MetalAcrylicLogoSignPage() {
           </div>
         </section>
 
-        {/* 3. Direct answer block */}
-        <section className="section bg-slate-100">
-          <div className="container max-w-6xl">
-            <div className="bg-slate-950 text-white rounded-[3rem] p-10 lg:p-14 relative overflow-hidden">
-              <div className="absolute -top-16 -right-16 w-64 h-64 bg-blue-500/10 blur-3xl rounded-full"></div>
-              <div className="text-blue-400 font-black uppercase tracking-[0.3em] text-xs mb-5">Acrylic and metal logo panels: the short answer</div>
-              <p className="text-xl lg:text-2xl text-slate-200 leading-relaxed font-semibold max-w-4xl">
-                Acrylic and metal logo panels reproduce a brand mark as a physical, layered object rather than a flat print, adding depth and shadow to reception walls, storefronts, and branded interiors. As a Dalian-based manufacturer, ZYD reviews artwork, dimensions, finish, mounting, and delivery destination before preparing a project quote.
-              </p>
-            </div>
-          </div>
-        </section>
-
-        {/* 4. Buyer-question sections */}
+        {/* 3. Buyer-question sections */}
         <section className="section bg-slate-100 pt-0">
           <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
