@@ -33,12 +33,6 @@ export default function Footer() {
   const linkClass = 'text-sm text-slate-600 hover:text-blue-600 font-bold transition-all tracking-tight';
   const headingClass = 'text-blue-950 font-black text-[11px] uppercase tracking-[0.3em] mb-12 border-b-2 border-slate-200 pb-4 inline-block';
 
-  const handleWhatsApp = (e: React.MouseEvent<HTMLAnchorElement>, message: string) => {
-    e.preventDefault();
-    const url = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(message)}`;
-    window.open(url, '_blank');
-  };
-
   const scrollToTop = (e: React.MouseEvent<HTMLAnchorElement>) => {
     e.preventDefault();
     window.scrollTo({ top: 0, behavior: 'smooth' });
@@ -139,8 +133,9 @@ export default function Footer() {
       {/* WhatsApp Floating Icon */}
       <a 
         className={`floating-whatsapp ${formVisible ? "mobile-form-visible" : ""}`} 
-        href="#contact" 
-        onClick={(e) => handleWhatsApp(e, whatsappMessage)}
+        href={`https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`}
+        target="_blank"
+        rel="noreferrer"
         aria-label={copy.whatsappAria}
       >
         <Image src="/assets/images/whatsapp-icon-3d.jpg" alt="WhatsApp" width={1254} height={1254} sizes="(max-width: 1024px) 65px, 100px" />
