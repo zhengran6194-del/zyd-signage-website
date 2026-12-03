@@ -72,15 +72,16 @@ export default function MedicalSignagePage() {
           </div>
         </section>
 
-        {/* 2. Direct answer block */}
+        {/* 2. Direct answer block for the healthcare signage buyer query */}
         <section className="section bg-slate-100">
           <div className="container max-w-6xl">
             <div className="bg-slate-950 text-white rounded-[3rem] p-10 lg:p-14 relative overflow-hidden">
               <div className="absolute -top-16 -right-16 w-64 h-64 bg-blue-500/10 blur-3xl rounded-full"></div>
-              <div className="text-blue-400 font-black uppercase tracking-[0.3em] text-xs mb-5">Healthcare and specialty signage: the short answer</div>
-              <p className="text-xl lg:text-2xl text-slate-200 leading-relaxed font-semibold max-w-4xl">
-                Medical signage succeeds when a visitor can find the right department without asking for help and staff can update a room name without replacing the wall. The system combines clear directional panels with modular room and department identification, specified for the cleaning routine and mounting conditions of each care area.
+              <h2 className="text-blue-400 font-black uppercase tracking-[0.12em] text-xl lg:text-2xl mb-5">What does a healthcare signage manufacturer supply?</h2>
+              <p className="text-lg lg:text-xl text-slate-200 leading-relaxed font-semibold max-w-4xl">
+                A healthcare signage manufacturer coordinates wayfinding, room and department signs, directories, and related identification for hospitals and clinics. ZYD makes project-specific signage in Dalian, China. The minimum order is 1 set and typical production takes 7–15 days after artwork and specifications are confirmed; the schedule depends on the sign package and quantity. Send a floor plan or department list, sign types and quantities, mounting details, accessibility requirements, and destination to scope a quote.
               </p>
+              <p className="mt-5 text-xs font-semibold text-slate-400"><time dateTime="2026-12-03">Reviewed 3 December 2026</time></p>
             </div>
           </div>
         </section>
