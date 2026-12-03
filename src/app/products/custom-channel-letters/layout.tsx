@@ -5,9 +5,9 @@ import ProductJsonLd from "@/components/ProductJsonLd";
 // No `languages` here on purpose: this product has no Japanese page, so an
 // alternate pointing at /ja/products/custom-channel-letters would advertise a
 // URL that does not exist. The pair is added when the Japanese page is built.
-const title = "Custom Channel Letter Sign Manufacturer | Front-Lit LED";
+const title = "Front-Lit LED Channel Letter Signs | Custom Manufacturer";
 const description =
-  "Custom front-lit LED channel letters from ZYD for global B2B projects. Share artwork, dimensions and mounting details for a free design review.";
+  "Custom front-lit LED channel letter signs for commercial projects. ZYD manufactures acrylic-face and metal-return letters; send artwork, size, quantity and destination for a free design review.";
 
 export const metadata: Metadata = buildPageMetadata({
   title,

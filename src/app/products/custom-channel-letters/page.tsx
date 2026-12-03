@@ -23,6 +23,10 @@ const faqs = [
     answer: 'A front-lit channel letter is a fabricated letter with a translucent face that is lit from inside the letter body. The light passes through the face, so the letter itself glows while the wall behind it stays dark. That is the opposite of a halo-lit (rear-glow) letter, where the face stays unlit and the light is thrown back onto the wall.',
   },
   {
+    question: 'Does ZYD manufacture custom LED channel letter signs?',
+    answer: 'Yes. ZYD manufactures custom front-lit LED channel letter signs for commercial projects. The acrylic face, formed metal return, LED layout, finish and mounting details are confirmed against the approved project drawing. Send vector artwork, letter height, quantity, site photos and destination for a quotation review.',
+  },
+  {
     question: 'How is the illumination built inside the letter?',
     answer: 'The letter body carries LED modules mounted on the interior of the return and wired back to a remote power supply. Module spacing and the depth of the return are set against the letter size and the face material, so the face reads evenly instead of in bright patches. The layout is drawn on the shop drawing that precedes production.',
   },
@@ -81,10 +85,10 @@ export default function FrontLitChannelLettersPage() {
             <div>
               <div className="eyebrow text-blue-400 font-black tracking-widest uppercase mb-4 text-sm">Illuminated Face Fabrication</div>
               <h1 className="text-4xl lg:text-5xl font-black mb-6 leading-tight tracking-tight uppercase">
-                Custom <span className="text-blue-500 italic">Front-Lit</span> <br/>Channel Letters
+                Custom <span className="text-blue-500 italic">Front-Lit LED</span> <br/>Channel Letter Signs
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                ZYD is a custom channel letter sign manufacturer in Dalian, China. We fabricate front-lit LED channel letters with acrylic faces and formed metal returns to each project brief.
+                ZYD manufactures custom front-lit LED channel letter signs in Dalian, China for commercial branding projects. Each set combines a translucent acrylic face, formed metal returns and an LED layout specified to the approved drawing.
               </p>
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
                 <Link

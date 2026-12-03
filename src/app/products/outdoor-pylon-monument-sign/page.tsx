@@ -21,6 +21,10 @@ const faqs = [
   },
 
   {
+    question: 'What is a pylon sign?',
+    answer: 'A pylon sign is a freestanding sign raised above ground on a structural support, used to identify a property or business from an approach road. Custom pylon signs can include illuminated branding and a multi-tenant directory. Overall height, foundation and wind-load requirements must be coordinated with the local project engineer and site approvals.',
+  },
+  {
     question: 'What is the difference between a pylon sign and a monument sign?',
     answer: 'A pylon sign is a tall, freestanding identification structure usually chosen when the sign must be read from a distance or above surrounding objects. A monument sign is a lower, broader structure integrated with the site and landscape. The right choice depends on approach distance, permitted height, site context, and the message hierarchy.',
   },
@@ -58,7 +62,7 @@ export default function OutdoorPylonMonumentSignPage() {
                 Custom Pylon Signs &amp; <span className="text-blue-500 italic">Tenant Directories</span>
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                Custom illuminated entrance signs and multi-tenant directories for dealerships, shopping centers and commercial properties. Our team plans, designs and manufactures your sign to the agreed dimensions, tenant layout, lighting and finish.
+                Custom outdoor pylon signs identify commercial properties from the road, with optional illumination and multi-tenant directories for dealerships, shopping centers and business sites. ZYD manufactures each sign to the agreed dimensions, tenant layout, lighting and finish.
               </p>
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
                 <Link

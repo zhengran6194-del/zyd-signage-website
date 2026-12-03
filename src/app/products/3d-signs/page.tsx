@@ -51,6 +51,11 @@ const faqs = [
       'A 3D sign uses raised, fabricated letters, logos, or panels to create visible depth from the mounting surface. It can be illuminated or non-illuminated, depending on the location, viewing distance, and desired appearance.',
   },
   {
+    question: 'Can a custom 3D sign include a logo as well as letters?',
+    answer:
+      'Yes. A custom 3D sign can combine raised letters, a dimensional logo and separate panel elements. The artwork, overall size, material, finish, lighting direction and mounting surface determine how those parts are fabricated and assembled. Share the vector artwork and a site photo so the factory can review the full composition.',
+  },
+  {
     question: 'Which 3D sign is right for a storefront or reception wall?',
     answer:
       'For bright, readable storefront lettering, compare front-lit channel letters. For a softer wall glow, compare halo-lit metal letters. For a reception logo or plaque composition, compare metal and acrylic logo panels. The wall, viewing distance, lighting conditions, and artwork help determine the construction.',
@@ -115,9 +120,9 @@ export default function Custom3DSignsPage() {
           <div className="mx-auto grid max-w-7xl gap-12 px-6 py-16 md:grid-cols-2 md:items-center md:px-10 md:py-24">
             <div>
               <p className="mb-4 text-xs font-black uppercase tracking-[0.24em] text-blue-400">Dimensional signage · Factory direct</p>
-              <h1 className="mb-6 text-4xl font-black uppercase leading-tight tracking-tight md:text-5xl">Custom 3D Signs for Commercial Projects</h1>
+              <h1 className="mb-6 text-4xl font-black uppercase leading-tight tracking-tight md:text-5xl">Custom 3D Signs and Dimensional Logos for Commercial Projects</h1>
               <p className="mb-6 max-w-2xl text-lg leading-relaxed text-slate-300">
-                A 3D sign adds depth with raised letters, logos, or panels. Choose front lighting, a rear wall glow, or a non-illuminated metal and acrylic build around the site and the way the sign needs to be read.
+                Custom 3D signs add depth with raised letters, logos or panels. For commercial buildings, storefronts and reception walls, choose front-lit channel letters, halo-lit metal letters, or non-illuminated acrylic and metal logo panels according to the site and viewing conditions.
               </p>
               <p className="mb-8 max-w-2xl leading-relaxed text-slate-300">
                 ZYD manufactures project-specific signage in Dalian, China. Compare the three common constructions below, then send artwork, dimensions, quantity, finish direction, and site photos for a scope review.
