@@ -51,6 +51,7 @@ export default function ProductsPage() {
               <h2 className="text-2xl font-black mb-4 text-slate-900 uppercase tracking-tight">Fourteen product families from one factory</h2>
               <p className="text-slate-600 leading-relaxed font-medium text-sm">
                 The range covers architectural wayfinding and Braille signage, medical care signage, halo-lit metal letters, ultra-slim LED light boxes, LED neon, metal and acrylic logo signs, outdoor pylon and monument signs, landscape furniture, and street furniture such as waste bins, planter boxes, desk signs and A-frame signs. They are listed together because a project usually buys several at once and can take them from one factory under one drawing set and one delivery scope.
+                {' '}For buyers comparing dimensional lettering and logo options, see our <Link href="/products/3d-signs" className="font-black text-blue-700 underline decoration-blue-300 underline-offset-4 hover:text-blue-900">custom 3D signs overview</Link>.
               </p>
             </div>
             <div className="reveal">
