@@ -8,8 +8,8 @@ const photos = {
     {src:'channel-letters-custom-logo-workshop.jpg',width:1440,height:1080,title:'Letters and a separate logo element',text:'A shaped illuminated logo and individual lettering form one coordinated set. Logo geometry and letter count belong in the quotation brief.',alt:'Custom red illuminated logo beside dimensional lettering during a workshop check'},
   ],
   halo: [
-    {src:'halo-letters-infinite-workshop.jpg',width:1706,height:1279,title:'Dark faces with warm rear glow',text:'The lettering and shaped logo are illuminated from behind. This workshop view shows the appearance against a temporary backing, not a finished wall.',alt:'Infinite Automation dark-faced dimensional letters and shaped logo with warm halo illumination in the workshop'},
-    {src:'halo-letters-properties-workshop.jpg',width:1441,height:1080,title:'Lettering, graphic and outline details',text:'A property-brand sign combines lettering with roofline and icon elements. Include every illuminated element when requesting a quotation.',alt:'Cashflow Properties lettering with roofline and icon shapes showing warm rear illumination on a workshop bench'},
+    {src:'halo-lit-blue-letters-workshop.webp',width:1800,height:1350,title:'Blue dimensional letters with a rear glow',text:'A close workshop view shows the depth of the blue letter faces and the white illumination behind the returns.',alt:'Large blue dimensional sign letters with white rear illumination on a workshop bench'},
+    {src:'halo-lit-running-training-workshop.webp',width:1706,height:1279,title:'Brushed metal letters during a lighting check',text:'This workshop set shows individual metal letters with a soft white halo. The final appearance depends on the mounting surface and standoff.',alt:'Brushed metal RUNNING TRAINING letters with white halo illumination during a workshop check'},
   ],
 };
 

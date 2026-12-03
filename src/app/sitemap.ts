@@ -72,7 +72,7 @@ const lastModifiedByRoute: Record<string, string> = {
   "/products/architectural-wayfinding-system": "2026-11-28",
   "/products/complete-signage-system": "2026-11-28",
   "/products/custom-channel-letters": "2026-11-28",
-  "/products/custom-halo-lit-letters": "2026-11-28",
+  "/products/custom-halo-lit-letters": "2026-12-03",
   "/products/custom-landscape-furniture": "2026-11-28",
   "/products/custom-led-neon-sign": "2026-11-28",
   "/products/medical-care-signage": "2026-12-03",
