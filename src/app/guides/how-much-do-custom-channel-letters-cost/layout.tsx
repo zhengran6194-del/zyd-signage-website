@@ -3,7 +3,7 @@ import { buildPageMetadata, ogImages, siteConfig } from "@/config/site";
 import JsonLd from "@/components/JsonLd";
 
 const path = "/guides/how-much-do-custom-channel-letters-cost";
-const title = "Average Cost of Channel Letter Signs: What Affects the Quote?";
+const title = "Channel Letter Sign Cost: What Affects Your Quote?";
 const description = "Average channel letter sign cost depends on size, letter count, lighting, material, mounting and delivery. See what to include in an itemized quote.";
 
 export const metadata: Metadata = buildPageMetadata({ title, description, path, image: ogImages.channelLetters, type: "article" });
@@ -16,7 +16,7 @@ export default function Layout({ children }: Readonly<{ children: React.ReactNod
       { "@type": "ListItem", position: 2, name: "Guides", item: `${siteConfig.url}/guides` },
       { "@type": "ListItem", position: 3, name: title, item: url },
     ] },
-    { "@type": "Article", "@id": `${url}#article`, headline: title, description, mainEntityOfPage: url, author: { "@type": "Person", name: "Aaron" }, publisher: { "@id": `${siteConfig.url}/#organization` }, datePublished: "2026-09-07", dateModified: "2026-11-17" },
+    { "@type": "Article", "@id": `${url}#article`, headline: title, description, mainEntityOfPage: url, author: { "@type": "Person", name: "Aaron" }, publisher: { "@id": `${siteConfig.url}/#organization` }, datePublished: "2026-09-07", dateModified: "2026-12-07" },
   ] };
   return <><JsonLd data={data} />{children}</>;
 }

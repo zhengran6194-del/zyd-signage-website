@@ -27,6 +27,10 @@ const faqs = [
     answer: 'Yes. ZYD manufactures custom front-lit LED channel letter signs for commercial projects. The acrylic face, formed metal return, LED layout, finish and mounting details are confirmed against the approved project drawing. Send vector artwork, letter height, quantity, site photos and destination for a quotation review.',
   },
   {
+    question: 'Can sign companies order channel letters wholesale?',
+    answer: 'Yes. Sign companies and multi-location buyers can request project pricing for one set or a larger rollout. Quotes are based on the approved artwork, letter dimensions, lighting, finish, mounting details, quantity and delivery destination; ZYD does not publish a one-price-fits-all wholesale list. Send your current brief, even if some specifications still need review.',
+  },
+  {
     question: 'How is the illumination built inside the letter?',
     answer: 'The letter body carries LED modules mounted on the interior of the return and wired back to a remote power supply. Module spacing and the depth of the return are set against the letter size and the face material, so the face reads evenly instead of in bright patches. The layout is drawn on the shop drawing that precedes production.',
   },

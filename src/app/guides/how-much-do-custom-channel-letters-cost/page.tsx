@@ -1,13 +1,13 @@
 import GuideArticle, { type GuideArticleData } from '@/components/GuideArticle';
 
 const guide: GuideArticleData = {
-  "title": "Average Cost of Channel Letter Signs: What Affects the Quote?",
+  "title": "Channel Letter Sign Cost: What Affects Your Quote?",
   "category": "Channel Letter Pricing Guide",
   "description": "Average channel letter sign cost depends on size, letter count, lighting, material, mounting and delivery. See what to include in an itemized quote.",
-  "updated": "Nov 11, 2026",
-  "directAnswer": "Channel letter signs are quoted to your design: letter size and count, front-lit or halo-lit construction, materials, mounting and destination all affect the cost. Compare three separate amounts: factory fabrication, packing and delivery, and local installation. For a ZYD quotation, send your artwork, approximate dimensions, quantity, wall photo and destination. There is no single price that represents every custom sign; this guide explains the cost inputs and what to include in your request.",
+  "updated": "Dec 7, 2026",
+  "directAnswer": "Channel letter sign cost depends on the letter size and count, front-lit or halo-lit construction, materials, mounting and destination. Compare three separate amounts: factory fabrication, packing and delivery, and local installation. For a ZYD quotation, send your artwork, approximate dimensions, quantity, wall photo and destination. There is no single price that represents every custom sign; this guide explains the cost inputs and what to include in your request.",
   "introParagraphs": [
-    "If you are searching for the average cost of channel letter signs, first decide which total you need. A price per letter can help compare identical letters, but it cannot describe an entire storefront project unless the letter count, height, construction and included services are stated. Use the breakdown below to ask suppliers and your local installer for the same scope."
+      "If you are comparing channel letter sign cost, first decide which total you need. A price per letter can help compare identical letters, but it cannot describe an entire storefront project unless the letter count, height, construction and included services are stated. Use the breakdown below to ask suppliers and your local installer for the same scope."
   ],
   "sections": [
     {
