@@ -9,6 +9,10 @@ import RelatedCaseStudy from '@/components/RelatedCaseStudy';
 
 const faqs = [
   {
+    question: 'Can you make custom LED light box signs for businesses?',
+    answer: 'Yes. Custom LED light box signs can be specified for retail, hospitality, transport, and commercial interiors or exteriors. Share the panel dimensions, artwork, mounting depth, lighting direction, site exposure, quantity, and ship-to country so the frame, face, sealing, and fixing can be reviewed for the project.',
+  },
+  {
     question: 'What makes a light box "ultra-slim"?',
     answer: 'The profile depth comes from edge-lighting the graphic panel instead of placing modules behind it. A slimmer box suits shallow fascias, framed walls, and interior applications where a deep cabinet would sit proud of the surface. The achievable depth depends on the panel size and the required brightness.',
   },
@@ -46,7 +50,7 @@ export default function UltraSlimLightBoxPage() {
                 Ultra-Slim <span className="text-blue-500 italic">LED</span> <br/>Light Boxes
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                Edge-lit illuminated panels for retail fascias, transport interiors, and corporate lobbies.
+                Custom LED light box signs for business, retail fascias, transport interiors, and corporate lobbies. Choose an ultra-slim edge-lit panel or a projecting sign to suit the mounting depth and viewing direction.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link

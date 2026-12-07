@@ -29,6 +29,10 @@ const faqs = [
     answer: 'A pylon sign is a tall, freestanding identification structure usually chosen when the sign must be read from a distance or above surrounding objects. A monument sign is a lower, broader structure integrated with the site and landscape. The right choice depends on approach distance, permitted height, site context, and the message hierarchy.',
   },
   {
+    question: 'What affects the cost of a custom pylon sign?',
+    answer: 'Pylon sign cost depends on the overall dimensions, single- or double-sided display, tenant-panel layout, illumination, internal structure, finish, packing, and delivery destination. Send the approximate size, site photos, tenant count, lighting preference, quantity, and destination for an itemized project quotation. See the pylon sign cost guide for the main quote inputs.',
+  },
+  {
     question: 'Do you provide wind load calculations and foundation specifications?',
     answer: 'Provide the site location, dimensions and local structural criteria with the brief. Agree who supplies structural calculations, foundation design and local approval services. Fabrication drawings and anchor interfaces must be coordinated with the responsible local engineer; these services are not automatically included in every quotation.',
   },

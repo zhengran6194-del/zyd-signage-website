@@ -9,6 +9,10 @@ import RelatedCaseStudy from '@/components/RelatedCaseStudy';
 
 const faqs = [
   {
+    question: 'Are you an outdoor trash can manufacturer for commercial projects?',
+    answer: 'Yes. ZYD manufactures custom outdoor trash cans and waste bins for commercial sites, public spaces, hospitality, and landscape projects. Choose a reference from the 48-model range, then confirm the dimensions, capacity, openings, material, finish, quantity, and ship-to country for a project quotation.',
+  },
+  {
     question: 'What information is needed for an outdoor waste bin quotation?',
     answer: 'Send the number of separation streams, the dimensions or capacity you need to serve, the opening type, the fixing method, the finish direction, the target quantity, and the ship-to country. Minimum order quantity is 1 set, and typical production lead time is 7–15 days depending on quantity and finish.',
   },
@@ -57,7 +61,7 @@ export default function OutdoorWasteBinPage() {
                 Custom <span className="text-blue-500 italic">Outdoor</span> <br />Waste Bin
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                A refined waste bin solution for hotels, commercial spaces, and public environments. Coordinate the visible form, branding, and project requirements directly with our factory team.
+                ZYD manufactures custom outdoor trash cans and commercial waste bins for hotels, public spaces, and landscape projects. Browse 48 product references, then coordinate the dimensions, branding, finish, and project requirements directly with our factory team.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link href="/contact?product=waste" className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide">
