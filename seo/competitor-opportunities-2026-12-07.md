@@ -31,6 +31,30 @@
 - LC has product collection pages for light boxes and illuminated letters, plus comparison/cost articles such as pylon sign cost and pylon-vs-monument. This connects category discovery to buyer education. ZYD already has equivalent cost, procurement, and comparison guides; point each guide to one relevant product and quote route.
 - The visible US LC overview was substantially brand-led. Exclude `lc sign`, `lc signage`, and other competitor-brand searches when prioritizing generic buyer keywords.
 
+## Additional competitor set supplied on 2026-12-07
+
+The five new domains are not all like-for-like competitors. Their live website structure is useful for conversion and content patterns, but this is not a Semrush rankings export for those five domains:
+
+| Domain | Business fit | What the live site emphasizes | What ZYD can adapt |
+| --- | --- | --- | --- |
+| [zigosign.com](https://www.zigosign.com/) | Chinese signage manufacturer; close project competitor | Product families plus solution pages for hotels, offices, malls, transport, hospitals and public projects; design, production and installation scope | Organize project evidence by buyer sector and link each case to the relevant product page and quote path. Do not claim installation in markets where ZYD only supplies products. |
+| [hicensign.com](https://hicensign.com/) | Chinese custom sign manufacturer; close product competitor | Separate front-lit, backlit and 3D letters; manufacturing process, certificates, quality control, wholesale and turnkey pathways | Make product distinctions easy to scan and connect materials, lighting and mounting options to factory photos, drawings and RFQ requirements. Only publish certifications and services that ZYD can document. |
+| [huirensigns.com](https://www.huirensigns.com/) | Chinese OEM sign factory; close product competitor | Product taxonomy by sign type and illumination; wholesale/distributor pathway; homepage publishes operational proof points | Give qualified trade buyers a clear OEM/project inquiry route. Use verifiable ZYD production and delivery data only; avoid copying unverified competitor metrics. |
+| [signs.com](https://www.signs.com/) | US online sign retailer; useful conversion benchmark, not factory-direct peer | Large product taxonomy, design tools, price calculator, sample pack, order support, bulk/corporate portal | Adapt practical quote aids: a short project brief checklist, specification upload guidance, and a clear multi-location/brand rollout route. Keep the site positioned for custom B2B projects rather than low-cost one-off retail. |
+| [buildasign.com](https://www.buildasign.com/) | US online sign retailer; useful conversion benchmark, not factory-direct peer | Product-led browsing, corporate pricing, expert design help, free artwork check, order support | Explain the inquiry steps and what buyers should send (artwork, dimensions, quantity, finish/lighting, mounting/site photos and destination) near product CTAs. This fits ZYD's existing quote workflow. |
+
+### Public Semrush visibility that can be verified
+
+- Public Semrush Traffic Analytics snapshots surfaced for February 2026 show Signs.com at about 183.04K estimated organic visits and BuildASign at about 97.88K. These are stale public snapshots, not the account's current US desktop Domain Overview/Organic Rankings exports. The sites are retail/e-commerce models, so their overall traffic should not be used as ZYD's target or as evidence of B2B sign-factory keyword demand.
+- The public pages did not return verifiable domain-specific organic keyword lists or top-ranking URLs for ZIGO, Hicen or Huiren. The supplied Keyword Gap CSV does not include any of these five new domains; it compares only ZYD, LC Sign and COSUN. Therefore no exact Semrush keyword or page-traffic claims are made for the three factories.
+- Semrush's own methodology says Domain Analytics estimates organic visits from ranking positions and search volume, while Traffic Analytics uses clickstream estimates for site visits; use one report type, device and geography consistently when comparing competitors. Treat both as estimates, and use Google Search Console for ZYD's actual impressions/clicks.
+
+### Implementation decision
+
+- Keep the existing product landing pages and quote CTAs as the main destinations for commercial terms already validated in the ZYD/LC/COSUN gap export. This pass does not create duplicate landing pages from competitor menu labels alone.
+- The conversion lessons above support improvements already implemented on the channel-letter page (project-based pricing and a sign-company buyer FAQ) and pylon page metadata. Next safe content improvement is to place quote-input guidance beside the relevant existing product CTA, using only confirmed ZYD requirements and service scope.
+- To rank the new five domains by high-converting keywords and their traffic-driving pages inside the user's Semrush account, export each domain's US desktop Organic Research → Positions and Pages reports, and optionally the Domain Overview export. The current account UI is not available to this session; do not infer those missing figures from competitor website copy.
+
 ## Implemented in this pass
 
 - Added a visible FAQ and matching FAQ structured-data entry on `/products/custom-channel-letters`: sign companies and multi-location buyers can request project pricing, while clarifying that quotes depend on the approved scope and there is no fixed public wholesale price list.
@@ -48,6 +72,9 @@
 
 - User-provided Semrush Keyword Gap CSV and screenshots, 2026-12-01 to 2026-12-03.
 - User Semrush LC Sign Domain Overview and Top Pages, US desktop, 2026-12-05.
+- Public competitor homepages inspected 2026-12-07: ZIGO, Hicen, Huiren, Signs.com and BuildASign.
+- Public Semrush Traffic Analytics pages for [Signs.com](https://www.semrush.com/website/signs.com/overview/) and [BuildASign](https://www.semrush.com/website/buildasign.com/overview/); the surfaced snapshot is February 2026 and is used only as dated context.
+- [Semrush traffic estimates and Organic Rankings methodology](https://www.semrush.com/kb/1656-organic-traffic); [Domain Analytics vs. Traffic Analytics](https://www.semrush.com/kb/858-traffic-numbers-in-semrush).
 - [LC Sign frontlit channel letters and quote FAQ](https://lcsign.com/products/custom-signs/frontlit-channel-letters-signs/)
 - [LC Sign pylon-sign cost article](https://lcsign.com/blogs/product-facts/what-determines-the-cost-of-a-custom-pylon-sign)
 - [COSUN pylon signs](https://en.cosunsign.com/product/pylon-signs/)
