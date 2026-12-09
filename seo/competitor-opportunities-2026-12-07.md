@@ -1,5 +1,7 @@
 # Competitor SEO opportunities — 2026-12-07
 
+> **Update 2026-12-09:** Added Semrush US desktop Domain Overview exports for COSUN, ZIGO and HuiRen, plus the newer LC Sign US desktop screenshots. The initial snapshot below remains for historical context; newer figures and interpretations are in the dated update section at the end.
+
 ## Scope and confidence
 
 - Semrush Keyword Gap export: `gap.keywords_2026-12-03T08_47_48.056Z.csv`; US database, desktop, report snapshot shown as 2026-12-01; compared `zydsign.com`, `lcsign.com`, and `cosunsign.com`.
@@ -81,3 +83,124 @@ The five new domains are not all like-for-like competitors. Their live website s
 - [COSUN front-lit channel letter signs](https://en.cosunsign.com/product/front-lit-channel-letter-sign/)
 - [Semrush organic traffic estimate methodology](https://www.semrush.com/kb/1656-organic-traffic)
 - [Semrush Organic Rankings Positions report](https://www.semrush.com/kb/494-organic-rankings-positions-report)
+
+## Semrush evidence update — 2026-12-09
+
+### Scope and reading notes
+
+- COSUN, ZIGO and HuiRen PDFs are Semrush Domain Overview reports generated 2026-12-09, US database, desktop. Their Organic Research summary and ranking tables are US estimates, not global totals. Figures are snapshots, not audited analytics.
+- LC Sign screenshots show US desktop Domain Overview dated 2026-12-08 and Organic Rankings dated 2026-12-07. Do not compare its 9.5K rankings-table traffic directly with its overview's 17.3K without matching report type and date; both are Semrush estimates.
+- The PDFs are Domain Overview exports, not Organic Research → Pages exports. Only the LC screenshot supplies Top Pages traffic share. The other domains' page-level estimated traffic remains **待核验**.
+
+### Comparable US desktop snapshot
+
+| Domain | Semrush estimated organic traffic | Organic keywords | Traffic cost | Intent mix (keywords) | Interpretation |
+| --- | ---: | ---: | ---: | --- | --- |
+| [lcsign.com](https://lcsign.com/) | 17.3K overview (Dec 8); 9.5K Organic Rankings table (Dec 7) | 1.1K overview; 620 ranking table | $13.7K ranking table | Not present in supplied screenshots | Largest measured US search footprint in this evidence, but the Top Pages screenshot attributes 98.51% of traffic to the homepage, and leading terms are largely LC brand/navigation queries. Treat total traffic as brand-heavy, not as a product-page benchmark. |
+| [en.cosunsign.com](https://en.cosunsign.com/) | 500 | 505 | $1.5K | Informational 68.7%; commercial 25.1%; transactional 3.0%; navigational 3.2% | Strongest new factory peer in this US snapshot. Most estimated traffic is concentrated in a few terms; several are brand/acronym or informational. |
+| [zigosign.com](https://www.zigosign.com/) | 0 | 16 | $0 | Informational 78.9%; commercial 15.8%; transactional 0% | Relevant company/project-site architecture, but this PDF does not evidence meaningful US organic traffic. Use it for structure, not traffic performance. |
+| [huirensigns.com](https://www.huirensigns.com/) | 0 | 5 | $0 | Informational 28.6%; commercial 71.4%; transactional 0% | Has a small set of commercial-intent phrases but no estimated US traffic in the snapshot. The report's indexed-page list labels the homepage and several URLs “403 Forbidden”; verify Googlebot and user access before treating this as a live-site defect. |
+
+### Keyword and page evidence from the new reports
+
+| Domain | US keyword (as reported) | Position | Volume | Intent / meaning | Ranking URL / page recommendation |
+| --- | --- | ---: | ---: | --- | --- |
+| COSUN | `illuminated channel letters` | 2 | 390 | Product category; high relevance | `/product/front-lit-channel-letter-sign/` appears elsewhere in the supplied keyword-gap export for `front lit channel letters`; confirm exact URL for this query in Organic Research → Positions. Map to `/products/custom-channel-letters` and differentiate front-lit vs halo-lit. |
+| COSUN | `front lit channel letters` | 4 | 320 | Product category; high relevance | Confirmed competitor URL from keyword-gap export: `/product/front-lit-channel-letter-sign/`. Keep ZYD's front-lit intent on `/products/custom-channel-letters`. |
+| COSUN | `f/c/o` | 5 | 8,100 | Ambiguous acronym; likely low buyer value until SERP checked | URL not shown on PDF summary. Do not target from the volume alone. |
+| COSUN | `cosun sign` | 1 | 40 | Competitor brand/navigation | Exclude from ZYD acquisition priorities. |
+| COSUN | `fco meaning` | 2 | 260 | Informational/acronym | Not a current product-led opportunity. |
+| ZIGO | `commercial signage design experts` | 13 | 50 | Commercial, relevant to project buyers | URL not included on the summary page; inspect Positions before page-level imitation. Candidate ZYD destination: a commercial signage/project solutions page, if service scope matches. |
+| ZIGO | `luxury hotel signage` | 11 | 90 | Commercial/project research | URL not included. Candidate destination: hotel signage solution/case-study page with real project types and RFQ CTA. |
+| ZIGO | `illuminated pylon sign` | 39 | 110 | Commercial product query | URL not included. Candidate destination: `/products/outdoor-pylon-monument-sign`; expand with illumination, structure, site and quote-input details. |
+| ZIGO | `building wayfinding` | 69 | 40 | Informational/project planning | Candidate destination: `/products/architectural-wayfinding-system` plus a planning guide; no traffic evidenced in this snapshot. |
+| HuiRen | `led sign custom light boxes wholesale partners worldwide` | 23 / 85 (duplicate rows) | 260 | Commercial, awkwardly phrased | URL not included. Use natural buyer wording on the light-box page (custom LED light boxes for sign companies/distributors), not the competitor's exact phrase. |
+| HuiRen | `led sign custom wholesale partners worldwide architectural signage` | 45 | 110 | Commercial, awkwardly phrased | URL not included. Prefer a clear OEM/project inquiry section on the relevant category page. |
+| HuiRen | `led light acrylic text` | 43 | 50 | Product research | URL not included. Consider only if ZYD offers this exact construction. |
+| HuiRen | `led sign custom architectural signage wholesale partners worldwide` | 53 | 140 | Commercial, awkwardly phrased | URL not included. Candidate: architectural signage overview; do not copy keyword-stuffed language. |
+
+These reports give only each domain's five largest visible keywords and no keyword-level KD. Exact ranking URL, KD and traffic for new competitor phrases are therefore **待核验**. Prefer the already exported keyword-gap data for decisions with known volume/KD/URL metrics.
+
+### LC Sign page and ranking signals from supplied screenshots
+
+- Domain Overview, US desktop, 2026-12-08: Authority Score 23; estimated organic traffic 17.3K (-12%); 1.1K organic keywords (+1.9%); 2.3K referring domains; 3.5K backlinks; US share 69%. AI overview panel shows visibility 29, 164 mentions and 124 cited pages. These AI metrics are separate from Google organic clicks.
+- Organic Rankings, US desktop, 2026-12-07: 620 keywords, estimated traffic 9.5K (-17.98%), traffic cost $13.7K (-12.55%). Leading terms `lc signage`, `lc sign`, `lc signs`, `lcsign` and variants are brand/navigation. Do not treat them as generic demand.
+- Top Pages panel: `lcsign.com/` has 98.51% estimated traffic share and 163 keywords. Other visible pages each contribute under 0.3%: 3D sign collection (36 keywords), magnetic neon letters product (13), LED menu-board product (14), and front-lit letters product (2). The report does not establish exact current traffic for the truncated product URLs.
+- Non-brand examples visible in the positions screenshots: `lightbox advertising` (rank 2, volume 70, KD 9) to `shop.lcsign.com/collections/light-boxes`; `led light menu board` (rank 6, volume 170, KD 18) to `/products/led-menu-board-display-light-box-sign-for-bar-restaurant-drinks-shop`; `front lit letters` (rank 2, volume 70, KD 0) to `/products/custom-signs/frontlit-channel-letters-signs/`. These are useful page-structure examples, but the ranking page suggests different queries can map to a category or a single product.
+
+### Revised implementation priorities
+
+1. **Pylon and monument signs:** Keep `/products/outdoor-pylon-monument-sign` as the quote-focused product destination; strengthen it around `pylon sign` / `pylon signs` and the already evidenced cost cluster. Add a concise “what affects project cost” block and cross-link to `/guides/pylon-sign-cost`. The existing Semrush gap reports show 2,900 US monthly volume for `pylon sign` (CPC $8.05, KD 6) and COSUN positions 30–32 across pylon variants; the current Dec 9 PDF does not refresh those exact rows.
+2. **Channel letters:** Keep `/products/custom-channel-letters` as the front-lit and wholesale/project quote page; link a distinct halo-lit page rather than mixing the terms. COSUN's Dec 9 US report reinforces category relevance (`illuminated channel letters`, rank 2, volume 390; `front lit channel letters`, rank 4, volume 320). Maintain project-based RFQ language and include sign-company / multi-location inputs.
+3. **Commercial light boxes:** Use the existing `/products/ultra-slim-led-light-box` page as the buyer landing page and add links from the relevant light-box collection or menu-board content. LC's `lightbox advertising` and `led light menu board` mappings demonstrate category/product segmentation. Avoid cloning LC's retail shop layout; emphasize custom dimensions, illumination, installation context, packaging and RFQ.
+
+Keep the healthcare/wayfinding and waste-bin pages as the next cluster. New ZIGO hotel/wayfinding phrases are candidate topics, not validated volume opportunities. Do not create a page from a competitor acronym, brand query or awkward wholesale-stuffed keyword.
+
+### Follow-up exports needed for a complete competitor page plan
+
+- For COSUN, ZIGO and HuiRen: Semrush Organic Research → **Positions**, US desktop, export columns `Keyword`, `Intent`, `Position`, `Volume`, `KD%`, `CPC`, `Traffic`, `URL`, plus **Pages** with `URL`, `Traffic`, `Traffic share`, `Keywords`, `Top keyword`.
+- For LC Sign: repeat **Pages** and **Positions** using the same US database/device/date as the peers, excluding branded terms when comparing acquisition pages.
+- For ZYD: Search Console landing-page/query export (US filter, last 3 months) with impressions, clicks, CTR, average position, and conversion/enquiry source. Competitor Semrush cannot reveal actual inquiries or conversion rates.
+
+### New report sources
+
+- `C:/Users/MyPC/Downloads/Semrush-域名概览_(Desktop)-cosunsign_com-9th_Dec_2026.pdf` — Semrush Domain Overview, US desktop, generated 2026-12-09.
+- `C:/Users/MyPC/Downloads/Semrush-域名概览_(Desktop)-zigosign_com-9th_Dec_2026.pdf` — Semrush Domain Overview, US desktop, generated 2026-12-09.
+- `C:/Users/MyPC/Downloads/Semrush-域名概览_(Desktop)-huirensigns_com-9th_Dec_2026.pdf` — Semrush Domain Overview, US desktop, generated 2026-12-09.
+- LC Sign screenshots supplied by the user: US desktop Domain Overview (2026-12-08), Organic Rankings (2026-12-07), Top Pages and SERP feature/ranking screenshots (date shown in report UI); use as screenshots, not exact page-traffic exports.
+
+## Page report update — 2026-12-09
+
+### Source scope
+
+- LC Sign CSV: Semrush Organic Research → Pages, US database, Desktop, Nov 2026 snapshot exported 2026-12-09; 80 unique URLs, estimated page traffic sum 11,600, traffic-share sum 99.85% (rounding/omitted rows explain the remainder).
+- COSUN PDF: Semrush Organic Research → Pages, US database, Desktop, Nov 2026, generated 2026-12-09; PDF labels 93 pages. COSUN CSV has 107 unique URLs, sum of estimated page traffic 455 and traffic-share sum 99.70%. The PDF/CSV row counts differ, so use the common leading pages as stable evidence and re-export one format if a complete URL inventory is needed.
+- Both are Semrush estimates. Traffic in this Pages report is not actual visits, lead counts, or conversions. “Traffic by intent” fields are estimates for top-20 ranking terms and should not be treated as measured conversion data.
+
+### Pages worth studying (and what not to copy)
+
+| Domain / URL | Est. US traffic | Share | Keywords | Semrush top keyword / intent | Takeaway for ZYD |
+| --- | ---: | ---: | ---: | --- | --- |
+| COSUN `/news/what-is-fco-or-flat-cut-out-signage/` | 217 | 47.69% | 8 | `f/c/o`, informational | About half the sampled COSUN traffic is a terminology explainer, not a buyer landing page. Useful pattern: answer one precise product terminology question and link to the relevant product/RFQ. Do not target an acronym without confirming its SERP and buyer relevance. |
+| COSUN `/illuminated-channel-letters/` | 39 | 8.57% | 15 | `illuminated channel letters`, informational | Strong category structure and topical coverage; pair a concise definition with front-lit/back-lit options and an obvious project-quote route. |
+| COSUN `/` | 39 | 8.57% | 7 | `cosun sign`, navigational | Brand traffic; exclude as a non-brand SEO target. |
+| COSUN `/light-boxr/` | 19 | 4.17% | 13 | `box signs`, commercial | Most useful high-intent example in COSUN's page report: 16 of its estimated 19 visits are assigned to commercial-intent positions. Check actual copy and internal links before borrowing its structure; its URL spelling is not a model to copy. |
+| COSUN `/solution/smart-shopping-malls/` | 16 | 3.51% | 18 | `shopping mall signage`, informational | Use sector pages to connect product families to a buyer's project context, with real cases and a quote CTA. |
+| COSUN `/product/front-lit-channel-letter-sign/` | 15 | 3.29% | 7 | `front lit channel letters`, informational | Supports a focused product page per construction type; the page's estimated traffic is modest despite a relevant category term. |
+| COSUN `/modular-sign/` | 15 | 3.29% | 8 | `module plus indoor`, informational | Consider only if ZYD has a matching modular indoor signage offer. |
+| COSUN `/product/hollow-letters/` | 8 | 1.75% | 12 | `halo lit letters`, informational | Keep halo-lit intent distinct from front-lit channel letters and connect the pages with descriptive links. |
+| COSUN `/solution/medical-guide/` | 7 | 1.53% | 22 | `healthcare wayfinding signage`, informational | A healthcare solution page can rank across a broad question set, but the estimate is small; validate GSC demand before major expansion. |
+| COSUN `/product/digital-wayfinding-signs/` | 6 | 1.31% | 18 | `digital wayfinding screens`, commercial | Useful pattern for a clearly bounded product/solution URL and commercial CTA; confirm ZYD's product scope first. |
+| LC Sign `/` | 11,393 | 98.21% | 168 | `lc signs`, mixed but largely brand/navigation | The CSV confirms the homepage concentration. Its 11.6K overall Pages estimate is dominated by the branded home page, so LC is not evidence that its product pages individually draw high generic traffic. |
+| LC `https://shop.lcsign.com/collections/light-boxes` | 13 | 0.11% | 138 | `lightbox advertising`, informational | Broad query coverage (138 keywords) but low estimated traffic. Learn the breadth of the collection taxonomy; do not assume ranking breadth means high lead volume. |
+| LC `https://shop.lcsign.com/products/led-menu-board-display-light-box-sign-for-bar-restaurant-drinks-shop` | 17 | 0.14% | 14 | `led light menu board`, informational | Single use-case product page. Add a menu-board subsection under the lightbox cluster only if ZYD sells this product; cross-link it to the main lightbox quote page. |
+| LC `https://lcsign.com/products/custom-signs/frontlit-channel-letters-signs/` | 15 | 0.12% | 2 | `front lit channel letters`, informational | Focused page, but just 2 keywords and low estimated traffic in this snapshot. Use keyword-gap evidence for demand/positioning; page traffic alone does not prove it converts. |
+| LC `https://shop.lcsign.com/collections/3d-signs` | 20 | 0.17% | 33 | `3d sign`, informational | Product-family collection can cover variants, while individual RFQs route to product pages. |
+
+### Updated page prioritization
+
+1. **Pylon / monument signs remain a demand-led opportunity, not a competitor-traffic imitation.** COSUN's pylon product page has only about 2 estimated US visits in this CSV (<0.01% share), despite 18 ranking keywords. Retain the ZYD pylon landing page because the earlier keyword-gap export showed `pylon sign` at 2,900 US searches/month, CPC $8.05 and KD 6. Improve it with project-cost factors and a quote checklist, and measure ZYD impressions/clicks in Search Console.
+2. **Channel letters: build on validated demand, not the competitor's modest page traffic.** COSUN's front-lit product page estimates 15 visits; its broader illuminated letters category estimates 39. ZYD should keep the front-lit and halo-lit intents distinct, and make the product page answer build choices, mounting, power, artwork, MOQ/project scope and quote inputs.
+3. **Light boxes: first commercial page to improve from these page exports.** COSUN's light-box URL estimates 19 visits, including 16 assigned to commercial-intent rankings. LC's lightbox collection covers 138 keywords but only 13 estimated visits. Improve the existing ZYD ultra-slim LED light-box page with buyer-specific configurations, use cases, project photos, and quote inputs; link the collection/use-case pages into it.
+
+Keep COSUN's mall, healthcare, digital-wayfinding and terminology content as supporting clusters. Their page estimates are small; prioritize topics where the site has a real product/case and Search Console shows demand. Brand home traffic and obscure acronym traffic should not steer the inquiry plan.
+
+### What is still missing
+
+- This provides page evidence for LC and COSUN only. ZIGO, Hicen and HuiRen still need US desktop Organic Research → Pages CSV exports to compare their actual Semrush-estimated URL distribution.
+- Pages CSV does not include the complete keyword-level `KD`, positions, search volume or SERP URL data for each target page. Use the matching Positions report for those fields.
+- Competitor traffic cannot reveal their inquiry conversion rate. For ZYD, compare the same page clusters against GSC clicks and actual inquiry/call/WhatsApp events.
+
+### New source files
+
+- `C:/Users/MyPC/Downloads/https___www.lcsign.com_-organic.PagesV3-us-20261115-2026-12-09T05_47_23Z.csv` — US desktop Pages export; 80 URLs.
+- `C:/Users/MyPC/Downloads/https___en.cosunsign.com_-organic.PagesV3-us-20261115-2026-12-09T05_46_04Z.csv` — US desktop Pages export; 107 URLs.
+- `C:/Users/MyPC/Downloads/Semrush-自然搜索研究：页面_(Desktop)-en_cosunsign_com-9th_Dec_2026.pdf` — US desktop Pages PDF; report lists 93 URLs.
+
+## Site changes from current evidence — 2026-12-09
+
+- Updated `/products/ultra-slim-led-light-box` page metadata and H1 to cover both custom LED box signs and ultra-slim light boxes; expanded the opening copy with the supported retail, menu-board, mall-directory, transport, and lobby contexts.
+- Added FAQs for sign companies/distributors, menu-board or directory applications, and box-sign quote factors; connected the light-box page to channel letters, wayfinding systems, pylon/monument signs, halo-lit letters, and the RFQ.
+- Added links back to light boxes from the channel-letter page and to light boxes/channel letters/wayfinding from the pylon page, so the product pages form a useful project-signage path.
+- Updated the `/products` catalogue card so the LED light-box listing describes custom box signs and multi-site use cases.
+- Existing pylon and channel-letter product pages already contain the earlier keyword-aligned titles, quote details, cost/selection guidance, and RFQ routes; this update did not create duplicate URLs for those clusters.

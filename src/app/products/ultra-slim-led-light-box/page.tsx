@@ -24,6 +24,14 @@ const faqs = [
     question: 'What is the lead time for custom LED light boxes?',
     answer: 'Typical production lead time is 7–15 days depending on panel size, quantity, artwork, and lighting configuration. Rollout programs are phased according to your schedule.',
   },
+  {
+    question: 'Can sign companies and distributors request project pricing for custom box signs?',
+    answer: 'Yes. Sign companies, distributors, and multi-location buyers can request project pricing for custom LED box signs and light boxes. Pricing is prepared against the approved size, artwork, construction, quantity, finish, packing, and destination rather than a fixed public wholesale list. Send a project schedule or a sample specification to start the review.',
+  },
+  {
+    question: 'What affects the price of a custom LED box sign?',
+    answer: 'The quote depends on panel dimensions, edge-lit or projecting construction, face and graphic requirements, quantity, finish, mounting details, indoor or outdoor exposure, packing, and destination. Send a drawing or approximate size, artwork, site photos, quantity, and ship-to location for a project-specific quotation.',
+  },
 ];
 
 const faqJsonLd = {
@@ -47,10 +55,10 @@ export default function UltraSlimLightBoxPage() {
             <div className="reveal visible">
               <div className="eyebrow text-blue-400 font-black tracking-widest uppercase mb-4 text-sm">Edge-Lit Panel Fabrication</div>
               <h1 className="text-4xl lg:text-5xl font-black mb-6 leading-tight tracking-tight uppercase">
-                Ultra-Slim <span className="text-blue-500 italic">LED</span> <br/>Light Boxes
+                Custom LED <span className="text-blue-500 italic">Box Signs</span> <br/> &amp; Ultra-Slim Light Boxes
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                Custom LED light box signs for business, retail fascias, transport interiors, and corporate lobbies. Choose an ultra-slim edge-lit panel or a projecting sign to suit the mounting depth and viewing direction.
+                Custom LED box signs and light boxes for retail fascias, restaurant menu boards, shopping-mall directories, transport interiors, and corporate lobbies. Choose an ultra-slim edge-lit panel or a projecting sign to suit the mounting depth and viewing direction.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
@@ -86,12 +94,12 @@ export default function UltraSlimLightBoxPage() {
         <section className="section bg-slate-100 pt-0">
           <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
             <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
-              <h2 className="text-2xl lg:text-3xl font-black uppercase tracking-tight text-slate-900 mb-5">When should a project choose an edge-lit light box?</h2>
+              <h2 className="text-2xl lg:text-3xl font-black uppercase tracking-tight text-slate-900 mb-5">Can a light box work for a menu board or directory?</h2>
               <p className="text-slate-600 leading-relaxed mb-6">
-                Edge-lit panels suit shallow fascias, framed wall recesses, menu and directory boards, and interior applications where depth is limited. Where very large panels or high brightness are required, a different construction may serve the site better. Sharing the panel size and mounting depth lets the correct build be confirmed.
+                Custom LED light boxes can be specified for restaurant menu boards, shopping-mall directories, shallow fascias, and framed wall recesses. An edge-lit panel can suit a shallow mounting depth; a projecting format may work when the sign needs to face approaching visitors. Share the panel size, viewing direction, artwork, and mounting depth so the format can be reviewed for the site.
               </p>
               <div className="mt-auto">
-                <Link href="/guides/how-to-choose-the-right-sign-for-your-business" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Read the sign-selection guide</Link>
+                <Link href="/contact?product=lightbox" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Get a menu-board or directory quote</Link>
               </div>
             </div>
 
@@ -116,11 +124,12 @@ export default function UltraSlimLightBoxPage() {
             </div>
 
             <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
-              <h2 className="text-2xl lg:text-3xl font-black uppercase tracking-tight text-slate-900 mb-5">How does a light box fit into a wider signage program?</h2>
+              <h2 className="text-2xl lg:text-3xl font-black uppercase tracking-tight text-slate-900 mb-5">Which signs support a retail or shopping-mall light-box project?</h2>
               <p className="text-slate-600 leading-relaxed mb-6">
-                Illuminated panels often work alongside dimensional letters, wayfinding, or entry monuments, sharing the same lighting temperature and finish so the brand reads consistently. Coordinating them in one order keeps components matched and simplifies installation on site.
+                A light-box package can sit alongside storefront channel letters, tenant directories, and entrance monuments. Connecting each sign type to the same artwork standards, finish direction, and project schedule helps keep a multi-location brand consistent. Review our <Link href="/products/custom-channel-letters" className="font-bold text-blue-700 underline underline-offset-4">front-lit channel letters</Link>, <Link href="/products/architectural-wayfinding-system" className="font-bold text-blue-700 underline underline-offset-4">architectural wayfinding systems</Link>, and <Link href="/products/outdoor-pylon-monument-sign" className="font-bold text-blue-700 underline underline-offset-4">pylon and monument signs</Link> for coordinated project scopes.
               </p>
-              <div className="mt-auto">
+              <div className="mt-auto flex flex-col items-start gap-3">
+                <Link href="/contact?product=lightbox" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Request a multi-sign project quote</Link>
                 <Link href="/products/custom-halo-lit-letters" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">See matching dimensional letters</Link>
               </div>
             </div>

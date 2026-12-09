@@ -22,7 +22,7 @@ export default function ProductsPage() {
     { title: 'Landscape & Furniture', desc: 'Bespoke outdoor landscape branding and seating.', img: 'landscape-bench.jpg', id: 'custom-landscape-furniture' },
     { title: 'Front-Lit Channel Letters', desc: 'Illuminated acrylic faces with concealed LED modules inside a formed letter body.', img: 'cat-illuminated.jpg', id: 'custom-channel-letters' },
     { title: 'Halo-Lit Metal Letters', desc: 'Rear-glow metal letters that light the wall behind them rather than the face.', img: 'halo-lit-blue-letters-workshop.webp', id: 'custom-halo-lit-letters' },
-    { title: 'LED Light Boxes', desc: 'Ultra-slim and projecting LED light boxes for retail.', img: 'cat-lightbox.jpg', id: 'ultra-slim-led-light-box' },
+    { title: 'LED Light Boxes', desc: 'Custom LED box signs and ultra-slim light boxes for retail, hospitality, mall directories, and multi-site projects.', img: 'cat-lightbox.jpg', id: 'ultra-slim-led-light-box' },
     { title: 'Monument Signs', desc: 'Large-scale pylon signs and entry identification.', img: 'cat-outdoor.webp', id: 'outdoor-pylon-monument-sign' },
     { title: 'LED Neon Signs', desc: 'Vibrant custom neon flex for branding and interior decor.', img: 'cat-neon.webp', id: 'custom-led-neon-sign' },
     { title: 'Metal & Acrylic Signs', desc: 'Precision laser-cut corporate logos and plaque systems.', img: 'cat-metal.jpg', id: 'metal-acrylic-logo-sign' },
