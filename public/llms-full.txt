@@ -215,15 +215,15 @@ Project-specific QC including illumination trials and final checks.
 
 Secure industrial crating and door-to-door logistics management.
 
-INSIDE OUR FACTORY
+ABOUT ZYD SIGNAGE
 
-#### See Inside Our Signage Factory.
+#### See How Our Signage Is Made
 
-Watch our recorded company and factory video, or contact our team to arrange a live factory tour and discuss your project.
+Take a short look inside our Dalian factory, then contact us to arrange a live tour or discuss your signage project.
 
 Arrange a Live Tour [Get Free Quote](https://www.zydsign.com/contact)
 
-[![Preview of the ZYD Signage factory tour video](https://www.zydsign.com/assets/images/factory-video-poster.jpg) ▶ Watch Factory Tour · 2:49](https://www.zydsign.com/videos/factory-tour)
+[![Preview of the ZYD Signage factory tour video](https://www.zydsign.com/assets/images/factory-video-poster.jpg) Watch Factory Tour · 2 minutes 49 secondsWatch Factory Tour · 2:49](https://www.zydsign.com/videos/factory-tour)
 
 Quality Assurance
 
@@ -264,6 +264,26 @@ Documented Checks
 Global Delivery
 
 Reliable Worldwide Supply
+
+PACKING & GLOBAL DELIVERY
+
+#### Signage Packing for Export
+
+Project-sized wooden crates and protective packing help prepare custom signs for international shipment. Packing details are confirmed against the sign size, weight and delivery plan.
+
+![Custom wooden export crate prepared for signage shipment](https://www.zydsign.com/assets/images/packaging/crate-shipping-7b6a2393.webp)
+
+*Custom wooden export crate*
+
+![Branded wooden crates loaded for dispatch from the factory](https://www.zydsign.com/assets/images/packaging/wooden-crates-dispatch.webp)
+
+*Branded crates ready for dispatch*
+
+![Protective wooden packaging built around a large signage order](https://www.zydsign.com/assets/images/packaging/branded-crate-packaging.webp)
+
+*Protective export packaging*
+
+‹ ›
 
 B2B SIGNAGE SOLUTIONS
 
@@ -412,6 +432,16 @@ Material selection logic for outdoor signage.
 Read Guide
 
 <https://www.zydsign.com/guides/304-stainless-steel-vs-galvanized-steel-outdoor-signs>
+
+Wayfinding Planning
+
+###### Wayfinding Sign Installation Height
+
+Practical height references for wall, overhead, freestanding, and accessible signs.
+
+Read Guide
+
+<https://www.zydsign.com/guides/signage-installation-height>
 
 [![Preview of the interactive ZYD virtual factory tour](https://www.zydsign.com/assets/images/vr-tour-preview.jpg)]
 
@@ -902,6 +932,16 @@ Each guide states what belongs to the buyer and what belongs to the supplier. Pr
 
 Guides answer the buying questions; the [product range](https://www.zydsign.com/products) shows what is manufactured for each sign type, and the [case studies](https://www.zydsign.com/projects) show how those sign types were coordinated on real sites. When the brief is ready, the technical review starts from the [contact form](https://www.zydsign.com/contact).
 
+Wayfinding Planning
+
+#### Wayfinding Sign Installation Height: Practical Reference Lines
+
+Plan eye-level, overhead, freestanding and accessible sign heights using practical references, viewing distance and local-code checks.
+
+Read Guide
+
+<https://www.zydsign.com/guides/signage-installation-height>
+
 Procurement
 
 #### Pylon Sign Cost: What Affects Your Project Quote?
@@ -1373,7 +1413,7 @@ MOQ: 1 set Lead Time: 7–15 days
 
 ##### LED Light Boxes
 
-Ultra-slim and projecting LED light boxes for retail.
+Custom LED box signs and ultra-slim light boxes for retail, hospitality, mall directories, and multi-site projects.
 
 MOQ: 1 set Lead Time: 7–15 days
 
@@ -1623,12 +1663,12 @@ Free design support · MOQ 1 set · Production 7–15 days · 1-year warranty. F
 
 ## Products
 
-### Custom 3D Signs for Commercial Projects
+### Custom 3D Signs and Dimensional Logos for Commercial Projects
 
 Canonical page: https://www.zydsign.com/products/3d-signs
 Markdown mirror: https://www.zydsign.com/products/3d-signs/index.md
 
-A 3D sign adds depth with raised letters, logos, or panels. Choose front lighting, a rear wall glow, or a non-illuminated metal and acrylic build around the site and the way the sign needs to be read.
+Custom 3D signs add depth with raised letters, logos or panels. For commercial buildings, storefronts and reception walls, choose front-lit channel letters, halo-lit metal letters, or non-illuminated acrylic and metal logo panels according to the site and viewing conditions.
 
 ZYD manufactures project-specific signage in Dalian, China. Compare the three common constructions below, then send artwork, dimensions, quantity, finish direction, and site photos for a scope review.
 
@@ -1699,6 +1739,10 @@ For brand logos and reception walls, review [metal and acrylic logo panels](http
 ##### What is a 3D sign?
 
 A 3D sign uses raised, fabricated letters, logos, or panels to create visible depth from the mounting surface. It can be illuminated or non-illuminated, depending on the location, viewing distance, and desired appearance.
+
+##### Can a custom 3D sign include a logo as well as letters?
+
+Yes. A custom 3D sign can combine raised letters, a dimensional logo and separate panel elements. The artwork, overall size, material, finish, lighting direction and mounting surface determine how those parts are fabricated and assembled. Share the vector artwork and a site photo so the factory can review the full composition.
 
 ##### Which 3D sign is right for a storefront or reception wall?
 
@@ -2089,12 +2133,12 @@ Send the site list, sign types, quantities, brand standards, and opening sequenc
 
 Related case study: [Hengli Industrial Park](https://www.zydsign.com/case-studies/hengli-industrial-park-wayfinding-signage) — a park-wide signage system planned in layers from gateway to production zone.
 
-### Custom Front-Lit Channel Letters
+### Custom Front-Lit LED Channel Letter Signs
 
 Canonical page: https://www.zydsign.com/products/custom-channel-letters
 Markdown mirror: https://www.zydsign.com/products/custom-channel-letters/index.md
 
-ZYD is a custom channel letter sign manufacturer in Dalian, China. We fabricate front-lit LED channel letters with acrylic faces and formed metal returns to each project brief.
+ZYD manufactures custom front-lit LED channel letter signs in Dalian, China for commercial branding projects. Each set combines a translucent acrylic face, formed metal returns and an LED layout specified to the approved drawing.
 
 [GET A CHANNEL LETTER QUOTE](https://www.zydsign.com/contact?product=letters) Check Feasibility
 
@@ -2223,7 +2267,7 @@ Lighting is specified as part of the build rather than added afterwards: module 
 
 [Read the material guide](https://www.zydsign.com/guides/signage-material-selection-guide)
 
-[Need free design and a quote? See what to send Aaron →](https://www.zydsign.com/guides/ordering-channel-letters-from-manufacturer)
+[Need free design and a quote? See what to send Aaron →](https://www.zydsign.com/guides/ordering-channel-letters-from-manufacturer) [Coordinating a storefront sign package? Add matching LED light boxes →](https://www.zydsign.com/products/ultra-slim-led-light-box)
 
 #### Specifications with selection logic
 
@@ -2284,6 +2328,14 @@ The warranty is 1 year. Contact our team with the order reference, issue descrip
 ##### What is a front-lit channel letter?
 
 A front-lit channel letter is a fabricated letter with a translucent face that is lit from inside the letter body. The light passes through the face, so the letter itself glows while the wall behind it stays dark. That is the opposite of a halo-lit (rear-glow) letter, where the face stays unlit and the light is thrown back onto the wall.
+
+##### Does ZYD manufacture custom LED channel letter signs?
+
+Yes. ZYD manufactures custom front-lit LED channel letter signs for commercial projects. The acrylic face, formed metal return, LED layout, finish and mounting details are confirmed against the approved project drawing. Send vector artwork, letter height, quantity, site photos and destination for a quotation review.
+
+##### Can sign companies order channel letters wholesale?
+
+Yes. Sign companies and multi-location buyers can request project pricing for one set or a larger rollout. Quotes are based on the approved artwork, letter dimensions, lighting, finish, mounting details, quantity and delivery destination; ZYD does not publish a one-price-fits-all wholesale list. Send your current brief, even if some specifications still need review.
 
 ##### How is the illumination built inside the letter?
 
@@ -3086,7 +3138,7 @@ Related case study: [Water Fashion Plaza, Dalian](https://www.zydsign.com/case-s
 Canonical page: https://www.zydsign.com/products/outdoor-pylon-monument-sign
 Markdown mirror: https://www.zydsign.com/products/outdoor-pylon-monument-sign/index.md
 
-Custom illuminated entrance signs and multi-tenant directories for dealerships, shopping centers and commercial properties. Our team plans, designs and manufactures your sign to the agreed dimensions, tenant layout, lighting and finish.
+Custom outdoor pylon signs identify commercial properties from the road, with optional illumination and multi-tenant directories for dealerships, shopping centers and business sites. ZYD manufactures each sign to the agreed dimensions, tenant layout, lighting and finish.
 
 [GET A PYLON SIGN QUOTE](https://www.zydsign.com/contact?product=pylon) Discuss on WhatsApp
 
@@ -3261,7 +3313,7 @@ Overall dimensions are confirmed against the project drawing, the viewing distan
 
 #### When does a pylon or monument sign need coordinated engineering?
 
-Any tall or site-integrated structure benefits from an early engineering conversation: wind exposure, foundation or ground interface, power routing, service access, and local review requirements all belong in the brief. Projects that combine entry identity with wider wayfinding needs are often delivered together as one coordinated program.
+Any tall or site-integrated structure benefits from an early engineering conversation: wind exposure, foundation or ground interface, power routing, service access, and local review requirements all belong in the brief. Projects that combine entry identity with wider wayfinding needs are often delivered together as one coordinated program. For a broader property package, see our [wayfinding systems](https://www.zydsign.com/products/architectural-wayfinding-system), [channel letters](https://www.zydsign.com/products/custom-channel-letters), and [LED light boxes](https://www.zydsign.com/products/ultra-slim-led-light-box).
 
 [Explore wayfinding systems](https://www.zydsign.com/products/architectural-wayfinding-system)
 
@@ -3327,9 +3379,17 @@ Yes. Our designers provide free design support. Share your artwork or reference,
 
 The warranty is 1 year. Contact our team with the order reference, issue description and photos or video so we can review the problem and discuss the next steps. Warranty coverage and any parts, labour or transport arrangements should be confirmed in the order terms. On-site installation is not included.
 
+##### What is a pylon sign?
+
+A pylon sign is a freestanding sign raised above ground on a structural support, used to identify a property or business from an approach road. Custom pylon signs can include illuminated branding and a multi-tenant directory. Overall height, foundation and wind-load requirements must be coordinated with the local project engineer and site approvals.
+
 ##### What is the difference between a pylon sign and a monument sign?
 
 A pylon sign is a tall, freestanding identification structure usually chosen when the sign must be read from a distance or above surrounding objects. A monument sign is a lower, broader structure integrated with the site and landscape. The right choice depends on approach distance, permitted height, site context, and the message hierarchy.
+
+##### What affects the cost of a custom pylon sign?
+
+Pylon sign cost depends on the overall dimensions, single- or double-sided display, tenant-panel layout, illumination, internal structure, finish, packing, and delivery destination. Send the approximate size, site photos, tenant count, lighting preference, quantity, and destination for an itemized project quotation. See the pylon sign cost guide for the main quote inputs.
 
 ##### Do you provide wind load calculations and foundation specifications?
 
@@ -3354,7 +3414,7 @@ Related case study: [Water Fashion Plaza, Dalian](https://www.zydsign.com/case-s
 Canonical page: https://www.zydsign.com/products/outdoor-waste-bin
 Markdown mirror: https://www.zydsign.com/products/outdoor-waste-bin/index.md
 
-A refined waste bin solution for hotels, commercial spaces, and public environments. Coordinate the visible form, branding, and project requirements directly with our factory team.
+ZYD manufactures custom outdoor trash cans and commercial waste bins for hotels, public spaces, and landscape projects. Browse 48 product references, then coordinate the dimensions, branding, finish, and project requirements directly with our factory team.
 
 [GET A PROJECT QUOTE](https://www.zydsign.com/contact?product=waste) Check Feasibility
 
@@ -3645,6 +3705,10 @@ The body is then produced like other fabricated street furniture: drawings, cutt
 
 #### Frequently asked questions
 
+##### Are you an outdoor trash can manufacturer for commercial projects?
+
+Yes. ZYD manufactures custom outdoor trash cans and waste bins for commercial sites, public spaces, hospitality, and landscape projects. Choose a reference from the 48-model range, then confirm the dimensions, capacity, openings, material, finish, quantity, and ship-to country for a project quotation.
+
 ##### What information is needed for an outdoor waste bin quotation?
 
 Send the number of separation streams, the dimensions or capacity you need to serve, the opening type, the fixing method, the finish direction, the target quantity, and the ship-to country. Minimum order quantity is 1 set, and typical production lead time is 7–15 days depending on quantity and finish.
@@ -3817,12 +3881,12 @@ Send the artwork, the number of units, and the pavement or site the sign will st
 
 Related case study: [Pavilion Dalian festive installations](https://www.zydsign.com/case-studies/pavilion-dalian-mall-festive-installations) — temporary promotional display work delivered for a shopping centre.
 
-### Ultra-Slim LED Light Boxes
+### Custom LED Box Signs & Ultra-Slim Light Boxes
 
 Canonical page: https://www.zydsign.com/products/ultra-slim-led-light-box
 Markdown mirror: https://www.zydsign.com/products/ultra-slim-led-light-box/index.md
 
-Edge-lit illuminated panels for retail fascias, transport interiors, and corporate lobbies.
+Custom LED box signs and light boxes for retail fascias, restaurant menu boards, shopping-mall directories, transport interiors, and corporate lobbies. Choose an ultra-slim edge-lit panel or a projecting sign to suit the mounting depth and viewing direction.
 
 [GET A QUOTE](https://www.zydsign.com/contact?product=lightbox) Check Feasibility
 
@@ -3841,11 +3905,11 @@ Ultra-slim light boxes: the short answer
 
 An ultra-slim light box lights a printed or translucent graphic from its edges rather than from modules behind the panel, which keeps the profile shallow and the face evenly lit. Choose this format when mounting depth is limited or when a clean, close-to-the-wall illuminated panel fits the space better than a deep cabinet.
 
-#### When should a project choose an edge-lit light box?
+#### Can a light box work for a menu board or directory?
 
-Edge-lit panels suit shallow fascias, framed wall recesses, menu and directory boards, and interior applications where depth is limited. Where very large panels or high brightness are required, a different construction may serve the site better. Sharing the panel size and mounting depth lets the correct build be confirmed.
+Custom LED light boxes can be specified for restaurant menu boards, shopping-mall directories, shallow fascias, and framed wall recesses. An edge-lit panel can suit a shallow mounting depth; a projecting format may work when the sign needs to face approaching visitors. Share the panel size, viewing direction, artwork, and mounting depth so the format can be reviewed for the site.
 
-[Read the sign-selection guide](https://www.zydsign.com/guides/how-to-choose-the-right-sign-for-your-business)
+[Get a menu-board or directory quote](https://www.zydsign.com/contact?product=lightbox)
 
 #### Which graphics and materials work best in a light box?
 
@@ -3859,11 +3923,11 @@ Send the panel dimensions, quantity, artwork, mounting surface and depth, indoor
 
 [Send your project brief](https://www.zydsign.com/contact?product=lightbox)
 
-#### How does a light box fit into a wider signage program?
+#### Which signs support a retail or shopping-mall light-box project?
 
-Illuminated panels often work alongside dimensional letters, wayfinding, or entry monuments, sharing the same lighting temperature and finish so the brand reads consistently. Coordinating them in one order keeps components matched and simplifies installation on site.
+A light-box package can sit alongside storefront channel letters, tenant directories, and entrance monuments. Connecting each sign type to the same artwork standards, finish direction, and project schedule helps keep a multi-location brand consistent. Review our [front-lit channel letters](https://www.zydsign.com/products/custom-channel-letters), [architectural wayfinding systems](https://www.zydsign.com/products/architectural-wayfinding-system), and [pylon and monument signs](https://www.zydsign.com/products/outdoor-pylon-monument-sign) for coordinated project scopes.
 
-[See matching dimensional letters](https://www.zydsign.com/products/custom-halo-lit-letters)
+[Request a multi-sign project quote](https://www.zydsign.com/contact?product=lightbox) [See matching dimensional letters](https://www.zydsign.com/products/custom-halo-lit-letters)
 
 #### Specifications with selection logic
 
@@ -3905,6 +3969,10 @@ Lead Time: 7–15 days
 
 #### Frequently asked questions
 
+##### Can you make custom LED light box signs for businesses?
+
+Yes. Custom LED light box signs can be specified for retail, hospitality, transport, and commercial interiors or exteriors. Share the panel dimensions, artwork, mounting depth, lighting direction, site exposure, quantity, and ship-to country so the frame, face, sealing, and fixing can be reviewed for the project.
+
 ##### What makes a light box "ultra-slim"?
 
 The profile depth comes from edge-lighting the graphic panel instead of placing modules behind it. A slimmer box suits shallow fascias, framed walls, and interior applications where a deep cabinet would sit proud of the surface. The achievable depth depends on the panel size and the required brightness.
@@ -3916,6 +3984,14 @@ Yes, provided the construction and sealing are specified for the location. Outdo
 ##### What is the lead time for custom LED light boxes?
 
 Typical production lead time is 7–15 days depending on panel size, quantity, artwork, and lighting configuration. Rollout programs are phased according to your schedule.
+
+##### Can sign companies and distributors request project pricing for custom box signs?
+
+Yes. Sign companies, distributors, and multi-location buyers can request project pricing for custom LED box signs and light boxes. Pricing is prepared against the approved size, artwork, construction, quantity, finish, packing, and destination rather than a fixed public wholesale list. Send a project schedule or a sample specification to start the review.
+
+##### What affects the price of a custom LED box sign?
+
+The quote depends on panel dimensions, edge-lit or projecting construction, face and graphic requirements, quantity, finish, mounting details, indoor or outdoor exposure, packing, and destination. Send a drawing or approximate size, artwork, site photos, quantity, and ship-to location for a project-specific quotation.
 
 #### Planning an illuminated panel?
 
@@ -5221,18 +5297,18 @@ Share the site, sign types, artwork, approximate dimensions, quantities, finish 
 
 [Open Contact Form](https://www.zydsign.com/contact)
 
-### Average Cost of Channel Letter Signs: What Affects the Quote?
+### Channel Letter Sign Cost: What Affects Your Quote?
 
 Canonical page: https://www.zydsign.com/guides/how-much-do-custom-channel-letters-cost
 Markdown mirror: https://www.zydsign.com/guides/how-much-do-custom-channel-letters-cost/index.md
 
 Average channel letter sign cost depends on size, letter count, lighting, material, mounting and delivery. See what to include in an itemized quote.
 
-Guide • Updated Nov 11, 2026 • By Aaron, ZYD Signage
+Guide • Updated Dec 7, 2026 • By Aaron, ZYD Signage
 
-Channel letter signs are quoted to your design: letter size and count, front-lit or halo-lit construction, materials, mounting and destination all affect the cost. Compare three separate amounts: factory fabrication, packing and delivery, and local installation. For a ZYD quotation, send your artwork, approximate dimensions, quantity, wall photo and destination. There is no single price that represents every custom sign; this guide explains the cost inputs and what to include in your request.
+Channel letter sign cost depends on the letter size and count, front-lit or halo-lit construction, materials, mounting and destination. Compare three separate amounts: factory fabrication, packing and delivery, and local installation. For a ZYD quotation, send your artwork, approximate dimensions, quantity, wall photo and destination. There is no single price that represents every custom sign; this guide explains the cost inputs and what to include in your request.
 
-If you are searching for the average cost of channel letter signs, first decide which total you need. A price per letter can help compare identical letters, but it cannot describe an entire storefront project unless the letter count, height, construction and included services are stated. Use the breakdown below to ask suppliers and your local installer for the same scope.
+If you are comparing channel letter sign cost, first decide which total you need. A price per letter can help compare identical letters, but it cannot describe an entire storefront project unless the letter count, height, construction and included services are stated. Use the breakdown below to ask suppliers and your local installer for the same scope.
 
 #### See the signs discussed in this guide
 
@@ -8230,6 +8306,155 @@ Buyer brief
 Send the sign list, artwork, approximate dimensions, site information, materials, finishes, destination, and installation scope. The terminology helps the review start from a shared specification.
 
 [DISCUSS YOUR PROJECT](https://www.zydsign.com/contact)
+
+### Wayfinding Sign Installation Height: Practical Reference Lines
+
+Canonical page: https://www.zydsign.com/guides/signage-installation-height
+Markdown mirror: https://www.zydsign.com/guides/signage-installation-height/index.md
+
+A practical guide to eye-level, overhead, freestanding and accessible wayfinding signs, with installation heights explained as project references rather than universal code.
+
+Guide • Updated Dec 10, 2026 • By ZYD Signage Editorial Team
+
+![A visitor standing beside a public wayfinding directory, showing the relationship between sign height and eye level](https://www.zydsign.com/assets/images/guides/installation-height/wayfinding-directory-standing-view.webp)
+
+*Check close-reading signs from the actual approach and standing position.*
+
+There is no single installation height for every wayfinding sign. As a planning reference drawn from China’s GB/T 38655-2020, consider an eye-level zone around 1.5–1.6 m for close-reading information, keep the bottom of overhead signs at least 2.2 m above the floor, place many freestanding directories around a 1.6 m top edge, and provide a separate accessible reading or tactile zone where the project requires it. Confirm every dimension against local codes, accessibility rules, ceiling conditions and the approved sign schedule.
+
+In one corridor, a wall directory may be read straight ahead while an overhead sign is meant to be seen from farther away. They serve different viewing distances, so their heights should not be forced onto one line.
+
+The figures below summarize guidance discussed in GB/T 38655-2020 and related Chinese public information sign-setting guidance. They are useful early design references, not a substitute for the applicable local standard or an accessibility review in the project market.
+
+In this guide
+
+1. [1. Start with the viewing position](https://www.zydsign.com/guides/signage-installation-height#guide-section-1)
+2. [2. Keep overhead signs clear and visible](https://www.zydsign.com/guides/signage-installation-height#guide-section-2)
+3. [3. Match the reference height to the sign type](https://www.zydsign.com/guides/signage-installation-height#guide-section-3)
+4. [4. Size lettering for distance and viewing angle](https://www.zydsign.com/guides/signage-installation-height#guide-section-4)
+5. [5. Include seated users, tactile signs and children](https://www.zydsign.com/guides/signage-installation-height#guide-section-5)
+6. [6. Keep each sign family consistent along the route](https://www.zydsign.com/guides/signage-installation-height#guide-section-6)
+
+Tables can be scrolled horizontally on smaller screens.
+
+#### 1. Start with the viewing position
+
+![A visitor reading a wall-mounted wayfinding directory in a public building](https://www.zydsign.com/assets/images/guides/installation-height/wall-mounted-directory-reading-distance.webp)
+
+*Evaluate the whole information panel from its expected reading position.*
+
+For a wall-mounted sign that people read nearby, start by checking the information at a comfortable standing eye level. Around 1.5–1.6 m to the sign centreline is a useful design reference in the source guidance, but the best position depends on the sign’s purpose, reader, mounting surface and local requirements.
+
+A sign that is too low can make a standing visitor look down; one mounted too high can be uncomfortable to read at close range. Review the full message at its installed size and from the route people will actually take.
+
+#### 2. Keep overhead signs clear and visible
+
+![Suspended directional signs installed above a parking garage drive aisle](https://www.zydsign.com/assets/images/guides/installation-height/suspended-parking-wayfinding-sign.webp)
+
+*Overhead signs need both clear passage below and a clear sightline from the approach.*
+
+The Chinese ergonomic guidance gives 2.2 m as a minimum clearance reference for the bottom edge of suspended signs. Clearance helps people, luggage and carts pass safely, and can keep the sign visible above nearby activity. Confirm the required clearance with the building, fire, structural and accessibility teams before fixing the sign position.
+
+Where ceiling height is limited, an angled sign may be considered if the design, sight distance and local requirements allow it. Do not solve a low ceiling by reducing safe clearance; review the route, viewing distance and mounting detail together.
+
+- Measure from finished floor level to the lowest edge of the complete sign assembly.
+- Check the sign from the farthest decision point, including likely obstructions.
+- Coordinate supports and fixings with the ceiling structure and required access for maintenance.
+
+#### 3. Match the reference height to the sign type
+
+![Freestanding campus map directory located along a pedestrian route](https://www.zydsign.com/assets/images/guides/installation-height/freestanding-campus-map-sign.webp)
+
+*A freestanding directory should be visible without narrowing the walking route.*
+
+A signage system often combines wall-mounted, suspended, freestanding and floor-level signs. Each type has a different job and a different reference edge. The table summarizes the figures discussed in the Chinese source guidance; local rules and the project’s approved drawings take precedence.
+
+| Sign type | Planning reference from the source guidance | What to verify on site |
+| --- | --- | --- |
+| Suspended / overhead | Bottom edge at or above 2.2 m | Finished-floor clearance, viewing distance, ceiling and structure |
+| Wall-mounted | Around 1.5–1.6 m to the centreline for close reading; some sign conditions use higher edges | Information purpose, approach, accessible reach and local mounting rules |
+| Freestanding directory | Top edge around 1.6 m as a reference | Stability, viewing distance, circulation space and accessible approach |
+| Floor-level information | Within the lower 0.6 m zone in the cited guidance | Slip/trip risk, cleaning, contrast and whether another sign is needed |
+
+#### 4. Size lettering for distance and viewing angle
+
+Mounting height is only one part of legibility. As a sign is viewed from farther away or at a steeper angle, its text and symbols may need to be larger. The source article gives the following proportional relationships as design references; use the governing standard and a full-size readability review for the actual project.
+
+Reference relationships cited in the source: text height D = 3L/1000 for a nominal view, and D = 7.5L/1000 when the viewing offset is 15°; pictogram height D = 25L/1000 under the stated conditions. D and L must use the same units.
+
+- Confirm the farthest point where a visitor needs to read or act on the sign.
+- Review viewing angle, contrast, lighting, language count and the amount of information.
+- Check a full-size mock-up or printed sample from the real approach distance before production.
+
+#### 5. Include seated users, tactile signs and children
+
+![A wheelchair user reading an accessible tactile wayfinding sign at close range](https://www.zydsign.com/assets/images/guides/installation-height/accessible-tactile-sign-wheelchair-user.webp)
+
+*Review reach, approach space and tactile information with the project accessibility requirements.*
+
+A standing eye-level sign does not automatically work for someone using a wheelchair, a visitor who needs tactile information or a child. The source article describes lower mounting references for tactile and Braille signs, but exact heights and placement must be confirmed against the accessibility standard and code that apply in the destination market.
+
+Where needed, provide a separate, reachable sign or tactile element while keeping the main directional system consistent. In the example photo, the accessible information is approached from a seated position; use this kind of real-user review during design coordination.
+
+- Check seated viewing and reach, clear floor space, and unobstructed access to the sign.
+- Confirm tactile and Braille mounting details with the applicable accessibility code.
+- Consider a lower information point for children where it supports the building’s use.
+
+#### 6. Keep each sign family consistent along the route
+
+Once a height is selected for a particular sign family, use it consistently along the same route unless a site condition requires a documented change. Place information at decision points such as entrances, lobbies, lift areas, corridor junctions and stair landings.
+
+A well-positioned sign can still fail if it appears after the visitor has already needed to choose a direction. Walk the route, check the sign at the distance it must first be recognized, and coordinate the mounting schedule with architecture, structure, lighting and accessibility reviews.
+
+#### Wayfinding sign height review checklist
+
+Before approving a sign schedule or installation drawing, check the following project inputs together:
+
+- Destination market, building type and applicable local codes or accessibility standards.
+- Sign type, intended reader, viewing distance, viewing angle and decision point.
+- Finished-floor height, ceiling clearance, nearby obstructions and structural fixing conditions.
+- Letter and pictogram size, contrast, illumination and language requirements.
+- Accessible approach, reach, tactile content and any separate lower information point.
+- A consistent mounting reference for each sign family along the route.
+
+#### Frequently asked questions
+
+##### What is a good eye-level height for a wayfinding sign?
+
+Around 1.5–1.6 m to the centreline is a useful close-reading reference in the Chinese guidance discussed here. Confirm the exact mounting position against the sign purpose, local code, accessibility rules and project drawings.
+
+##### How high should a suspended wayfinding sign be?
+
+The cited Chinese guidance uses 2.2 m as a minimum bottom-edge clearance reference. The applicable building and life-safety requirements in the project market must be checked before installation.
+
+##### Should every sign in a building use the same height?
+
+Keep the same sign family consistent along a route, but different sign types may use different reference heights. Overhead signs, wall directories, freestanding signs and tactile signs serve different viewing conditions.
+
+##### Do these dimensions apply in the United States or Europe?
+
+They are references discussed in Chinese national guidance and are not universal code requirements. For US, European, Middle Eastern or Southeast Asian projects, confirm mounting heights and accessibility details with the local code, authority and design team.
+
+##### How can I check if a sign is readable before production?
+
+Review the information at full size from the farthest point where it must be recognized. Include the real viewing angle, lighting, contrast, language count and likely obstructions; use a site mock-up where practical.
+
+#### Sources & further reading
+
+These public references support terminology, accessibility context, or material-selection background. They are not ZYD product claims; project compliance and final specifications must be confirmed with the design team and the authority having jurisdiction.
+
+1. GB/T 38655-2020 — Public information guidance systems: Ergonomic guideline for design and setting Chinese national standard record. The height figures in this guide are presented as project-planning references from the Chinese source article; check the full standard and local requirements for design decisions.
+2. GB/T 15566.1-2020 — Public information guidance systems: Setting principles and requirements, Part 1 Official record for the general setting-principles standard. Confirm the applicable clauses and any market-specific requirements with the project design team.
+
+[Understand wayfinding sign levels](https://www.zydsign.com/guides/wayfinding-signage-levels) [Plan accessible and Braille signage](https://www.zydsign.com/guides/ada-braille-signage-planning-guide) [Explore architectural wayfinding systems](https://www.zydsign.com/products/architectural-wayfinding-system) ASK ABOUT SIGN HEIGHTS
+
+Buyer brief
+
+#### Coordinate sign heights for your project
+
+Share the building type, destination market, floor plan and sign schedule. We can help map sign types, viewing positions and mounting details for design coordination.
+
+[DISCUSS A WAYFINDING PROJECT](https://www.zydsign.com/contact?product=wayfinding)
 
 ### How to Choose Materials and Finishes for Illuminated Signage
 
