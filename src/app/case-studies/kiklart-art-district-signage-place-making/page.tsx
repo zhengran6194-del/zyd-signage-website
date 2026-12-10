@@ -54,20 +54,20 @@ export default function KiklartArtDistrictCaseStudy() {
   };
 
   return (
-      <main id="main" className="min-h-screen bg-slate-100 pt-24 pb-32">
+      <main id="main" className="min-h-screen bg-slate-100 pt-16 pb-32">
       <JsonLd data={articleJsonLd} />
       <JsonLd data={breadcrumbJsonLd} />
       <article className="container">
         <header className="mb-10 rounded-[2rem] bg-slate-950 px-6 py-10 text-white sm:px-10 lg:px-14 lg:py-14">
           <p className="mb-4 text-xs font-black uppercase tracking-[0.25em] text-blue-300">Cultural and retail district · Dalian, China</p>
-          <h1 className="mb-5 max-w-5xl text-4xl font-black uppercase tracking-tight sm:text-5xl">Kiklart Art District signage and wayfinding</h1>
-          <p className="max-w-3xl text-lg leading-relaxed text-slate-300">A coordinated streetscape featuring landmark lettering, custom wayfinding, themed food carts and visitor installations.</p>
-          <div className="mt-8 flex flex-wrap gap-3 text-sm font-bold text-slate-200">
+          <h1 className="mb-4 max-w-5xl text-3xl font-black uppercase tracking-tight sm:text-5xl">Kiklart Art District signage and wayfinding</h1>
+          <p className="max-w-3xl text-base leading-relaxed text-slate-300 sm:text-lg">Landmark signage, custom wayfinding and themed metalwork for a cultural district in Dalian.</p>
+          <div className="mt-5 flex flex-wrap gap-2 text-xs font-bold text-slate-200 sm:gap-3 sm:text-sm">
             <span className="rounded-full border border-slate-700 px-4 py-2">Signage and wayfinding</span>
             <span className="rounded-full border border-slate-700 px-4 py-2">Custom metalwork</span>
             <span className="rounded-full border border-slate-700 px-4 py-2">Themed installations</span>
           </div>
-          <div className="mt-8 flex flex-wrap items-center gap-5">
+          <div className="mt-6 flex flex-wrap items-center gap-5">
             <Link href="/contact?product=place-making-signage" className="button button-green-base rounded-xl px-6 py-4 text-sm">Discuss a Similar Project</Link>
             <a href="#project-at-a-glance" className="text-sm font-bold text-blue-200 underline underline-offset-4">Review the project scope</a>
           </div>
