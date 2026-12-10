@@ -40,6 +40,11 @@ const nextConfig: NextConfig = {
     ]);
 
     return [
+      {
+        source: "/case-studies/new-chinese-style-restaurant-door-signage",
+        destination: "/products/custom-restaurant-door-signs",
+        statusCode: 301,
+      },
       { source: "/solutions", destination: "/guides", statusCode: 301 },
       {
         source: "/solutions/mall-wayfinding-signage",
