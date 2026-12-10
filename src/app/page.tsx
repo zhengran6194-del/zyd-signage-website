@@ -9,6 +9,7 @@ import JsonLd from '@/components/JsonLd';
 import FeaturedSignProducts from '@/components/FeaturedSignProducts';
 import HomeProjectEvidence from '@/components/HomeProjectEvidence';
 import HomeHeroCarouselBackground from '@/components/HomeHeroCarouselBackground';
+import HomePackagingCarousel from '@/components/HomePackagingCarousel';
 import PylonWeatherScene from '@/components/PylonWeatherScene';
 import BrandLogoMarquee from '@/components/BrandLogoMarquee';
 import { siteConfig } from '@/config/site';
@@ -417,6 +418,18 @@ export default function Home() {
                 </div>
               </div>
             </div>
+          </div>
+        </section>
+
+        {/* Export packing proof sits after quality checks and before product discovery. */}
+        <section className="section bg-white py-16 lg:py-20" aria-labelledby="home-packaging-title">
+          <div className="container">
+            <div className="mb-9 text-center">
+              <div className="text-blue-600 font-black uppercase text-[10px] tracking-[0.35em] mb-3">PACKING & GLOBAL DELIVERY</div>
+              <h2 id="home-packaging-title" className="text-3xl lg:text-4xl font-black uppercase tracking-tight text-slate-950">Signage Packing for Export</h2>
+              <p className="mx-auto mt-4 max-w-3xl text-sm sm:text-base leading-relaxed text-slate-600">Project-sized wooden crates and protective packing help prepare custom signs for international shipment. Packing details are confirmed against the sign size, weight and delivery plan.</p>
+            </div>
+            <HomePackagingCarousel />
           </div>
         </section>
 
