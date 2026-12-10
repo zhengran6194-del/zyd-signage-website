@@ -24,6 +24,7 @@ export default function ProductsPage() {
     { title: 'Halo-Lit Metal Letters', desc: 'Rear-glow metal letters that light the wall behind them rather than the face.', img: 'halo-lit-blue-letters-workshop.webp', id: 'custom-halo-lit-letters' },
     { title: 'LED Light Boxes', desc: 'Custom LED box signs and ultra-slim light boxes for retail, hospitality, mall directories, and multi-site projects.', img: 'cat-lightbox.jpg', id: 'ultra-slim-led-light-box' },
     { title: 'Custom Restaurant Door Signs', desc: 'Coordinated entrance, room and feature signs with raised lettering, project-specific panels and concealed lighting options.', img: 'projects/new-chinese-style-door-signage/entrance-plaque.webp', id: 'custom-restaurant-door-signs' },
+    { title: 'Custom Residential House Number Signs', desc: 'Exterior house number plaques with dimensional lettering, textured metal or stone details, and integrated downward lighting options.', img: 'products/custom-residential-door-signs/paired-materials.webp', id: 'custom-residential-door-signs' },
     { title: 'Monument Signs', desc: 'Large-scale pylon signs and entry identification.', img: 'cat-outdoor.webp', id: 'outdoor-pylon-monument-sign' },
     { title: 'LED Neon Signs', desc: 'Vibrant custom neon flex for branding and interior decor.', img: 'cat-neon.webp', id: 'custom-led-neon-sign' },
     { title: 'Metal & Acrylic Signs', desc: 'Precision laser-cut corporate logos and plaque systems.', img: 'cat-metal.jpg', id: 'metal-acrylic-logo-sign' },
@@ -49,9 +50,9 @@ export default function ProductsPage() {
         <section className="py-20 bg-white">
           <div className="max-w-[1600px] w-[95%] mx-auto grid grid-cols-1 lg:grid-cols-3 gap-10">
             <div className="reveal">
-              <h2 className="text-2xl font-black mb-4 text-slate-900 uppercase tracking-tight">Fifteen product families from one factory</h2>
+              <h2 className="text-2xl font-black mb-4 text-slate-900 uppercase tracking-tight">Sixteen product families from one factory</h2>
               <p className="text-slate-600 leading-relaxed font-medium text-sm">
-                The range covers architectural wayfinding and Braille signage, medical care signage, custom restaurant door signs, halo-lit metal letters, ultra-slim LED light boxes, LED neon, metal and acrylic logo signs, outdoor pylon and monument signs, landscape furniture, and street furniture such as waste bins, planter boxes, desk signs and A-frame signs. They are listed together because a project usually buys several at once and can take them from one factory under one drawing set and one delivery scope.
+                The range covers architectural wayfinding and Braille signage, medical care signage, custom restaurant door signs, residential house number plaques, halo-lit metal letters, ultra-slim LED light boxes, LED neon, metal and acrylic logo signs, outdoor pylon and monument signs, landscape furniture, and street furniture such as waste bins, planter boxes, desk signs and A-frame signs. They are listed together because a project usually buys several at once and can take them from one factory under one drawing set and one delivery scope.
                 {' '}For buyers comparing dimensional lettering and logo options, see our <Link href="/products/3d-signs" className="font-black text-blue-700 underline decoration-blue-300 underline-offset-4 hover:text-blue-900">custom 3D signs overview</Link>.
               </p>
             </div>
