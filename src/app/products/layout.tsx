@@ -4,7 +4,7 @@ import { buildPageMetadata } from "@/config/site";
 // The brand is part of the headline, so it is declared absolute: the root
 // layout template would otherwise append " | ZYD Signage" a second time and
 // push the title past the length a search result renders.
-const title = "Signage Products: 14 Custom Sign Categories | ZYD Signage";
+const title = "Signage Products: 15 Custom Sign Categories | ZYD Signage";
 
 export const metadata: Metadata = {
   ...buildPageMetadata({
