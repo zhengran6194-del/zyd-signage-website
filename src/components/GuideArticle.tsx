@@ -75,6 +75,7 @@ export type GuideArticleData = {
   asideButtonLabel?: string;
   whatsappLabel?: string;
   whatsappMessage?: string;
+  byline?: string;
   title: string;
   category: string;
   description: string;
@@ -136,7 +137,7 @@ export default function GuideArticle(guide: GuideArticleProps) {
           <h1 className="text-4xl lg:text-6xl font-black uppercase tracking-tighter leading-tight mb-6">{guide.title}</h1>
           <p className="text-slate-300 text-lg leading-relaxed max-w-3xl">{guide.description}</p>
           <div className="mt-8 flex flex-wrap gap-4 text-xs font-bold uppercase tracking-widest text-slate-300">
-            <span>Guide</span><span>•</span><span>Updated {guide.updated}</span><span>•</span><span>By Aaron, ZYD Signage</span>
+            <span>Guide</span><span>•</span><span>Updated {guide.updated}</span><span>•</span><span>By {guide.byline ?? 'Aaron, ZYD Signage'}</span>
           </div>
         </header>
 

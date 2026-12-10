@@ -7,6 +7,7 @@ const title = 'Signage Guides';
 const description = 'Buying and planning guides for building wayfinding systems, illuminated signage, materials and commercial sign procurement.';
 
 const guides = [
+  {"tag":"Wayfinding Planning","title":"Wayfinding Sign Installation Height: Practical Reference Lines","desc":"Plan eye-level, overhead, freestanding and accessible sign heights using practical references, viewing distance and local-code checks.","href":"/guides/signage-installation-height"},
 {"tag":"Procurement","title":"Pylon Sign Cost: What Affects Your Project Quote?","desc":"Understand custom pylon sign cost: dimensions, single or double faces, tenant panels, lighting, steel framing, wooden crating and freight. Get a project quote.","href":"/guides/pylon-sign-cost"},
 {"tag":"Procurement","title":"Ordering Channel Letters from a Manufacturer: What to Send","desc":"Get free channel letter design support from Aaron. Prepare artwork, dimensions, lighting, mounting details and destination to confirm drawings, timing and freight.","href":"/guides/ordering-channel-letters-from-manufacturer"},
 {"tag":"Architectural Wayfinding","title":"Wayfinding Signage Levels: Level 1, 2 & 3 Explained","desc":"Learn how site identification, route directions and room signs connect into one clear visitor journey through an office, hospital, school, campus or industrial park.","href":"/guides/wayfinding-signage-levels"},

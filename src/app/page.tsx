@@ -535,7 +535,7 @@ export default function Home() {
                 All Guides &rarr;
               </Link>
             </div>
-            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-x-8 gap-y-12">
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
               {[
                 {
                   tag: 'Buying Guide',
@@ -560,6 +560,12 @@ export default function Home() {
                   title: '304 Stainless Steel vs Galvanized Steel',
                   desc: 'Material selection logic for outdoor signage.',
                   href: '/guides/304-stainless-steel-vs-galvanized-steel-outdoor-signs',
+                },
+                {
+                  tag: 'Wayfinding Planning',
+                  title: 'Wayfinding Sign Installation Height',
+                  desc: 'Practical height references for wall, overhead, freestanding, and accessible signs.',
+                  href: '/guides/signage-installation-height',
                 },
               ].map((g, i) => (
                 <Link href={g.href} key={i} className="reveal group block bg-white border border-slate-100 rounded-xl p-6 shadow-sm hover:shadow-xl transition-all duration-300">
