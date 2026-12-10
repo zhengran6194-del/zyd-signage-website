@@ -68,6 +68,7 @@ const lastModifiedByRoute: Record<string, string> = {
   "/case-studies/hengli-industrial-park-wayfinding-signage": "2026-10-26",
   "/case-studies/pavilion-dalian-mall-festive-installations": "2026-10-07",
   "/case-studies/dongguan-street-dalian-heritage-renewal": "2026-10-12",
+  "/case-studies/kiklart-art-district-signage-place-making": "2026-12-10",
 
   "/products/architectural-wayfinding-system": "2026-11-28",
   "/products/complete-signage-system": "2026-11-28",
@@ -228,6 +229,7 @@ const routes: SitemapRoute[] = [
   { path: "/case-studies/pavilion-dalian-mall-festive-installations", priority: 0.7 },
   // Published in English only, so no alternates are declared.
   { path: "/case-studies/dongguan-street-dalian-heritage-renewal", priority: 0.7 },
+  { path: "/case-studies/kiklart-art-district-signage-place-making", priority: 0.7 },
 ];
 
 export default function sitemap(): MetadataRoute.Sitemap {

@@ -1,8 +1,8 @@
 import type { Metadata } from 'next';
 import { buildPageMetadata } from '@/config/site';
 
-const title = 'Kiklart Art District | Signage and Place-Making';
-const description = 'A Dalian cultural and retail district brought together through landmark signage, wayfinding, themed food carts, dimensional lettering and visitor installations.';
+const title = 'Kiklart Art District | Signage and Wayfinding Case Study';
+const description = 'See how cultural district signage, custom wayfinding, metal lettering and themed food carts come together at Kiklart Art District in Dalian, China.';
 
 export const metadata: Metadata = {
   ...buildPageMetadata({
