@@ -4,7 +4,7 @@ import ProductJsonLd from "@/components/ProductJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Acrylic & Metal Logo Panels Manufacturer | ZYD Signage",
-  description: "Custom acrylic and metal logo panels for reception walls, commercial interiors, and worldwide signage projects. Factory direct from Dalian, China. MOQ 1 set and free design mockup.",
+  description: "Custom acrylic and metal logo panels from a factory-direct signage manufacturer in China. For reception walls, commercial interiors and storefronts. Share artwork and size for a free design mockup and quote.",
   path: "/products/metal-acrylic-logo-sign",
   image: ogImages.metalLogo,
 });
