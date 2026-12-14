@@ -48,14 +48,14 @@ export default function LandscapeFurniturePage() {
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
                 Fabricated seating, planters, and street-level brand elements for commercial and public spaces.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link
                   href="/contact?product=landscape"
                   className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide"
                 >
                   GET A QUOTE
                 </Link>
-                <WhatsAppCta label="Check Feasibility" message="Hi Aaron, can you check feasibility for custom landscape furniture?" brief={{ product: 'custom landscape furniture', items: ['Site plan and element list', 'Dimensions and quantities', 'Finish or brand colour direction', 'Ground-fixing/site photos and ship-to country'] }} />
+                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, can you check feasibility for custom landscape furniture?" brief={{ product: 'custom landscape furniture', items: ['Site plan and element list', 'Dimensions and quantities', 'Finish or brand colour direction', 'Ground-fixing/site photos and ship-to country'] }} />
               </div>
             </div>
             <div className="reveal visible relative">

@@ -5,16 +5,23 @@ const guide: GuideArticleData = {
   category: 'Signage Procurement & Import',
   description:
     'Vet an overseas custom signage factory: check drawings, samples, delivery terms, installation scope and warranty, then compare landed and installed costs.',
-  updated: 'Nov 17, 2026',
+  updated: 'Dec 14, 2026',
   directAnswer:
     'To vet an overseas custom signage factory, review its production evidence, drawing and sample process, written delivery scope, and how local installation and warranty responsibilities are divided. Then compare landed and installed costs rather than relying on the factory price alone.',
   sections: [
     {
-      heading: 'Before You Compare Factory Prices',
+      heading: 'How to Check a Sign Factory Before Paying a Deposit',
       paragraphs: [
-        'A competitive manufacturing quotation can be useful for a retail storefront, restaurant or multi-building wayfinding project. However, the sign still needs to clear customs, reach the site and be installed correctly.',
-        'The practical question is: what will it cost to turn the manufactured sign into an approved, working installation?',
-        'Dalian ZhiYuDao Signage & Tech. Co.Ltd, also known as ZYD SIGN, is a custom signage manufacturer based in Dalian, China. This guide explains what overseas buyers should clarify when sourcing channel letters, room signs and wayfinding signage.',
+        'Pick one sign from your order and ask each supplier to walk you through it. For a reception logo, start with the artwork, follow it through a shop drawing and a finish sample, then ask how the sign will be packed and installed.',
+      ],
+      bullets: [
+        'Ask for a live workshop tour. Choose a similar job and ask which steps the team handles in-house and which it subcontracts.',
+        'Compare the drawing with your artwork. Check the overall width, the smallest letters, the material thickness and the fixing points with your installer.',
+        'Ask for a close-up of the edge and back of a finished sign. Look for the mounting details shown on the drawing and agree on a finish sample for approval.',
+        'Request a sample inspection record and packing photos from a comparable order. Agree on the measurements and photos you will receive before dispatch.',
+      ],
+      closingParagraphs: [
+        'If the drawing shows a backing panel but the quote lists only individual letters, ask for a revised quote. That difference changes the price, packing size and work your installer needs to do.',
       ],
     },
     {
@@ -314,7 +321,7 @@ const guide: GuideArticleData = {
     { href: '/guides/custom-signage-manufacturing-process', label: 'How custom signage is manufactured' },
     { href: '/guides/signage-procurement-low-bid-pitfalls', label: 'Why the cheapest bid fails at acceptance' },
     { href: '/guides/illuminated-signage-buying-guide', label: 'Illumination specification checks' },
-    { href: '/products/metal-acrylic-logo-sign', label: 'Custom acrylic and metal logo panels' },
+    { href: '/videos/factory-tour', label: 'Watch the ZYD factory tour (2 min 49 sec)' },
     { href: '/products/custom-channel-letters', label: 'Custom channel letters built for export crating' },
   ],
   asideTitle: 'Separate the three numbers',

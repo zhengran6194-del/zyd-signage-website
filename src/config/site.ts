@@ -61,6 +61,12 @@ export const ogImages = {
     height: 1254,
     alt: 'Outdoor pylon and monument signage',
   },
+  logoPanel: {
+    path: '/assets/images/projects/wechat-gvyPm4Ji/brushed-metal-wall-logo.jpg',
+    width: 1080,
+    height: 1440,
+    alt: 'Raised bird emblem and bilingual Lianlu Seafood lettering on a cream wall panel',
+  },
   metalLogo: {
     path: '/assets/images/cat-metal.jpg',
     width: 1080,

@@ -176,22 +176,25 @@ export default function ContactPage() {
   return (
     <>
       <JsonLd data={contactPageJsonLd} />
-      <main id="main" className="bg-slate-100 min-h-screen pt-24 pb-32">
+      <main id="main" className="bg-slate-100 min-h-screen pt-10 lg:pt-16 pb-32">
         <div className="container">
           {/* Header Section */}
-          <section className="text-center mb-20 reveal visible">
+          <section className="text-center mb-8 lg:mb-12 reveal visible">
             <div className="eyebrow text-blue-600 font-black tracking-[0.3em] uppercase mb-4 text-sm">Get in Touch</div>
-            <h1 className="text-4xl sm:text-6xl lg:text-8xl font-black text-slate-900 mb-6 uppercase tracking-tighter">Start Your Project</h1>
+            <h1 className="text-4xl sm:text-5xl lg:text-6xl font-black text-slate-900 mb-4 uppercase tracking-tighter">Request a Sign Quote</h1>
             <p className="text-xl text-slate-600 max-w-2xl mx-auto font-medium">
-              Consult with our engineering team for free 3D mockups and factory-direct pricing.
+              Tell us what you need. We’ll email you within 8 hours to confirm details for your quote or free mockup.
             </p>
           </section>
 
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-16 items-start">
             {/* Contact Form */}
             <div className="bg-white min-w-0 p-6 sm:p-10 lg:p-16 rounded-[2rem] sm:rounded-[4rem] shadow-2xl border border-slate-100 reveal visible">
-              <h2 className="text-3xl font-black mb-10 uppercase tracking-tight">Project Inquiry</h2>
-              <InquiryNextSteps />
+              <h2 className="text-2xl font-black mb-3 uppercase tracking-tight">Project Inquiry</h2>
+              <details className="mb-6">
+                <summary className="cursor-pointer py-2 text-sm font-bold text-blue-800">What happens after I submit?</summary>
+                <InquiryNextSteps />
+              </details>
               <form ref={inquiryFormRef} className="space-y-8" onSubmit={handleSubmit} onFocusCapture={handleInquiryFocus}>
                 <Suspense fallback={<ProductInterestSelect />}><ProductInterestField /></Suspense>
                 {/* Anti-abuse fields. Kept off-screen and untabbable, never shown to visitors. */}
@@ -205,6 +208,7 @@ export default function ContactPage() {
                     <label htmlFor="full-name" className="text-sm font-black uppercase tracking-widest text-slate-600 pl-2">Full Name</label>
                     <input 
                       id="full-name"
+                      autoComplete="name"
                       type="text" 
                       name="fullName"
                       value={formData.fullName}
@@ -219,6 +223,7 @@ export default function ContactPage() {
                     <label htmlFor="email-address" className="text-sm font-black uppercase tracking-widest text-slate-600 pl-2">Email Address</label>
                     <input 
                       id="email-address"
+                      autoComplete="email"
                       type="email" required 
                       name="email"
                       value={formData.email}
@@ -230,9 +235,10 @@ export default function ContactPage() {
                   </div>
                 </div>
                 <div className="space-y-3">
-                  <label htmlFor="company-name" className="text-sm font-black uppercase tracking-widest text-slate-600 pl-2">Company Name</label>
+                  <label htmlFor="company-name" className="text-sm font-black uppercase tracking-widest text-slate-600 pl-2">Company Name (optional)</label>
                   <input 
                     id="company-name"
+                    autoComplete="organization"
                     type="text" 
                     name="company"
                     value={formData.company}

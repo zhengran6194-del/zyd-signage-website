@@ -17,8 +17,8 @@ export default function ProductsPage() {
   }, []);
 
   const products = [
-    { title: 'Airport Wayfinding', desc: 'High-precision indoor and outdoor directional systems.', img: 'hero-wayfinding.jpg', id: 'architectural-wayfinding-system' },
-    { title: 'Medical Signage', desc: 'Specialized healthcare signage systems for hospitals.', img: 'hero-medical.jpg', id: 'medical-care-signage' },
+    { title: 'Architectural Wayfinding', desc: 'Directories, directional signs and room markers for airports, campuses and mixed-use sites.', img: 'hero-wayfinding.jpg', id: 'architectural-wayfinding-system' },
+    { title: 'Healthcare & Specialty Signage', desc: 'Department directories, room signs and wayfinding for hospitals and clinics.', img: 'hero-medical.jpg', id: 'medical-care-signage' },
     { title: 'Landscape & Furniture', desc: 'Bespoke outdoor landscape branding and seating.', img: 'landscape-bench.jpg', id: 'custom-landscape-furniture' },
     { title: 'Front-Lit Channel Letters', desc: 'Illuminated acrylic faces with concealed LED modules inside a formed letter body.', img: 'cat-illuminated.jpg', id: 'custom-channel-letters' },
     { title: 'Halo-Lit Metal Letters', desc: 'Rear-glow metal letters that light the wall behind them rather than the face.', img: 'halo-lit-blue-letters-workshop.webp', id: 'custom-halo-lit-letters' },
@@ -27,7 +27,7 @@ export default function ProductsPage() {
     { title: 'Custom Residential House Number Signs', desc: 'Exterior house number plaques with dimensional lettering, textured metal or stone details, and integrated downward lighting options.', img: 'products/custom-residential-door-signs/paired-materials.webp', id: 'custom-residential-door-signs' },
     { title: 'Monument Signs', desc: 'Large-scale pylon signs and entry identification.', img: 'cat-outdoor.webp', id: 'outdoor-pylon-monument-sign' },
     { title: 'LED Neon Signs', desc: 'Vibrant custom neon flex for branding and interior decor.', img: 'cat-neon.webp', id: 'custom-led-neon-sign' },
-    { title: 'Metal & Acrylic Signs', desc: 'Precision laser-cut corporate logos and plaque systems.', img: 'cat-metal.jpg', id: 'metal-acrylic-logo-sign' },
+    { title: 'Acrylic & Metal Logo Panels', desc: 'Layered plaques and raised logos for reception walls and storefronts.', img: 'guides/zyd-3d-metal-logo-sign.jpg', id: 'metal-acrylic-logo-sign' },
     { title: 'Complete Systems', desc: 'One-partner coordinated signage programs for global rollouts.', img: 'cat-system.jpg', id: 'complete-signage-system' },
     { title: 'Outdoor Waste Bin', desc: 'Custom waste bins for hospitality, commercial, and public-space projects.', img: 'outdoor-waste-bin.jpg', id: 'outdoor-waste-bin' },
     { title: 'Custom Planter Box', desc: 'Architectural planter solutions for commercial entrances and public spaces.', img: 'custom-planter-box.jpg', id: 'custom-planter-box' },

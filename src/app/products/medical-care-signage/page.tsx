@@ -52,14 +52,14 @@ export default function MedicalSignagePage() {
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
                 ZYD manufactures healthcare and specialty signage for hospitals, clinics, and project teams, including wayfinding, room identification, department directories, and coordinated sign systems.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link
                   href="/contact?product=medical"
                   className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide"
                 >
                   GET A QUOTE
                 </Link>
-                <WhatsAppCta label="Check Feasibility" message="Hi Aaron, can you check feasibility for a medical care signage system?" brief={{ product: 'a medical care signage system', items: ['Floor/department plans', 'Sign types, dimensions and quantities', 'Artwork, finish and accessibility notes', 'Mounting/site photos and ship-to country'] }} />
+                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, can you check feasibility for a medical care signage system?" brief={{ product: 'a medical care signage system', items: ['Floor/department plans', 'Sign types, dimensions and quantities', 'Artwork, finish and accessibility notes', 'Mounting/site photos and ship-to country'] }} />
               </div>
               <p className="mt-5 text-sm text-slate-300">
                 MOQ 1 set <span className="px-2 text-blue-400">·</span> Typical production 7–15 days after artwork and specifications are confirmed

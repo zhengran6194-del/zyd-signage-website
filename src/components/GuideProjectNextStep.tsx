@@ -46,7 +46,7 @@ const briefs: Record<string, { title: string; text: string; links: string[][]; a
     ]
   },
   "importing-custom-signage-from-china": {
-    "title": "Get a factory scope review for your sign order",
+    "title": "What will your sign quote include?",
     "text": "Share the sign types, drawings, quantities and delivery destination. We can clarify fabrication, wooden crating and EXW, FOB, CIF or DDP delivery scope in the quotation. Local installation is arranged separately.",
     "links": [
       [
@@ -67,6 +67,10 @@ const briefs: Record<string, { title: string; text: string; links: string[][]; a
       ]
     ],
     "actions": [
+      [
+        "metal",
+        "Get a Logo Panel Quote"
+      ],
       [
         "letters",
         "Get a Letter Project Quote"

@@ -64,7 +64,7 @@ export default function CustomRestaurantDoorSignsPage() {
                 Entrance plaques, room signs and feature panels designed as one coordinated set.
                 Choose raised lettering, translucent faces, frame details and lighting to suit the venue.
               </p>
-              <div className="flex flex-col gap-4 sm:flex-row">
+              <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link href="/contact?product=restaurant-door-signs" className="button button-green-base rounded-full px-9 py-5 text-center text-base font-black tracking-wide text-white">REQUEST A QUOTE</Link>
                 <WhatsAppCta label="Discuss your sign set" message="Hi Aaron, I am planning custom restaurant or hospitality door signs. I can share the sign schedule, artwork, site photos and delivery destination." brief={{ product: 'custom restaurant door signs', items: ['Sign locations, quantities and approximate dimensions', 'Artwork and translations', 'Panel, frame and finish preference', 'Lighting and mounting requirements', 'Ship-to country or postcode'] }} />
               </div>

@@ -1,9 +1,16 @@
+import type { productInterests } from '@/components/ProductInterestField';
+
 export type ContactIntentMethod = 'contact_form' | 'whatsapp' | 'email' | 'form_start';
 
-const PRODUCT_INTERESTS: Record<string, string> = {
+const PRODUCT_INTERESTS: Record<keyof typeof productInterests, string> = {
   letters: 'channel_letters',
   halo: 'halo_lit_letters',
   metal: 'metal_acrylic_logo_sign',
+  'metal-sign': 'architectural_metal_sign',
+  '3d-signs': '3d_signs',
+  'restaurant-door-signs': 'restaurant_door_signs',
+  'residential-door-signs': 'residential_door_signs',
+  'place-making-signage': 'place_making_signage',
   pylon: 'pylon_sign',
   medical: 'healthcare_signage',
   neon: 'led_neon_sign',
@@ -28,7 +35,9 @@ declare global {
 export function pushContactIntent(method: ContactIntentMethod, productKey?: string) {
   if (typeof window === 'undefined' || window.__zydInternalTest) return false;
 
-  const productInterest = productKey ? PRODUCT_INTERESTS[productKey] : undefined;
+  const productInterest = productKey && Object.hasOwn(PRODUCT_INTERESTS, productKey)
+    ? PRODUCT_INTERESTS[productKey as keyof typeof PRODUCT_INTERESTS]
+    : undefined;
   window.dataLayer = window.dataLayer || [];
   window.dataLayer.push({
     event: 'contact_intent',

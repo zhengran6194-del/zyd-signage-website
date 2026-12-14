@@ -482,7 +482,7 @@ export default function Home() {
                 { title: 'Monument Signs', img: 'cat-outdoor.webp', id: 'outdoor-pylon-monument-sign' },
                 { title: 'LED Light Boxes', img: 'cat-lightbox.jpg', id: 'ultra-slim-led-light-box' },
                 { title: 'LED Neon Signs', img: 'cat-neon.webp', id: 'custom-led-neon-sign' },
-                { title: 'Metal & Acrylic Signs', img: 'cat-metal.jpg', id: 'metal-acrylic-logo-sign' },
+                { title: 'Acrylic & Metal Logo Panels', img: 'guides/zyd-3d-metal-logo-sign.jpg', id: 'metal-acrylic-logo-sign' },
                 { title: 'Landscape & Furniture', img: 'landscape-bench.jpg', id: 'custom-landscape-furniture' },
                 { title: 'Complete Systems', img: 'cat-system.jpg', id: 'complete-signage-system' },
                 { title: 'Outdoor Waste Bin', img: 'outdoor-waste-bin.jpg', id: 'outdoor-waste-bin' },

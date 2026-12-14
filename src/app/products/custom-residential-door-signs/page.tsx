@@ -70,7 +70,7 @@ export default function CustomResidentialDoorSignsPage() {
                 Exterior entrance plaques for villas and landscaped residential developments, with
                 textured metal, dimensional lettering, natural material accents and integrated light options.
               </p>
-              <div className="flex flex-col gap-4 sm:flex-row">
+              <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link href="/contact?product=residential-door-signs" className="button button-green-base rounded-full px-9 py-5 text-center text-base font-black tracking-wide text-white">REQUEST A QUOTE</Link>
                 <WhatsAppCta label="Discuss your entrance sign" message="Hi Aaron, I am planning custom residential house number signs. I can share the entrance photo, dimensions, quantity, finish direction and delivery destination." brief={{ product: 'custom residential house number signs', items: ['Entrance photo and wall or mounting details', 'House number or property-name artwork', 'Sign dimensions and quantity', 'Finish and lighting preference', 'Exposure conditions and ship-to country or postcode'] }} />
               </div>

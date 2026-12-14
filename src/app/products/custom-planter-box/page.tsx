@@ -48,11 +48,11 @@ export default function CustomPlanterBoxPage() {
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
                 Architectural planter solutions that bring greenery into hotels, commercial entrances, and public spaces. Coordinate the shape, appearance, and project requirements directly with our factory team.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link href="/contact?product=planter" className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide">
                   GET A PROJECT QUOTE
                 </Link>
-                <WhatsAppCta label="Check Feasibility" message="Hi Aaron, can you check feasibility for a custom planter box project?" brief={{ product: 'a custom planter box project', items: ['Drawings or artwork', 'Dimensions and target quantity', 'Material, drainage and finish', 'Installation/site photos and ship-to country'] }} />
+                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, can you check feasibility for a custom planter box project?" brief={{ product: 'a custom planter box project', items: ['Drawings or artwork', 'Dimensions and target quantity', 'Material, drainage and finish', 'Installation/site photos and ship-to country'] }} />
               </div>
             </div>
             <div className="reveal visible relative">

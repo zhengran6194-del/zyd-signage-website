@@ -41,7 +41,9 @@ A single file carrying the full text of every page listed here is published at [
 - [LED Light Boxes](https://www.zydsign.com/products/ultra-slim-led-light-box/index.md): Ultra-slim and projecting LED light boxes for retail.
 - [Custom Pylon Signs](https://www.zydsign.com/products/outdoor-pylon-monument-sign/index.md): Illuminated tenant directories and entrance signs, with workshop lighting checks, installed project photos, a dimensioned drawing example and quotation scope.
 - [LED Neon Signs](https://www.zydsign.com/products/custom-led-neon-sign/index.md): Vibrant custom neon flex for branding and interior decor.
-- [Metal & Acrylic Signs](https://www.zydsign.com/products/metal-acrylic-logo-sign/index.md): Custom acrylic and metal logo panels for commercial interiors, with free design mockup, MOQ 1 set, typical 7–15 day production and worldwide shipping.
+- [Acrylic & Metal Logo Panels](https://www.zydsign.com/products/metal-acrylic-logo-sign/index.md) compares backing panels, raised metal letters and layered logos for reception walls and storefronts.
+- [Restaurant Door Signs](https://www.zydsign.com/products/custom-restaurant-door-signs/index.md) covers entrance plaques, room signs, raised lettering and concealed lighting.
+- [Residential House Number Signs](https://www.zydsign.com/products/custom-residential-door-signs/index.md) covers exterior plaques, materials, raised numbers and lighting options.
 - [Complete Systems](https://www.zydsign.com/products/complete-signage-system/index.md): One-partner coordinated signage programs for global rollouts.
 - [Outdoor Waste Bin](https://www.zydsign.com/products/outdoor-waste-bin/index.md): Custom waste bins for hospitality, commercial, and public-space projects.
 - [Custom Planter Box](https://www.zydsign.com/products/custom-planter-box/index.md): Architectural planter solutions for commercial entrances and public spaces.
@@ -88,7 +90,7 @@ A single file carrying the full text of every page listed here is published at [
 - [Outdoor Sign Finishes: Liquid Paint, Powder Coating or Electroplating?](https://www.zydsign.com/guides/outdoor-sign-finishes-liquid-paint-powder-coating-electroplating/index.md): Compare paint, powder coating, PVDF, electroplating and anodizing for outdoor signs, with guidance on substrate, exposure, samples and finish evidence.
 - [What Does IP65 Mean for Outdoor Channel Letters? Protection Ratings and Installation Conditions](https://www.zydsign.com/guides/what-does-ip65-mean-outdoor-channel-letters/index.md): Learn what IP65 means for outdoor channel letters, why component ratings do not certify the full sign, and what installation evidence to request.
 - [Outdoor Signs for Cold Climates: Materials, Power Supplies and Structural Considerations](https://www.zydsign.com/guides/outdoor-signs-for-cold-climates/index.md): Specify outdoor signs for freezing climates: review site temperatures, materials, low-temperature LED power supplies, drainage and structural requirements.
-- [Importing Custom Signage from China: Costs, Installation and Supplier Responsibilities](https://www.zydsign.com/guides/importing-custom-signage-from-china/index.md): What importing custom signage from China really involves: landed and installed cost, Incoterms, duty, local installation and responsibility after delivery.
+- [How to Vet an Overseas Custom Signage Factory](https://www.zydsign.com/guides/importing-custom-signage-from-china/index.md) covers factory evidence, drawings, samples, delivery, installation costs and warranty responsibilities.
 
 - [Full guide index](https://www.zydsign.com/guides/index.md): The complete guide list, showing which buying, material and procurement questions are covered.
 

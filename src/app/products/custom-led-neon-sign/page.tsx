@@ -48,14 +48,14 @@ export default function LedNeonSignPage() {
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
                 Flexible LED neon logos for retail interiors, hospitality walls, and brand displays.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link
                   href="/contact?product=neon"
                   className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide"
                 >
                   GET A QUOTE
                 </Link>
-                <WhatsAppCta label="Check Feasibility" message="Hi Aaron, can you check feasibility for a custom LED neon sign?" brief={{ product: 'a custom LED neon sign', items: ['Vector artwork', 'Overall dimensions and quantity', 'Colour, lighting and power direction', 'Wall/mounting photo and ship-to country'] }} />
+                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, can you check feasibility for a custom LED neon sign?" brief={{ product: 'a custom LED neon sign', items: ['Vector artwork', 'Overall dimensions and quantity', 'Colour, lighting and power direction', 'Wall/mounting photo and ship-to country'] }} />
               </div>
             </div>
             <div className="reveal visible relative">

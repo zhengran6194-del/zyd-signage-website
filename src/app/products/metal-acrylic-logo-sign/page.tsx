@@ -1,6 +1,4 @@
-'use client';
-
-import React from 'react';
+import { ogImages } from '@/config/site';
 import Link from 'next/link';
 import Image from 'next/image';
 import WhatsAppCta from '@/components/WhatsAppCta';
@@ -22,7 +20,7 @@ const faqs = [
   },
   {
     question: 'Can you supply acrylic and metal logo panels for projects in Riyadh?',
-    answer: 'ZYD manufactures custom acrylic and metal logo panels in Dalian, China and can prepare an export quotation for a Riyadh project. Share the artwork, finished dimensions, quantity, wall or mounting details, and delivery address so the panel design, packing, and freight route can be confirmed together.',
+    answer: 'Yes. We manufacture in Dalian, China and can quote delivery to Riyadh, Saudi Arabia. Send the panel size, quantity, wall photo and delivery postcode. For a bilingual sign, include approved Arabic and English artwork so we can check the smallest details at the proposed size. Your local team arranges installation.',
   },
   {
     question: 'What is the lead time for a custom logo sign?',
@@ -42,35 +40,25 @@ const faqJsonLd = {
 
 const signGallery = [
   {
+    src: '/assets/images/guides/zyd-3d-metal-logo-sign.jpg',
+    alt: 'Gold ZYD logo with raised lettering and a shadow behind the strokes',
+    title: 'Raised metal lettering on a feature wall',
+    note: 'ZYD Signage',
+    concept: false,
+  },
+  {
     src: '/assets/images/metal-acrylic/layered-material-detail-concept.png',
     alt: 'Concept visualization of a layered metal and acrylic logo plaque with standoff mounting',
-    title: 'Layered material concept',
+    title: 'Metal and acrylic layers with standoffs',
     note: 'Concept visualization',
     concept: true,
   },
   {
-    src: '/assets/images/metal-acrylic/accessible-room-sign-workshop.png',
-    alt: 'Custom universal changing room sign panel with tactile symbols and Braille',
-    title: 'Accessible room identification',
-    note: 'Workshop sample',
-  },
-  {
-    src: '/assets/images/metal-acrylic/hydration-station-braille-sample.jpg',
-    alt: 'Hydration station plaque with raised lettering and Braille, photographed in production',
-    title: 'Raised lettering and Braille',
-    note: 'Workshop sample',
-  },
-  {
-    src: '/assets/images/metal-acrylic/plunge-pool-braille-sample.jpg',
-    alt: 'Plunge pool identification plaque with tactile lettering and Braille',
-    title: 'Custom pool identification plaque',
-    note: 'Workshop sample',
-  },
-  {
-    src: '/assets/images/metal-acrylic/resort-evacuation-plan-sample.jpg',
-    alt: 'Framed resort evacuation plan sign photographed before packing',
-    title: 'Framed wayfinding and safety display',
-    note: 'Project sample',
+    src: '/assets/images/projects/dalian-water-plaza-tenant-brand-wall.jpg',
+    alt: 'Illuminated tenant logos above the entrance to Water Fashion Plaza at night',
+    title: 'A row of storefront logos behind glass',
+    note: 'Water Fashion Plaza',
+    concept: false,
   },
   {
     src: '/assets/images/metal-acrylic/office-entry-logo-concept.png',
@@ -82,51 +70,58 @@ const signGallery = [
 ];
 
 export default function MetalAcrylicLogoSignPage() {
+  const hero = ogImages.logoPanel;
   return (
     <>
       <JsonLd data={faqJsonLd} />
       <main id="main">
         {/* 1. Hero */}
-        <section className="bg-slate-900 text-white py-20 lg:py-24 relative overflow-hidden">
+        <section className="bg-slate-900 text-white py-10 lg:py-16 relative overflow-hidden">
           <div className="container grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="reveal visible">
-              <div className="eyebrow text-blue-400 font-black tracking-widest uppercase mb-4 text-sm">Cut &amp; Layered Fabrication</div>
+              <div className="eyebrow text-blue-300 font-black tracking-widest uppercase mb-4 text-sm">Sign manufacturer · Dalian, China</div>
               <h1 className="text-4xl lg:text-5xl font-black mb-6 leading-tight tracking-tight uppercase">
-                Acrylic &amp; <span className="text-blue-500 italic">Metal</span> <br/>Logo Panels
+                Acrylic &amp; <span className="text-blue-300 italic">Metal</span> <br/>Logo Panels
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                ZYD manufactures custom acrylic and metal logo panels in Dalian, China for reception walls, boardrooms, storefronts, and commercial interiors, with project-specific finishes and mounting details.
+                We make custom logo panels for reception walls, office entrances and storefronts. Send your logo and the available wall width for a free mockup and a quote.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link
                   href="/contact?product=metal"
                   className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide"
                 >
-                  GET A QUOTE
+                  Get a logo panel quote
                 </Link>
-                <WhatsAppCta label="Check Feasibility" message="Hi Aaron, can you check feasibility for a metal and acrylic logo sign?" brief={{ product: 'a metal and acrylic logo sign', items: ['Vector artwork or logo file', 'Overall dimensions and quantity', 'Metal/acrylic finish direction', 'Wall/mounting photo and ship-to country'] }} />
+                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, I’d like a quote for a custom logo panel. Can you help me choose a finish and mounting method?" />
               </div>
               <p className="mt-5 text-sm text-slate-300">
-                MOQ 1 set <span className="px-2 text-blue-400">·</span> Free design mockup <span className="px-2 text-blue-400">·</span> Typical production 7–15 days after specification approval
+                Order from 1 set <span className="px-2 text-blue-400">·</span> Typical production takes 7–15 days after design approval.
               </p>
             </div>
             <div className="reveal visible relative mx-auto w-full max-w-[500px]">
               <div className="absolute -inset-4 bg-blue-500/20 blur-3xl rounded-full"></div>
-              <Image src="/assets/images/cat-metal.jpg" alt="Black metal and acrylic accessible restroom sign with raised lettering and Braille" width={1080} height={1080} priority sizes="(min-width: 1024px) 500px, calc(100vw - 48px)" className="relative aspect-square w-full rounded-[2.5rem] border-4 border-white/5 object-cover shadow-2xl" />
+              <Image src={hero.path} alt={hero.alt} width={hero.width} height={hero.height} preload sizes="(min-width: 560px) 500px, 92vw" className="relative aspect-square w-full rounded-3xl object-cover object-[50%_65%] shadow-2xl" />
             </div>
           </div>
         </section>
 
-        {/* Direct buyer answer placed near the top for people and text-first crawlers. */}
-        <section className="section bg-slate-100">
-          <div className="container max-w-6xl">
-            <div className="bg-slate-950 text-white rounded-[3rem] p-10 lg:p-14 relative overflow-hidden">
-              <div className="absolute -top-16 -right-16 w-64 h-64 bg-blue-500/10 blur-3xl rounded-full"></div>
-              <h2 className="text-blue-400 font-black uppercase tracking-[0.12em] text-xl lg:text-2xl mb-5">What are custom acrylic and metal logo panels?</h2>
-              <p className="text-lg lg:text-xl text-slate-200 leading-relaxed font-semibold max-w-4xl">
-                They are made-to-order dimensional brand signs that combine metal parts with acrylic faces or layers for reception walls, boardrooms, storefronts and commercial interiors. ZYD manufactures them in Dalian, China. Minimum order is 1 set; typical production takes 7–15 days after artwork and specifications are approved. Final price depends on dimensions, material, finish, mounting and quantity, so each project is quoted to its scope.
-              </p>
-              <p className="mt-5 text-xs font-semibold text-slate-400"><time dateTime="2026-12-02">Reviewed 2 December 2026</time></p>
+        <section className="bg-slate-100 py-12 lg:py-16">
+          <div className="container">
+            <h2 className="text-3xl font-black tracking-tight text-slate-950">Which logo sign fits your wall?</h2>
+            <div className="mt-7 grid gap-6 md:grid-cols-3 md:gap-10">
+              <div className="border-t-2 border-blue-600 pt-4">
+                <h3 className="text-lg font-bold text-slate-950">Acrylic backing panel</h3>
+                <p className="mt-2 leading-relaxed text-slate-700">For a logo with fine lettering or a tagline, mount the pieces on one panel to keep the spacing consistent. A colored backing can help small text stand out against patterned walls.</p>
+              </div>
+              <div className="border-t-2 border-blue-600 pt-4">
+                <h3 className="text-lg font-bold text-slate-950">Individual metal letters</h3>
+                <p className="mt-2 leading-relaxed text-slate-700">Choose separate letters to leave the wall visible between strokes. Send a close-up of the wall so we can review fixing points and prepare a mounting template.</p>
+              </div>
+              <div className="border-t-2 border-blue-600 pt-4">
+                <h3 className="text-lg font-bold text-slate-950">Layered metal and acrylic</h3>
+                <p className="mt-2 leading-relaxed text-slate-700">Pair a brushed metal face with an acrylic layer for a contrasting edge. For a glow on the wall, compare <Link href="/products/custom-halo-lit-letters" className="font-bold text-blue-800 underline underline-offset-4">halo-lit letters</Link> and confirm where the power cable can exit.</p>
+              </div>
             </div>
           </div>
         </section>
@@ -135,18 +130,19 @@ export default function MetalAcrylicLogoSignPage() {
         <section className="section bg-white">
           <div className="container">
             <div className="mx-auto mb-10 max-w-3xl text-center">
-              <p className="eyebrow mb-3 font-black uppercase tracking-[0.24em] text-blue-700">Materials, details &amp; applications</p>
-              <h2 className="mb-4 text-3xl font-black uppercase tracking-tight text-slate-900 lg:text-4xl">See the sign details up close</h2>
-              <p className="leading-relaxed text-slate-600">Explore workshop and project samples alongside clearly labelled concept visuals. Share your artwork and wall photo to develop a finish and mounting direction for your own logo panel.</p>
+              <h2 className="mb-4 text-3xl font-black uppercase tracking-tight text-slate-900 lg:text-4xl">Logo signs in use</h2>
+              <p className="leading-relaxed text-slate-600">Compare the depth of raised letters up close with the scale of a storefront logo in the <Link href="/case-studies/dalian-water-plaza-wayfinding-signage" className="font-bold text-blue-800 underline underline-offset-4">Water Fashion Plaza project</Link>.</p>
             </div>
-            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-3">
+            <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 xl:grid-cols-4">
               {signGallery.map((item) => (
                 <figure key={item.src} className="group overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-xl">
-                  <div className="relative aspect-[4/3] overflow-hidden bg-slate-100">
-                    <Image src={item.src} alt={item.alt} fill sizes="(min-width: 1280px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
-                    <span className={`absolute left-4 top-4 rounded-full px-3 py-1.5 text-[9px] font-black uppercase tracking-[0.15em] shadow-sm ${item.concept ? 'bg-slate-950/85 text-white' : 'bg-white/95 text-slate-800'}`}>{item.note}</span>
+                  <div className="relative aspect-square overflow-hidden bg-slate-100">
+                    <Image src={item.src} alt={item.alt} fill sizes="(min-width: 1280px) 285px, (min-width: 640px) 46vw, 92vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
                   </div>
-                  <figcaption className="px-5 py-4 text-sm font-bold text-slate-900">{item.title}</figcaption>
+                  <figcaption className="px-5 py-4 text-sm font-bold text-slate-900">
+                    <span className={`mb-1 block text-xs uppercase tracking-wide ${item.concept ? 'text-slate-600' : 'text-blue-800'}`}>{item.note}</span>{' '}
+                    {item.title}
+                  </figcaption>
                 </figure>
               ))}
             </div>
@@ -193,7 +189,7 @@ export default function MetalAcrylicLogoSignPage() {
                 Yes. For rollouts, the same artwork, material, and finish specification is held for every site so each installation matches. Grouping the elements with the rest of the interior signage in one order keeps the finish and hardware consistent from location to location.
               </p>
               <div className="mt-auto">
-                <Link href="/products/custom-led-neon-sign" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">See LED neon features</Link>
+                <Link href="/products/complete-signage-system" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Plan a coordinated sign package</Link>
               </div>
             </div>
           </div>
@@ -204,8 +200,8 @@ export default function MetalAcrylicLogoSignPage() {
           <div className="container">
             <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-14">
               <div className="lg:col-span-2">
-                <h2 className="text-3xl font-black text-slate-900 mb-3 uppercase tracking-tight">Specifications with selection logic</h2>
-                <p className="text-slate-600 leading-relaxed mb-10 max-w-2xl font-medium">Each item is a decision input for a fabricated logo sign. Confirm the artwork, wall, and finish before production.</p>
+                <h2 className="text-3xl font-black text-slate-900 mb-3 uppercase tracking-tight">Logo panel specifications</h2>
+                <p className="text-slate-600 leading-relaxed mb-10 max-w-2xl font-medium">For comparable quotes, use the same artwork, dimensions and quantity. Check whether each price includes the backing panel, fixings, lighting, packing and freight.</p>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
                   <div className="p-8 bg-white rounded-[2rem] border border-slate-200 shadow-sm">
                     <h3 className="text-lg font-black text-blue-600 mb-4 uppercase italic">Metal layer</h3>
@@ -301,7 +297,7 @@ export default function MetalAcrylicLogoSignPage() {
               <Link href="/contact?product=metal" className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide">DISCUSS YOUR PROJECT</Link>
               <Link href="/products" className="px-10 py-5 rounded-full border-2 border-slate-300 text-slate-700 font-black uppercase tracking-widest text-sm hover:border-blue-600 hover:text-blue-700 transition-all">All Products</Link>
             </div>
-            <RelatedCaseStudy href="/case-studies/dalian-water-plaza-wayfinding-signage" name="Water Fashion Plaza, Dalian" context="layered metal and acrylic branding on the facade, brand wall and information desk." />
+            <RelatedCaseStudy href="/case-studies/dalian-water-plaza-wayfinding-signage" name="Water Fashion Plaza, Dalian" context="illuminated tenant logos on the facade and raised lettering at the information desk." />
           </div>
         </section>
       </main>

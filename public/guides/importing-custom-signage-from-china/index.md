@@ -4,7 +4,7 @@ Signage Procurement & Import
 
 Vet an overseas custom signage factory: check drawings, samples, delivery terms, installation scope and warranty, then compare landed and installed costs.
 
-Guide • Updated Nov 17, 2026 • By Aaron, ZYD Signage
+Guide • Updated Dec 14, 2026 • By Aaron, ZYD Signage
 
 To vet an overseas custom signage factory, review its production evidence, drawing and sample process, written delivery scope, and how local installation and warranty responsibilities are divided. Then compare landed and installed costs rather than relying on the factory price alone.
 
@@ -15,13 +15,16 @@ To vet an overseas custom signage factory, review its production evidence, drawi
 - [Explore pylon and monument signs →](https://www.zydsign.com/products/outdoor-pylon-monument-sign)
 - [See real packing and delivery scope →](https://www.zydsign.com/packaging-shipping)
 
-## Before You Compare Factory Prices
+## How to Check a Sign Factory Before Paying a Deposit
 
-A competitive manufacturing quotation can be useful for a retail storefront, restaurant or multi-building wayfinding project. However, the sign still needs to clear customs, reach the site and be installed correctly.
+Pick one sign from your order and ask each supplier to walk you through it. For a reception logo, start with the artwork, follow it through a shop drawing and a finish sample, then ask how the sign will be packed and installed.
 
-The practical question is: what will it cost to turn the manufactured sign into an approved, working installation?
+- Ask for a live workshop tour. Choose a similar job and ask which steps the team handles in-house and which it subcontracts.
+- Compare the drawing with your artwork. Check the overall width, the smallest letters, the material thickness and the fixing points with your installer.
+- Ask for a close-up of the edge and back of a finished sign. Look for the mounting details shown on the drawing and agree on a finish sample for approval.
+- Request a sample inspection record and packing photos from a comparable order. Agree on the measurements and photos you will receive before dispatch.
 
-Dalian ZhiYuDao Signage & Tech. Co.Ltd, also known as ZYD SIGN, is a custom signage manufacturer based in Dalian, China. This guide explains what overseas buyers should clarify when sourcing channel letters, room signs and wayfinding signage.
+If the drawing shows a backing panel but the quote lists only individual letters, ask for a revised quote. That difference changes the price, packing size and work your installer needs to do.
 
 ## 1. Can a Chinese Sign Manufacturer Handle the Whole Project?
 
@@ -295,7 +298,7 @@ These public references support terminology, accessibility context, or material-
 
 1. [International Sign Association (ISA) — Glossary of Sign Terms and Definitions](https://signs.org/resources-training/signs101/glossary-of-sign-terms-and-definitions/) Public terminology reference for sign construction and component descriptions.
 
-## Get a factory scope review for your sign order
+## What will your sign quote include?
 
 Share the sign types, drawings, quantities and delivery destination. We can clarify fabrication, wooden crating and EXW, FOB, CIF or DDP delivery scope in the quotation. Local installation is arranged separately.
 
@@ -304,13 +307,13 @@ Share the sign types, drawings, quantities and delivery destination. We can clar
 - [Explore pylon and monument signs →](https://www.zydsign.com/products/outdoor-pylon-monument-sign)
 - [See real packing and delivery scope →](https://www.zydsign.com/packaging-shipping)
 
-[Get a Letter Project Quote](https://www.zydsign.com/contact?product=letters) [Get a Pylon Project Quote](https://www.zydsign.com/contact?product=pylon)
+[Get a Logo Panel Quote](https://www.zydsign.com/contact?product=metal) [Get a Letter Project Quote](https://www.zydsign.com/contact?product=letters) [Get a Pylon Project Quote](https://www.zydsign.com/contact?product=pylon)
 
 MOQ: 1 set · Free design support · Production: 7–15 days · 1-year warranty.
 
 First reply within 8 hours by WhatsApp or email to confirm your requirements and any missing information. A completed design or quotation may need further review.
 
-[The full procurement sequence](https://www.zydsign.com/guides/complete-site-signage-procurement-checklist) [What shapes the factory quotation itself](https://www.zydsign.com/guides/how-much-do-custom-channel-letters-cost) [How custom signage is manufactured](https://www.zydsign.com/guides/custom-signage-manufacturing-process) [Why the cheapest bid fails at acceptance](https://www.zydsign.com/guides/signage-procurement-low-bid-pitfalls) [Illumination specification checks](https://www.zydsign.com/guides/illuminated-signage-buying-guide) [Custom acrylic and metal logo panels](https://www.zydsign.com/products/metal-acrylic-logo-sign) [Custom channel letters built for export crating](https://www.zydsign.com/products/custom-channel-letters) [Get Material Advice](https://wa.me/8615931359322?text=Hi%20Aaron%2C%20I%20would%20like%20material%20advice%20for%20this%20guide%20topic%3A%20How%20to%20Vet%20an%20Overseas%20Custom%20Signage%20Factory%20%7C%20Buyer%20Checklist.)
+[The full procurement sequence](https://www.zydsign.com/guides/complete-site-signage-procurement-checklist) [What shapes the factory quotation itself](https://www.zydsign.com/guides/how-much-do-custom-channel-letters-cost) [How custom signage is manufactured](https://www.zydsign.com/guides/custom-signage-manufacturing-process) [Why the cheapest bid fails at acceptance](https://www.zydsign.com/guides/signage-procurement-low-bid-pitfalls) [Illumination specification checks](https://www.zydsign.com/guides/illuminated-signage-buying-guide) [Watch the ZYD factory tour (2 min 49 sec)](https://www.zydsign.com/videos/factory-tour) [Custom channel letters built for export crating](https://www.zydsign.com/products/custom-channel-letters) [Get Material Advice](https://wa.me/8615931359322?text=Hi%20Aaron%2C%20I%20would%20like%20material%20advice%20for%20this%20guide%20topic%3A%20How%20to%20Vet%20an%20Overseas%20Custom%20Signage%20Factory%20%7C%20Buyer%20Checklist.)
 
 Buyer brief
 

@@ -31,9 +31,9 @@ const products = [
     "product": "neon"
   },
   {
-    "title": "Metal & Acrylic Signs",
-    "text": "Dimensional logos, plaques and identification.",
-    "image": "cat-metal.jpg",
+    "title": "Acrylic & Metal Logo Panels",
+    "text": "Raised logos for reception walls and storefronts.",
+    "image": "guides/zyd-3d-metal-logo-sign.jpg",
     "path": "metal-acrylic-logo-sign",
     "product": "metal"
   },

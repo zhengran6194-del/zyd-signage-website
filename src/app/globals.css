@@ -319,6 +319,23 @@ button { cursor: pointer; font: inherit; border: none; background: none; }
   box-shadow: 0 1px 0 #032d20;
 }
 
+.product-inquiry-actions > a {
+  min-height: 48px;
+  text-align: center;
+}
+.product-inquiry-actions > a[href^="https://wa.me/"] {
+  color: white;
+  border-color: #6ee7b7;
+  border-radius: 4px;
+  padding-block: 12px;
+}
+.product-inquiry-actions > a[href^="https://wa.me/"]:hover {
+  background: #064e3b;
+}
+.product-inquiry-actions > div {
+  margin-top: 0.5rem;
+}
+
 /* WhatsApp Floating Icon - Small & Clean with Ripple Animation */
 .floating-whatsapp {
   position: fixed;

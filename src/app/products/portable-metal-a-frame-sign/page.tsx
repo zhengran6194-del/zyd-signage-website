@@ -98,14 +98,14 @@ export default function PortableMetalAFrameSignPage() {
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
                 Free-standing A-frame signs that stand on the pavement, forecourt, or event floor and come back in at night, fabricated factory-direct for global B2B projects.
               </p>
-              <div className="flex flex-col sm:flex-row gap-4">
+              <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link
                   href="/contact?product=portable"
                   className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide"
                 >
                   GET A QUOTE
                 </Link>
-                <WhatsAppCta label="Check Feasibility" message="Hi Aaron, can you check feasibility for a portable metal A-frame sign?" brief={{ product: 'a portable metal A-frame sign', items: ['Artwork or message file', 'Overall dimensions and quantity', 'Finish, double-sided or fold direction', 'Pavement/site photos and ship-to country'] }} />
+                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, can you check feasibility for a portable metal A-frame sign?" brief={{ product: 'a portable metal A-frame sign', items: ['Artwork or message file', 'Overall dimensions and quantity', 'Finish, double-sided or fold direction', 'Pavement/site photos and ship-to country'] }} />
               </div>
             </div>
             <div className="reveal visible relative">
