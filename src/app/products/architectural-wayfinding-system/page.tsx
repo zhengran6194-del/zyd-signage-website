@@ -50,7 +50,7 @@ export default function WayfindingSystemPage() {
                 Architectural <span className="text-blue-500 italic">Wayfinding</span> <br/>Systems
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                Directional signage systems for airports, hospitals, campuses, and mixed-use developments.
+                Custom architectural wayfinding signage systems for airports, hospitals, campuses, and mixed-use developments. Coordinate directories, directional signs, tactile details, and Braille requirements from one project brief.
               </p>
               <div className="flex flex-col sm:flex-row gap-4">
                 <Link
