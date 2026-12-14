@@ -314,6 +314,7 @@ const guide: GuideArticleData = {
     { href: '/guides/custom-signage-manufacturing-process', label: 'How custom signage is manufactured' },
     { href: '/guides/signage-procurement-low-bid-pitfalls', label: 'Why the cheapest bid fails at acceptance' },
     { href: '/guides/illuminated-signage-buying-guide', label: 'Illumination specification checks' },
+    { href: '/products/metal-acrylic-logo-sign', label: 'Custom acrylic and metal logo panels' },
     { href: '/products/custom-channel-letters', label: 'Custom channel letters built for export crating' },
   ],
   asideTitle: 'Separate the three numbers',

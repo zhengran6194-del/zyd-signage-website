@@ -46,9 +46,13 @@ const briefs: Record<string, { title: string; text: string; links: string[][]; a
     ]
   },
   "importing-custom-signage-from-china": {
-    "title": "Plan a letter or pylon sign shipment",
-    "text": "Send the artwork or site brief, approximate sizes, quantity and destination city or postcode. We can discuss fabrication, wooden crating and EXW, FOB, CIF or DDP scope in the quotation. On-site installation is not included.",
+    "title": "Get a factory scope review for your sign order",
+    "text": "Share the sign types, drawings, quantities and delivery destination. We can clarify fabrication, wooden crating and EXW, FOB, CIF or DDP delivery scope in the quotation. Local installation is arranged separately.",
     "links": [
+      [
+        "/products/metal-acrylic-logo-sign",
+        "Review custom acrylic and metal logo panels"
+      ],
       [
         "/products/custom-channel-letters",
         "Explore custom channel letters"
