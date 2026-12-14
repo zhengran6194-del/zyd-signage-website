@@ -28,7 +28,7 @@ const guide: GuideArticleData = {
       heading: '1. Can a Chinese Sign Manufacturer Handle the Whole Project?',
       images: [
         { src: '/assets/images/guides/zyd-factory-aerial-dalian.jpg', alt: 'Aerial view of the ZYD Signage factory buildings and yard in Dalian, China', width: 10969, height: 9078 },
-        { src: '/assets/images/guides/zyd-3d-metal-logo-sign.jpg', alt: 'Brushed metal 3D logo sign with ZYD lettering mounted on an interior wall', width: 413, height: 413 },
+        { src: '/assets/images/guides/zyd-3d-metal-logo-sign.webp', alt: 'Brushed metal 3D logo sign with ZYD lettering mounted on an interior wall', width: 413, height: 413 },
         { src: '/assets/images/guides/zyd-cnc-router-large-format.jpg', alt: 'Large-format CNC router on the factory floor', width: 5284, height: 3523 },
         { src: '/assets/images/guides/zyd-fiber-laser-cutting-bed.jpg', alt: 'Fiber laser cutting bed on the factory floor, shown between cutting cycles', width: 5298, height: 3532 },
         { src: '/assets/images/guides/zyd-press-brake-forming.jpg', alt: 'Press brake tooling on the factory floor, with the machine ready for a forming cycle', width: 5316, height: 3544 },

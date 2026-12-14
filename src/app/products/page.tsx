@@ -27,7 +27,7 @@ export default function ProductsPage() {
     { title: 'Custom Residential House Number Signs', desc: 'Exterior house number plaques with dimensional lettering, textured metal or stone details, and integrated downward lighting options.', img: 'products/custom-residential-door-signs/paired-materials.webp', id: 'custom-residential-door-signs' },
     { title: 'Monument Signs', desc: 'Large-scale pylon signs and entry identification.', img: 'cat-outdoor.webp', id: 'outdoor-pylon-monument-sign' },
     { title: 'LED Neon Signs', desc: 'Vibrant custom neon flex for branding and interior decor.', img: 'cat-neon.webp', id: 'custom-led-neon-sign' },
-    { title: 'Acrylic & Metal Logo Panels', desc: 'Layered plaques and raised logos for reception walls and storefronts.', img: 'guides/zyd-3d-metal-logo-sign.jpg', id: 'metal-acrylic-logo-sign' },
+    { title: 'Acrylic & Metal Logo Panels', desc: 'Layered plaques and raised logos for reception walls and storefronts.', img: 'guides/zyd-3d-metal-logo-sign.webp', id: 'metal-acrylic-logo-sign' },
     { title: 'Complete Systems', desc: 'One-partner coordinated signage programs for global rollouts.', img: 'cat-system.jpg', id: 'complete-signage-system' },
     { title: 'Outdoor Waste Bin', desc: 'Custom waste bins for hospitality, commercial, and public-space projects.', img: 'outdoor-waste-bin.jpg', id: 'outdoor-waste-bin' },
     { title: 'Custom Planter Box', desc: 'Architectural planter solutions for commercial entrances and public spaces.', img: 'custom-planter-box.jpg', id: 'custom-planter-box' },
@@ -82,7 +82,7 @@ export default function ProductsPage() {
               <div key={i} className="reveal group flex flex-col bg-white border border-slate-100 p-6 rounded-[1.5rem] shadow-sm hover:shadow-xl transition-all duration-300">
                 <div className="relative overflow-hidden rounded-[1rem] mb-6 h-72 bg-slate-100 border border-slate-50">
                   <Link href={`/products/${p.id}`} className="absolute inset-0 block rounded-[1rem] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-600" aria-label={`View ${p.title} details`}>
-                    <Image src={`/assets/images/${p.img}`} alt={p.title} fill sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
+                    <Image src={`/assets/images/${p.img}`} alt={p.title} unoptimized={p.id === 'metal-acrylic-logo-sign'} fill sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw" className="object-cover transition-transform duration-500 group-hover:scale-105" />
                   </Link>
                 </div>
                 <h3 className="text-xl font-black mb-3 text-slate-900 uppercase">{p.title}</h3>

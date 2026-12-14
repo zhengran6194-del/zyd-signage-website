@@ -30,7 +30,7 @@ If the drawing shows a backing panel but the quote lists only individual letters
 
 ![Aerial view of the ZYD Signage factory buildings and yard in Dalian, China](https://www.zydsign.com/assets/images/guides/zyd-factory-aerial-dalian.jpg)
 
-![Brushed metal 3D logo sign with ZYD lettering mounted on an interior wall](https://www.zydsign.com/assets/images/guides/zyd-3d-metal-logo-sign.jpg)
+![Brushed metal 3D logo sign with ZYD lettering mounted on an interior wall](https://www.zydsign.com/assets/images/guides/zyd-3d-metal-logo-sign.webp)
 
 ![Large-format CNC router on the factory floor](https://www.zydsign.com/assets/images/guides/zyd-cnc-router-large-format.jpg)
 

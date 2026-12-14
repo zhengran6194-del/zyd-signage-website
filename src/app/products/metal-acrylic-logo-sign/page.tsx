@@ -40,7 +40,7 @@ const faqJsonLd = {
 
 const signGallery = [
   {
-    src: '/assets/images/guides/zyd-3d-metal-logo-sign.jpg',
+    src: '/assets/images/guides/zyd-3d-metal-logo-sign.webp',
     alt: 'Gold ZYD logo with raised lettering and a shadow behind the strokes',
     title: 'Raised metal lettering on a feature wall',
     note: 'ZYD Signage',
@@ -137,7 +137,7 @@ export default function MetalAcrylicLogoSignPage() {
               {signGallery.map((item) => (
                 <figure key={item.src} className="group overflow-hidden rounded-[1.75rem] border border-slate-200 bg-white shadow-sm transition-shadow hover:shadow-xl">
                   <div className="relative aspect-square overflow-hidden bg-slate-100">
-                    <Image src={item.src} alt={item.alt} fill sizes="(min-width: 1280px) 285px, (min-width: 640px) 46vw, 92vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
+                    <Image src={item.src} alt={item.alt} unoptimized={item.src.endsWith('zyd-3d-metal-logo-sign.webp')} fill sizes="(min-width: 1280px) 285px, (min-width: 640px) 46vw, 92vw" className="object-cover transition-transform duration-500 group-hover:scale-[1.03]" />
                   </div>
                   <figcaption className="px-5 py-4 text-sm font-bold text-slate-900">
                     <span className={`mb-1 block text-xs uppercase tracking-wide ${item.concept ? 'text-slate-600' : 'text-blue-800'}`}>{item.note}</span>{' '}

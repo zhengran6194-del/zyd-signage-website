@@ -482,7 +482,7 @@ export default function Home() {
                 { title: 'Monument Signs', img: 'cat-outdoor.webp', id: 'outdoor-pylon-monument-sign' },
                 { title: 'LED Light Boxes', img: 'cat-lightbox.jpg', id: 'ultra-slim-led-light-box' },
                 { title: 'LED Neon Signs', img: 'cat-neon.webp', id: 'custom-led-neon-sign' },
-                { title: 'Acrylic & Metal Logo Panels', img: 'guides/zyd-3d-metal-logo-sign.jpg', id: 'metal-acrylic-logo-sign' },
+                { title: 'Acrylic & Metal Logo Panels', img: 'guides/zyd-3d-metal-logo-sign.webp', id: 'metal-acrylic-logo-sign' },
                 { title: 'Landscape & Furniture', img: 'landscape-bench.jpg', id: 'custom-landscape-furniture' },
                 { title: 'Complete Systems', img: 'cat-system.jpg', id: 'complete-signage-system' },
                 { title: 'Outdoor Waste Bin', img: 'outdoor-waste-bin.jpg', id: 'outdoor-waste-bin' },
@@ -500,7 +500,7 @@ export default function Home() {
                   hidden={!showAllProducts && i >= 8}
                 >
                   <div className="relative overflow-hidden rounded-xl mb-4 h-60 bg-slate-100 border border-slate-50">
-                    <Image src={`/assets/images/${p.img}`} alt={p.title} fill sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw" className="object-cover group-hover:scale-105 transition-transform duration-500" />
+                    <Image src={`/assets/images/${p.img}`} alt={p.title} unoptimized={p.id === 'metal-acrylic-logo-sign'} fill sizes="(min-width: 1024px) 25vw, (min-width: 768px) 50vw, 100vw" className="object-cover group-hover:scale-105 transition-transform duration-500" />
                   </div>
                   <h4 className="font-black text-slate-900 mb-1 uppercase text-xs">{p.title}</h4>
                   <div className="flex flex-wrap gap-x-4 gap-y-1 text-[10px] font-bold uppercase tracking-widest text-slate-600 mb-2">

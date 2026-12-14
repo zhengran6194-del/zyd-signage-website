@@ -33,7 +33,7 @@ const products = [
   {
     "title": "Acrylic & Metal Logo Panels",
     "text": "Raised logos for reception walls and storefronts.",
-    "image": "guides/zyd-3d-metal-logo-sign.jpg",
+    "image": "guides/zyd-3d-metal-logo-sign.webp",
     "path": "metal-acrylic-logo-sign",
     "product": "metal"
   },
@@ -63,7 +63,7 @@ export default function FeaturedSignProducts() {
       </div>
       <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 xl:grid-cols-6 2xl:grid-cols-7 gap-3 lg:gap-4">
         {products.map((product) => <article key={product.product} className="group min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-white flex flex-col shadow-sm transition-shadow hover:shadow-md">
-          <Link href={'/products/' + product.path} className="block relative aspect-square overflow-hidden bg-slate-100"><Image src={'/assets/images/' + product.image} alt={product.title} fill sizes="(min-width: 1536px) 225px, (min-width: 1024px) 16vw, (min-width: 640px) 31vw, 46vw" className="object-cover transition-transform duration-300 group-hover:scale-105" /></Link>
+          <Link href={'/products/' + product.path} className="block relative aspect-square overflow-hidden bg-slate-100"><Image src={'/assets/images/' + product.image} alt={product.title} unoptimized={product.path === 'metal-acrylic-logo-sign'} fill sizes="(min-width: 1536px) 225px, (min-width: 1024px) 16vw, (min-width: 640px) 31vw, 46vw" className="object-cover transition-transform duration-300 group-hover:scale-105" /></Link>
           <div className="p-3 lg:p-4 flex flex-col flex-1">
             <h3 className="text-sm font-black leading-snug text-slate-950 min-h-[2.5rem] mb-2"><Link href={'/products/' + product.path}>{product.title}</Link></h3>
             <p className="text-xs leading-relaxed text-slate-600 mb-4">{product.text}</p>

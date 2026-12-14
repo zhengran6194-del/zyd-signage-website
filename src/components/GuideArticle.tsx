@@ -162,7 +162,7 @@ export default function GuideArticle(guide: GuideArticleProps) {
                   <div className={`my-7 grid gap-5 ${section.images && section.images.length > 1 ? 'sm:grid-cols-2' : 'grid-cols-1'}`}>
                     {(section.images ?? (section.image ? [section.image] : [])).map((image) => (
                       <figure key={image.src} className="overflow-hidden rounded-2xl border border-slate-200 bg-slate-50">
-                        <Image src={image.src} alt={image.alt} width={image.width ?? 1080} height={image.height ?? 720} sizes="(min-width: 1024px) 720px, 100vw" className="h-auto w-full max-w-full object-cover" />
+                        <Image src={image.src} alt={image.alt} unoptimized={image.src.endsWith('zyd-3d-metal-logo-sign.webp')} width={image.width ?? 1080} height={image.height ?? 720} sizes="(min-width: 1024px) 720px, 100vw" className="h-auto w-full max-w-full object-cover" />
                         {image.caption && <figcaption className="px-5 py-3 text-sm text-slate-500">{image.caption}</figcaption>}
                       </figure>
                     ))}
