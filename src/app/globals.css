@@ -345,9 +345,9 @@ button { cursor: pointer; font: inherit; border: none; background: none; }
     transform: translateY(-50%);
     z-index: 900;
     display: grid;
-    background: white;
-    border-radius: 10px;
-    box-shadow: 0 4px 24px #10295224, 0 0 0 1px #1029520d;
+    background: linear-gradient(165deg, var(--blue-900), var(--blue-950) 70%);
+    border-radius: 14px;
+    box-shadow: 0 8px 24px #061a3933, 0 0 0 1px #ffffff40;
   }
   .contact-rail ~ .floating-whatsapp,
   .contact-rail ~ .floating-quote { display: none; }
@@ -357,20 +357,38 @@ button { cursor: pointer; font: inherit; border: none; background: none; }
     place-items: center;
     width: 48px;
     height: 48px;
-    color: #344862;
+    color: #f1f6ff;
+    border-radius: 12px;
+    transition: color .18s, background-color .18s;
   }
-  .contact-rail a + a { border-top: 1px solid #dce4ee; }
-  .contact-rail a:first-child { border-radius: 10px 10px 0 0; }
-  .contact-rail a[href^="https://wa.me"] { color: #00835f; }
-  .contact-rail a:last-child { border-radius: 0 0 10px 10px; background: #007859; color: white; }
-  .contact-rail a:is(:hover, :focus-visible) { background: #102952; color: white; }
+  .contact-rail a[href^="mailto:"]::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    width: 24px;
+    height: 1px;
+    background: #ffffff38;
+  }
+  .contact-rail a[href^="https://wa.me"] { color: #64efb1; }
+  .contact-rail a:is(:hover, :focus-visible) { background: #ffffff18; color: #ffda98; }
+  .contact-rail a:last-child {
+    margin: 4px;
+    width: 40px;
+    height: 40px;
+    border-radius: 10px;
+    background: #edc582;
+    color: var(--blue-950);
+  }
+  .contact-rail a:last-child:is(:hover, :focus-visible) { background: #ffdfa7; }
+  .contact-rail a:focus-visible { outline: 2px solid white; outline-offset: -2px; }
   .contact-rail span {
     position: absolute;
     right: calc(100% + 10px);
     white-space: nowrap;
     padding: 9px 14px;
     border-radius: 7px;
-    background: #102952;
+    background: var(--blue-950);
+    box-shadow: 0 4px 16px #061a3933, 0 0 0 1px #ffffff30;
     color: white;
     font-size: 14px;
     font-weight: 600;
