@@ -14,9 +14,9 @@ const examples = [
   },
   {
     title: 'A multi-brand pylon, from drawing to lighting check',
-    image: 'pylon-dealership-lighting-check.jpg',
-    alt: 'Illuminated multi-brand dealership pylon photographed in the ZYD workshop',
-    text: 'Follow one directory pylon through its dimensioned elevation and unlit and illuminated workshop views. This is a production record, with project-specific dimensions.',
+    image: 'pylon-workshop-landscape.webp',
+    alt: 'Visualization of an illuminated dealership pylon on a green workshop floor',
+    text: 'Compare this product visualization with the original workshop photos and dimensioned drawing in the case study.',
     details: '/case-studies/multi-brand-dealership-pylon-sign',
     detailLabel: 'View the drawing and production case',
     product: 'pylon',
@@ -35,7 +35,7 @@ export default function HomeProjectEvidence() {
           {examples.map(example => (
             <article key={example.product} className="min-w-0 overflow-hidden rounded-2xl border border-slate-200 bg-white flex flex-col">
               <Link href={example.details} className="relative block aspect-[16/10] bg-slate-200">
-                <Image src={'/assets/images/' + example.image} alt={example.alt} fill sizes="(min-width: 1565px) 708px, (min-width: 768px) 45vw, 92vw" className="object-contain" />
+                <Image src={'/assets/images/' + example.image} alt={example.alt} fill unoptimized={example.product === 'pylon'} sizes="(min-width: 1565px) 708px, (min-width: 768px) 45vw, 92vw" className={example.product === 'pylon' ? 'object-cover' : 'object-contain'} />
               </Link>
               <div className="p-5 lg:p-6 flex flex-col flex-1">
                 <h3 className="text-xl font-black leading-snug text-slate-950 mb-3">{example.title}</h3>
