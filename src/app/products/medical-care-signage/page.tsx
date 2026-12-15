@@ -1,13 +1,23 @@
-'use client';
-
 import React from 'react';
 import Link from 'next/link';
 import Image from 'next/image';
 import WhatsAppCta from '@/components/WhatsAppCta';
 import JsonLd from '@/components/JsonLd';
-import RelatedCaseStudy from '@/components/RelatedCaseStudy';
+
 
 const faqs = [
+  {
+    question: 'Which panels and mounting options can I specify?',
+    answer: 'For a lobby directory, choose a freestanding panel or a wall rail with replaceable department strips. For corridors, send the ceiling height and photos of the fixing points. For door plates, specify a flush mount or an insert holder. We can quote aluminum, acrylic and stainless steel finishes against your drawings.',
+  },
+  {
+    question: 'Can you supply hospital signage for a project in Riyadh?',
+    answer: 'Yes. We manufacture in Dalian, China. Send the delivery city and postcode, quantities and target arrival date so we can quote freight to Saudi Arabia separately from production. Your local contractor handles installation.',
+  },
+  {
+    question: 'Can we order replacement room names without replacing the whole sign?',
+    answer: 'Yes, if you specify a removable insert. Keep the room number on the fixed panel and put the clinician or department name on the insert. For an existing frame, send a photo and the insert dimensions.',
+  },
   {
     question: 'What makes healthcare signage different from general commercial signage?',
     answer: 'Healthcare signage has to work for people who are stressed, moving quickly, or unfamiliar with the building, so clarity, contrast, and consistent placement matter more than decoration. Rooms, departments, and directions change more often than in most buildings, which makes a modular panel system easier to maintain over the life of the facility.',
@@ -22,7 +32,7 @@ const faqs = [
   },
   {
     question: 'What is the lead time for a medical signage package?',
-    answer: 'Typical production lead time is 7–15 days depending on the number of sign types, quantity, and artwork. Hospital rollouts are phased by floor or department against your opening schedule.',
+    answer: 'Typical production lead time is 7–15 days depending on the number of sign types, quantity, and artwork. Allow additional time for shipping. For a phased opening, list the required delivery date for each floor.',
   },
 ];
 
@@ -45,21 +55,21 @@ export default function MedicalSignagePage() {
         <section className="bg-slate-900 text-white py-20 lg:py-24 relative overflow-hidden">
           <div className="container grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="reveal visible">
-              <div className="eyebrow text-blue-400 font-black tracking-widest uppercase mb-4 text-sm">Healthcare Signage Manufacturer · Dalian, China</div>
-              <h1 className="text-4xl lg:text-5xl font-black mb-6 leading-tight tracking-tight uppercase">
-                Healthcare <span className="text-blue-500 italic">&amp; Specialty</span> <br/>Signage Systems
+              <div className="text-sm font-bold uppercase tracking-widest text-blue-300 mb-4">Hospital &amp; clinic sign manufacturer</div>
+              <h1 className="text-3xl sm:text-4xl lg:text-5xl font-black mb-6 leading-tight tracking-tight uppercase">
+                Healthcare &amp; Specialty Signage
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                ZYD manufactures healthcare and specialty signage for hospitals, clinics, and project teams, including wayfinding, room identification, department directories, and coordinated sign systems.
+                We make hospital directories, corridor signs and clinic door plates in Dalian, China. Send a floor plan or room list for a quote, including Arabic and English signs for Saudi projects.
               </p>
               <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link
                   href="/contact?product=medical"
-                  className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide"
+                  className="button button-green-base px-6 py-4 rounded-full text-white font-black text-base tracking-wide"
                 >
-                  GET A QUOTE
+                  Get a signage quote
                 </Link>
-                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, can you check feasibility for a medical care signage system?" brief={{ product: 'a medical care signage system', items: ['Floor/department plans', 'Sign types, dimensions and quantities', 'Artwork, finish and accessibility notes', 'Mounting/site photos and ship-to country'] }} />
+                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, I need a healthcare signage quote. Can I send you our room list or floor plan?" />
               </div>
               <p className="mt-5 text-sm text-slate-300">
                 MOQ 1 set <span className="px-2 text-blue-400">·</span> Typical production 7–15 days after artwork and specifications are confirmed
@@ -67,130 +77,67 @@ export default function MedicalSignagePage() {
             </div>
             <div className="reveal visible relative">
               <div className="absolute -inset-4 bg-blue-500/20 blur-3xl rounded-full"></div>
-              <Image src="/assets/images/hero-medical.jpg" alt="Clinic entrance with a freestanding department directory sign" width={1536} height={1024} priority sizes="(min-width: 1334px) 640px, (min-width: 1024px) 45vw, calc(100vw - 48px)" className="relative rounded-[2.5rem] shadow-2xl border-4 border-white/5 object-cover w-full h-[420px] lg:h-[500px]" />
+              <Image src="/assets/images/medical-directory.webp" alt="Freestanding department directory beside the clinic entrance" width={1200} height={800} preload unoptimized className="relative w-full rounded-3xl shadow-2xl" />
             </div>
           </div>
         </section>
 
-        {/* 2. Direct answer block for the healthcare signage buyer query */}
-        <section className="section bg-slate-100">
-          <div className="container max-w-6xl">
-            <div className="bg-slate-950 text-white rounded-[3rem] p-10 lg:p-14 relative overflow-hidden">
-              <div className="absolute -top-16 -right-16 w-64 h-64 bg-blue-500/10 blur-3xl rounded-full"></div>
-              <h2 className="text-blue-400 font-black uppercase tracking-[0.12em] text-xl lg:text-2xl mb-5">What does a healthcare signage manufacturer supply?</h2>
-              <p className="text-lg lg:text-xl text-slate-200 leading-relaxed font-semibold max-w-4xl">
-                A healthcare signage manufacturer coordinates wayfinding, room and department signs, directories, and related identification for hospitals and clinics. ZYD makes project-specific signage in Dalian, China. The minimum order is 1 set and typical production takes 7–15 days after artwork and specifications are confirmed; the schedule depends on the sign package and quantity. Send a floor plan or department list, sign types and quantities, mounting details, accessibility requirements, and destination to scope a quote.
-              </p>
-              <p className="mt-5 text-xs font-semibold text-slate-400"><time dateTime="2026-12-03">Reviewed 3 December 2026</time></p>
-            </div>
-          </div>
-        </section>
-
-        {/* 3. Buyer-question sections */}
-        <section className="section bg-slate-100 pt-0">
-          <div className="container grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
-              <h2 className="text-2xl lg:text-3xl font-black uppercase tracking-tight text-slate-900 mb-5">How is a hospital wayfinding system organized?</h2>
-              <p className="text-slate-600 leading-relaxed mb-6">
-                Hospitals are usually planned as a hierarchy: campus arrival, building entry, vertical circulation, department entries, and finally room identification. Each level answers one decision, which keeps the panels simple and the visitor moving. The general selection guide explains how to match sign formats to the site and viewer.
-              </p>
-              <div className="mt-auto flex flex-wrap gap-x-6 gap-y-3">
-                  <Link href="/guides/hospital-wayfinding-signage" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Read the hospital wayfinding planning guide</Link>
-                  <Link href="/guides/wayfinding-signage-levels" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Review the wayfinding signage hierarchy</Link>
-                  <Link href="/guides/how-to-choose-the-right-sign-for-your-business" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Read the sign-selection guide</Link>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
-              <h2 className="text-2xl lg:text-3xl font-black uppercase tracking-tight text-slate-900 mb-5">Which materials and finishes suit healthcare interiors?</h2>
-              <p className="text-slate-600 leading-relaxed mb-6">
-                Panels are commonly aluminum or acrylic with printed or applied graphics, finished so the surface can be cleaned routinely without damaging the print. Edges and mounting are chosen to reduce ledges, and room plates are designed to be replaceable as departments change. The material guide covers the exposed-metal alternatives used outdoors.
-              </p>
-              <div className="mt-auto">
-                <Link href="/guides/304-stainless-steel-vs-galvanized-steel-outdoor-signs" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Review material selection logic</Link>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
-              <h2 className="text-2xl lg:text-3xl font-black uppercase tracking-tight text-slate-900 mb-5">What information is needed for a medical signage quotation?</h2>
-              <p className="text-slate-600 leading-relaxed mb-6">
-                Send the floor plans or department list, the sign types and quantities, the mounting surfaces, any accessibility requirement the project specifies, and the brand or color standard. Confirming those items at the start keeps the schedule accurate and avoids rework during installation.
-              </p>
-              <div className="mt-auto flex flex-wrap gap-x-6 gap-y-3">
-                <Link href="/contact?product=medical" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Send your project brief</Link>
-                <Link href="/guides/ada-braille-signage-planning-guide" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Plan accessible signage</Link>
-              </div>
-            </div>
-
-            <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
-              <h2 className="text-2xl lg:text-3xl font-black uppercase tracking-tight text-slate-900 mb-5">How does medical signage coordinate with exterior signage?</h2>
-              <p className="text-slate-600 leading-relaxed mb-6">
-                The visitor experience starts outside, so hospital wayfinding is often delivered together with entry monuments, building identification, and illuminated letters. Coordinating the interior and exterior elements in one program keeps typography, color, and hardware consistent from the street to the ward.
-              </p>
-              <div className="mt-auto">
-                <Link href="/products/architectural-wayfinding-system" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">See wayfinding systems</Link>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        {/* 4. Specification selection guide */}
-        <section className="section bg-slate-100 pt-0">
+        <section className="bg-white py-16">
           <div className="container">
-            <div className="grid grid-cols-1 lg:grid-cols-3 gap-12 lg:gap-14">
-              <div className="lg:col-span-2">
-                <h2 className="text-3xl font-black text-slate-900 mb-3 uppercase tracking-tight">Specifications with selection logic</h2>
-                <p className="text-slate-600 leading-relaxed mb-10 max-w-2xl font-medium">Each item is a decision input for a healthcare signage package. Confirm the department, cleaning routine, and mounting before production.</p>
-                <div className="grid grid-cols-1 md:grid-cols-2 gap-6 lg:gap-8">
-                  <div className="p-8 bg-white rounded-[2rem] border border-slate-200 shadow-sm">
-                    <h3 className="text-lg font-black text-blue-600 mb-4 uppercase italic">Sign family</h3>
-                    <ul className="space-y-3 text-slate-600 font-medium">
-                      <li>&bull; Directional and overhead panels</li>
-                      <li>&bull; Room and department identification plates</li>
-                      <li>&bull; Replaceable room-name inserts as departments change</li>
-                    </ul>
-                  </div>
-                  <div className="p-8 bg-white rounded-[2rem] border border-slate-200 shadow-sm">
-                    <h3 className="text-lg font-black text-blue-600 mb-4 uppercase italic">Panels &amp; finish</h3>
-                    <ul className="space-y-3 text-slate-600 font-medium">
-                      <li>&bull; Aluminum and acrylic panel construction</li>
-                      <li>&bull; Surface finish specified for the cleaning routine</li>
-                      <li>&bull; Graphic contrast confirmed against the brand standard</li>
-                    </ul>
-                  </div>
-                  <div className="p-8 bg-white rounded-[2rem] border border-slate-200 shadow-sm">
-                    <h3 className="text-lg font-black text-blue-600 mb-4 uppercase italic">Mounting</h3>
-                    <ul className="space-y-3 text-slate-600 font-medium">
-                      <li>&bull; Flush mounting to reduce ledges and dust collection</li>
-                      <li>&bull; Bracket and rail systems for corridors</li>
-                      <li>&bull; Fixing layout confirmed from the site survey</li>
-                    </ul>
-                  </div>
-                  <div className="p-8 bg-white rounded-[2rem] border border-slate-200 shadow-sm">
-                    <h3 className="text-lg font-black text-blue-600 mb-4 uppercase italic">Illumination &amp; durability</h3>
-                    <ul className="space-y-3 text-slate-600 font-medium">
-                      <li>&bull; Optional LED modules selected for the project specification</li>
-                      <li>&bull; Power supplies selected for the project specification where lit</li>
-                      <li>&bull; Warranty terms confirmed in the project quotation</li>
-                    </ul>
+            <h2 className="text-3xl font-black tracking-tight text-slate-950">From the entrance to the exam room</h2>
+            <p className="mt-3 mb-8 max-w-3xl leading-relaxed text-slate-600">Use the same department name on the entrance directory, at each turn and beside the door. A visitor looking for Radiology should see that name all the way there.</p>
+            <div className="grid gap-8 md:grid-cols-3">
+              <article>
+                <div className="flex aspect-[3/2] items-center justify-center rounded-2xl bg-slate-100">
+                  <div className="flex w-[90%] items-center justify-between rounded-md border-l-8 border-teal-400 bg-[#103352] px-5 py-5 text-white shadow-lg">
+                    <div className="flex-1 text-center text-xl font-bold">
+                      <div lang="ar" dir="rtl" className="mb-2 text-2xl">قسم الأشعة</div>
+                      Radiology
+                    </div>
+                    <span aria-hidden="true" className="text-4xl">&rarr;</span>
                   </div>
                 </div>
-              </div>
-              <div className="bg-slate-950 p-10 rounded-[3rem] text-white flex flex-col justify-center shadow-2xl">
-                <h3 className="text-2xl font-black mb-6 italic text-blue-400 uppercase tracking-tighter">Factory Advantage</h3>
-                <p className="text-slate-300 mb-8 leading-relaxed font-medium">Direct manufacturing from our 20,000sqm base in Dalian, established in 2006, keeps panel production and finishing under one quality-control process.</p>
-                <div className="space-y-5">
-                  <div className="flex items-center gap-4"><span className="w-4 h-4 bg-green-500 rounded-full"></span><span className="font-bold">DDP Shipping by Quotation</span></div>
-                  <div className="flex items-center gap-4"><span className="w-4 h-4 bg-green-500 rounded-full"></span><span className="font-bold">MOQ: 1 set</span></div>
-                  <div className="flex items-center gap-4"><span className="w-4 h-4 bg-green-500 rounded-full"></span><span className="font-bold">Lead Time: 7–15 days</span></div>
-                </div>
-              </div>
+                <h3 className="mt-5 text-xl font-bold">Bilingual corridor signs</h3>
+                <p className="mt-2 leading-relaxed text-slate-600">This sample shows both languages sharing one arrow. For a double-sided hanging sign, mark the direction for each face on the plan.</p>
+              </article>
+              <article>
+                <Image src="/assets/images/medical-clinic.webp" width={800} height={533} unoptimized alt="Room 205 sign next to an open clinic door" className="aspect-[3/2] w-full rounded-2xl object-cover" />
+                <h3 className="mt-5 text-xl font-bold">Clinic room numbers</h3>
+                <p className="mt-2 leading-relaxed text-slate-600">A wall plate beside the door keeps the number visible when the door opens. Add a removable name strip if clinicians share rooms.</p>
+              </article>
+              <article>
+                <Image src="/assets/images/medical-tactile.webp" width={600} height={463} unoptimized alt="Brushed metal storage room plate with raised text and Braille" className="aspect-[3/2] w-full rounded-2xl object-cover" />
+                <h3 className="mt-5 text-xl font-bold">Tactile room identification</h3>
+                <p className="mt-2 leading-relaxed text-slate-600">For raised lettering and Braille, identify the rooms that need tactile signs and provide the language and accessibility specifications for your project.</p>
+              </article>
+            </div>
+            <div className="mt-8 flex flex-wrap gap-x-8 gap-y-4 font-bold text-blue-800 underline underline-offset-4">
+              <Link href="/guides/hospital-wayfinding-signage">Plan a hospital wayfinding system</Link>
+              <Link href="/guides/custom-braille-door-signs">Compare tactile door signs</Link>
             </div>
           </div>
         </section>
 
-        {/* 5. FAQ */}
-        <section className="section bg-slate-100 pt-0">
+        <section className="bg-slate-100 py-16">
+          <div className="container grid gap-10 lg:grid-cols-2">
+            <div>
+              <h2 className="text-3xl font-black tracking-tight text-slate-950">Arabic and English signage for Saudi hospitals</h2>
+              <p className="mt-5 leading-relaxed text-slate-700">For a hospital in Riyadh or elsewhere in Saudi Arabia, send the approved Arabic and English names together, with a location code for each sign. Flag the longest department names so we can check line breaks and panel widths before production.</p>
+              <p className="mt-4 leading-relaxed text-slate-700">For example, if two corridors lead to Radiology, list each approach separately. Your site team can then confirm the arrows against the floor plan and approve both language versions.</p>
+              <Link href="/products/architectural-wayfinding-system" className="mt-5 inline-block font-bold text-blue-800 underline underline-offset-4">Explore directory and mounting options</Link>
+            </div>
+            <div className="rounded-3xl bg-white p-6 sm:p-9">
+              <h2 className="text-2xl font-black text-slate-950">Get a quote by sign type</h2>
+              <p className="mt-3 leading-relaxed text-slate-700">Start with a room list or use our sample schedule. Replace the example rows with your quantities, sizes and mounting details. Include the delivery city and postcode for freight pricing.</p>
+              <a href="/healthcare-sign-schedule.csv" download className="my-5 inline-block font-bold text-blue-800 underline underline-offset-4">Download the bilingual sign schedule (CSV)</a>
+              <p className="mb-5 text-sm leading-relaxed text-slate-600">For aluminum or acrylic panels, include the cleaning routine and any finish requirements. You can share the completed file by email or WhatsApp.</p>
+              <Link href="/contact?product=medical" className="button button-green-base rounded-full px-6 py-4 font-bold text-white">Request a project quote</Link>
+            </div>
+          </div>
+        </section>
+
+
+        <section className="bg-white py-16">
           <div className="container max-w-5xl">
             <h2 className="text-3xl font-black text-slate-900 mb-10 uppercase tracking-tight">Frequently asked questions</h2>
             <div className="space-y-6">
@@ -204,7 +151,7 @@ export default function MedicalSignagePage() {
           </div>
         </section>
 
-        {/* 6. CTA */}
+
         <section className="bg-slate-50 py-20">
           <div className="container text-center">
             <h2 className="text-3xl font-black uppercase tracking-tight text-slate-900 mb-4">Planning a healthcare signage package?</h2>
@@ -213,7 +160,7 @@ export default function MedicalSignagePage() {
               <Link href="/contact?product=medical" className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide">DISCUSS YOUR PROJECT</Link>
               <Link href="/products" className="px-10 py-5 rounded-full border-2 border-slate-300 text-slate-700 font-black uppercase tracking-widest text-sm hover:border-blue-600 hover:text-blue-700 transition-all">All Products</Link>
             </div>
-            <RelatedCaseStudy href="/case-studies/dalian-water-plaza-wayfinding-signage" name="Water Fashion Plaza, Dalian" context="interior wayfinding layers, directories and functional identification planned as one system." />
+
           </div>
         </section>
       </main>

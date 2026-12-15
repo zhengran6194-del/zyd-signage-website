@@ -3140,97 +3140,76 @@ Send the sign locations and quantities, approximate dimensions, artwork and tran
 
 [Complete Signage Systems](https://www.zydsign.com/products/complete-signage-system) [Architectural Wayfinding](https://www.zydsign.com/products/architectural-wayfinding-system) [All Products](https://www.zydsign.com/products) Ask about this product
 
-### Healthcare & Specialty Signage Systems
+### Healthcare & Specialty Signage
 
 Canonical page: https://www.zydsign.com/products/medical-care-signage
 Markdown mirror: https://www.zydsign.com/products/medical-care-signage/index.md
 
-ZYD manufactures healthcare and specialty signage for hospitals, clinics, and project teams, including wayfinding, room identification, department directories, and coordinated sign systems.
+We make hospital directories, corridor signs and clinic door plates in Dalian, China. Send a floor plan or room list for a quote, including Arabic and English signs for Saudi projects.
 
-[GET A QUOTE](https://www.zydsign.com/contact?product=medical) Ask on WhatsApp
-
-What to send for a medical care signage system
-
-- Floor/department plans
-- Sign types, dimensions and quantities
-- Artwork, finish and accessibility notes
-- Mounting/site photos and ship-to country
-
-Send what you have: artwork, approximate dimensions, quantity, finish or lighting direction, mounting/site photos, and ship-to country.
+[Get a signage quote](https://www.zydsign.com/contact?product=medical) Ask on WhatsApp
 
 MOQ 1 set · Typical production 7–15 days after artwork and specifications are confirmed
 
-![Clinic entrance with a freestanding department directory sign](https://www.zydsign.com/assets/images/hero-medical.jpg)
+![Freestanding department directory beside the clinic entrance](https://www.zydsign.com/assets/images/medical-directory.webp)
 
-#### What does a healthcare signage manufacturer supply?
+#### From the entrance to the exam room
 
-A healthcare signage manufacturer coordinates wayfinding, room and department signs, directories, and related identification for hospitals and clinics. ZYD makes project-specific signage in Dalian, China. The minimum order is 1 set and typical production takes 7–15 days after artwork and specifications are confirmed; the schedule depends on the sign package and quantity. Send a floor plan or department list, sign types and quantities, mounting details, accessibility requirements, and destination to scope a quote.
+Use the same department name on the entrance directory, at each turn and beside the door. A visitor looking for Radiology should see that name all the way there.
 
-Reviewed 3 December 2026
+قسم الأشعة
 
-#### How is a hospital wayfinding system organized?
+Radiology
 
-Hospitals are usually planned as a hierarchy: campus arrival, building entry, vertical circulation, department entries, and finally room identification. Each level answers one decision, which keeps the panels simple and the visitor moving. The general selection guide explains how to match sign formats to the site and viewer.
+##### Bilingual corridor signs
 
-[Read the hospital wayfinding planning guide](https://www.zydsign.com/guides/hospital-wayfinding-signage) [Review the wayfinding signage hierarchy](https://www.zydsign.com/guides/wayfinding-signage-levels) [Read the sign-selection guide](https://www.zydsign.com/guides/how-to-choose-the-right-sign-for-your-business)
+This sample shows both languages sharing one arrow. For a double-sided hanging sign, mark the direction for each face on the plan.
 
-#### Which materials and finishes suit healthcare interiors?
+![Room 205 sign next to an open clinic door](https://www.zydsign.com/assets/images/medical-clinic.webp)
 
-Panels are commonly aluminum or acrylic with printed or applied graphics, finished so the surface can be cleaned routinely without damaging the print. Edges and mounting are chosen to reduce ledges, and room plates are designed to be replaceable as departments change. The material guide covers the exposed-metal alternatives used outdoors.
+##### Clinic room numbers
 
-[Review material selection logic](https://www.zydsign.com/guides/304-stainless-steel-vs-galvanized-steel-outdoor-signs)
+A wall plate beside the door keeps the number visible when the door opens. Add a removable name strip if clinicians share rooms.
 
-#### What information is needed for a medical signage quotation?
+![Brushed metal storage room plate with raised text and Braille](https://www.zydsign.com/assets/images/medical-tactile.webp)
 
-Send the floor plans or department list, the sign types and quantities, the mounting surfaces, any accessibility requirement the project specifies, and the brand or color standard. Confirming those items at the start keeps the schedule accurate and avoids rework during installation.
+##### Tactile room identification
 
-[Send your project brief](https://www.zydsign.com/contact?product=medical) [Plan accessible signage](https://www.zydsign.com/guides/ada-braille-signage-planning-guide)
+For raised lettering and Braille, identify the rooms that need tactile signs and provide the language and accessibility specifications for your project.
 
-#### How does medical signage coordinate with exterior signage?
+[Plan a hospital wayfinding system](https://www.zydsign.com/guides/hospital-wayfinding-signage) [Compare tactile door signs](https://www.zydsign.com/guides/custom-braille-door-signs)
 
-The visitor experience starts outside, so hospital wayfinding is often delivered together with entry monuments, building identification, and illuminated letters. Coordinating the interior and exterior elements in one program keeps typography, color, and hardware consistent from the street to the ward.
+#### Arabic and English signage for Saudi hospitals
 
-[See wayfinding systems](https://www.zydsign.com/products/architectural-wayfinding-system)
+For a hospital in Riyadh or elsewhere in Saudi Arabia, send the approved Arabic and English names together, with a location code for each sign. Flag the longest department names so we can check line breaks and panel widths before production.
 
-#### Specifications with selection logic
+For example, if two corridors lead to Radiology, list each approach separately. Your site team can then confirm the arrows against the floor plan and approve both language versions.
 
-Each item is a decision input for a healthcare signage package. Confirm the department, cleaning routine, and mounting before production.
+[Explore directory and mounting options](https://www.zydsign.com/products/architectural-wayfinding-system)
 
-##### Sign family
+#### Get a quote by sign type
 
-- Directional and overhead panels
-- Room and department identification plates
-- Replaceable room-name inserts as departments change
+Start with a room list or use our sample schedule. Replace the example rows with your quantities, sizes and mounting details. Include the delivery city and postcode for freight pricing.
 
-##### Panels & finish
+[Download the bilingual sign schedule (CSV)](https://www.zydsign.com/healthcare-sign-schedule.csv)
 
-- Aluminum and acrylic panel construction
-- Surface finish specified for the cleaning routine
-- Graphic contrast confirmed against the brand standard
+For aluminum or acrylic panels, include the cleaning routine and any finish requirements. You can share the completed file by email or WhatsApp.
 
-##### Mounting
-
-- Flush mounting to reduce ledges and dust collection
-- Bracket and rail systems for corridors
-- Fixing layout confirmed from the site survey
-
-##### Illumination & durability
-
-- Optional LED modules selected for the project specification
-- Power supplies selected for the project specification where lit
-- Warranty terms confirmed in the project quotation
-
-##### Factory Advantage
-
-Direct manufacturing from our 20,000sqm base in Dalian, established in 2006, keeps panel production and finishing under one quality-control process.
-
-DDP Shipping by Quotation
-
-MOQ: 1 set
-
-Lead Time: 7–15 days
+[Request a project quote](https://www.zydsign.com/contact?product=medical)
 
 #### Frequently asked questions
+
+##### Which panels and mounting options can I specify?
+
+For a lobby directory, choose a freestanding panel or a wall rail with replaceable department strips. For corridors, send the ceiling height and photos of the fixing points. For door plates, specify a flush mount or an insert holder. We can quote aluminum, acrylic and stainless steel finishes against your drawings.
+
+##### Can you supply hospital signage for a project in Riyadh?
+
+Yes. We manufacture in Dalian, China. Send the delivery city and postcode, quantities and target arrival date so we can quote freight to Saudi Arabia separately from production. Your local contractor handles installation.
+
+##### Can we order replacement room names without replacing the whole sign?
+
+Yes, if you specify a removable insert. Keep the room number on the fixed panel and put the clinician or department name on the insert. For an existing frame, send a photo and the insert dimensions.
 
 ##### What makes healthcare signage different from general commercial signage?
 
@@ -3246,15 +3225,13 @@ Send a floor plan or department list, the sign types and approximate quantities,
 
 ##### What is the lead time for a medical signage package?
 
-Typical production lead time is 7–15 days depending on the number of sign types, quantity, and artwork. Hospital rollouts are phased by floor or department against your opening schedule.
+Typical production lead time is 7–15 days depending on the number of sign types, quantity, and artwork. Allow additional time for shipping. For a phased opening, list the required delivery date for each floor.
 
 #### Planning a healthcare signage package?
 
 Send the department list, sign types, mounting surfaces, and any accessibility requirement for a project-specific review.
 
 [DISCUSS YOUR PROJECT](https://www.zydsign.com/contact?product=medical) [All Products](https://www.zydsign.com/products)
-
-Related case study: [Water Fashion Plaza, Dalian](https://www.zydsign.com/case-studies/dalian-water-plaza-wayfinding-signage) — interior wayfinding layers, directories and functional identification planned as one system.
 
 ### Acrylic & Metal Logo Panels
 

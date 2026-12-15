@@ -32,7 +32,7 @@ const briefHints: Partial<Record<keyof typeof productInterests, string>> = {
   'residential-door-signs': 'Include the house numbers, quantity, wall finish and lighting preference.',
   'place-making-signage': 'Describe the site, key entrances and types of signs or features you need.',
   wayfinding: 'Tell us how many buildings and floors are involved. Include sign types and estimated quantities if available.',
-  medical: 'List the departments, room signs and directories, plus any accessibility requirements.',
+  medical: 'Include sign types, quantities, languages, accessibility needs and delivery city. Send your floor plan or sign schedule by email or WhatsApp.',
   letters: 'Include the overall width, letter height, lighting preference and mounting surface.',
   halo: 'Include the letter height, wall color and texture, and the lighting effect you want.',
 };

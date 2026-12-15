@@ -3,8 +3,8 @@ import { buildPageMetadata, ogImages } from "@/config/site";
 import ProductJsonLd from "@/components/ProductJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Healthcare & Specialty Signage Manufacturer | ZYD",
-  description: "Healthcare and specialty signage from a factory-direct company for hospitals and clinics. Coordinate wayfinding, room signs and directories; share plans and quantities for a project quote.",
+  title: "Healthcare & Specialty Signage Company | ZYD Signage",
+  description: "Custom hospital wayfinding, clinic room signs and directories from our Dalian factory. See Arabic and English layouts and request a quote for delivery to Riyadh.",
   path: "/products/medical-care-signage",
   image: ogImages.medical,
 });

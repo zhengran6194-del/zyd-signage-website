@@ -1,0 +1,4 @@
+﻿Sign ID,Floor,Location,Sign type,English text,Arabic text,Face,Arrow,Quantity,Width mm,Height mm,Mounting,Material and finish,Accessibility requirements,Delivery city,Postcode,Notes
+EX-01,1,East corridor,Directional,Radiology,قسم الأشعة,A,Right,1,800,300,Suspended,Matte aluminum,To confirm,Riyadh,,Example only - replace before sending
+EX-02,1,West corridor,Directional,Radiology,قسم الأشعة,A,Left,1,800,300,Suspended,Matte aluminum,To confirm,Riyadh,,Example only - replace before sending
+EX-03,1,Room 205,Room ID,Room 205,غرفة ٢٠٥,A,None,1,250,150,Wall,Acrylic,Confirm tactile text and Braille,Riyadh,,Example only - replace before sending
