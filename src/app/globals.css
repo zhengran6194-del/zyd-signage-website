@@ -336,6 +336,50 @@ button { cursor: pointer; font: inherit; border: none; background: none; }
   margin-top: 0.5rem;
 }
 
+.contact-rail { display: none; }
+@media (min-width: 1120px) and (min-height: 660px) {
+  .contact-rail {
+    position: fixed;
+    right: clamp(6px, 5vw - 50px, 24px);
+    top: 54%;
+    transform: translateY(-50%);
+    z-index: 900;
+    display: grid;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 24px #10295224, 0 0 0 1px #1029520d;
+  }
+  .contact-rail ~ .floating-whatsapp,
+  .contact-rail ~ .floating-quote { display: none; }
+  .contact-rail a {
+    position: relative;
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    color: #344862;
+  }
+  .contact-rail a + a { border-top: 1px solid #dce4ee; }
+  .contact-rail a:first-child { border-radius: 10px 10px 0 0; }
+  .contact-rail a[href^="https://wa.me"] { color: #00835f; }
+  .contact-rail a:last-child { border-radius: 0 0 10px 10px; background: #007859; color: white; }
+  .contact-rail a:is(:hover, :focus-visible) { background: #102952; color: white; }
+  .contact-rail span {
+    position: absolute;
+    right: calc(100% + 10px);
+    white-space: nowrap;
+    padding: 9px 14px;
+    border-radius: 7px;
+    background: #102952;
+    color: white;
+    font-size: 14px;
+    font-weight: 600;
+    pointer-events: none;
+    visibility: hidden;
+  }
+  .contact-rail a:is(:hover, :focus-visible) span { visibility: visible; }
+}
+
 /* WhatsApp Floating Icon - Small & Clean with Ripple Animation */
 .floating-whatsapp {
   position: fixed;
