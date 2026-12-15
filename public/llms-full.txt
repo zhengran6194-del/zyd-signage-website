@@ -133,33 +133,57 @@ Brand marks in signage
 
 Brand names and logos belong to their respective owners. Shown as visual references for custom signage only; no endorsement is implied.
 
-Real fabrication, clear supply scope
+Inside the workshop
 
 #### See what goes into your sign
 
-Workshop photographs and project drawings help you review the details before discussing your own sign package.
+Explore lighting, metalwork and packing through product visualizations, workshop photos and project drawings.
 
-[![White illuminated channel letters during a ZYD workshop lighting check](https://www.zydsign.com/assets/images/channel-letters-white-lighting-check.jpg)](https://www.zydsign.com/products/custom-channel-letters)
+[![Visualization of white illuminated RUTING letters on a green workshop floor](https://www.zydsign.com/assets/images/home-workshop-letters.webp)](https://www.zydsign.com/products/custom-channel-letters)
 
-##### Illuminated letters, checked in the workshop
+Product visualization
 
-See the real letter faces, returns and illuminated appearance. Your artwork, dimensions, finish and mounting details are agreed before fabrication.
+##### Channel letter lighting test
+
+Check the brightness of the faces and the depth of the sidewalls. Compare finishes in the original workshop photos.
 
 [See letter options and workshop photos →](https://www.zydsign.com/products/custom-channel-letters) [Get a channel letter quote](https://www.zydsign.com/contact?product=letters)
 
 [![Visualization of an illuminated dealership pylon on a green workshop floor](https://www.zydsign.com/assets/images/pylon-workshop-landscape.webp)](https://www.zydsign.com/case-studies/multi-brand-dealership-pylon-sign)
 
-##### A multi-brand pylon, from drawing to lighting check
+Product visualization
+
+##### Multi-brand pylon assembly
 
 Compare this product visualization with the original workshop photos and dimensioned drawing in the case study.
 
 [View the drawing and production case →](https://www.zydsign.com/case-studies/multi-brand-dealership-pylon-sign) [Get a pylon sign quote](https://www.zydsign.com/contact?product=pylon)
 
+[![A fabricator welding a metal frame at a workbench](https://www.zydsign.com/assets/images/home-workshop-welding.webp)](https://www.zydsign.com/guides/custom-signage-manufacturing-process)
+
+Workshop photo
+
+##### Welding the metal frame
+
+A front view shows the logo. A side view helps us check the frame depth, joints and mounting points before welding.
+
+[Follow the fabrication process →](https://www.zydsign.com/guides/custom-signage-manufacturing-process) [Get a metal sign quote](https://www.zydsign.com/contact?product=metal-sign)
+
+[![ZYD shipping crate with reinforced corners and a raised base](https://www.zydsign.com/assets/images/home-workshop-crate.webp)](https://www.zydsign.com/packaging-shipping)
+
+Workshop photo
+
+##### Wooden crates for export
+
+Tell us where the signs will arrive and how your team will unload them. We can review crate sizes and freight options with your order.
+
+[See how we pack signs →](https://www.zydsign.com/packaging-shipping) [Ask about packing and freight](https://www.zydsign.com/contact?product=complete)
+
 ##### Planning and design → fabrication → packing and delivery
 
 EXW, FOB, CIF and DDP options are available by quotation. On-site installation is not included; your local team arranges installation and site works.
 
-[See our packing and delivery scope →](https://www.zydsign.com/packaging-shipping)
+[Planning a project in Saudi Arabia? →](https://www.zydsign.com/guides/saudi-arabia-signage)
 
 Industrial Excellence
 
@@ -933,6 +957,16 @@ Each guide states what belongs to the buyer and what belongs to the supplier. Pr
 #### Where to go next
 
 Guides answer the buying questions; the [product range](https://www.zydsign.com/products) shows what is manufactured for each sign type, and the [case studies](https://www.zydsign.com/projects) show how those sign types were coordinated on real sites. When the brief is ready, the technical review starts from the [contact form](https://www.zydsign.com/contact).
+
+Saudi Arabia
+
+#### Arabic and English Signage for Saudi Arabia
+
+Compare bilingual layouts for hospitals, hotels and malls. Download a sample sign schedule and prepare a freight quote.
+
+Read Guide
+
+<https://www.zydsign.com/guides/saudi-arabia-signage>
 
 Wayfinding Planning
 
@@ -3177,7 +3211,7 @@ A wall plate beside the door keeps the number visible when the door opens. Add a
 
 For raised lettering and Braille, identify the rooms that need tactile signs and provide the language and accessibility specifications for your project.
 
-[Plan a hospital wayfinding system](https://www.zydsign.com/guides/hospital-wayfinding-signage) [Compare tactile door signs](https://www.zydsign.com/guides/custom-braille-door-signs)
+[Plan a hospital wayfinding system](https://www.zydsign.com/guides/hospital-wayfinding-signage) [Prepare a bilingual sign order for Saudi Arabia](https://www.zydsign.com/guides/saudi-arabia-signage) [Compare tactile door signs](https://www.zydsign.com/guides/custom-braille-door-signs)
 
 #### Arabic and English signage for Saudi hospitals
 
@@ -8413,6 +8447,65 @@ Buyer brief
 Share the artwork, facade photographs, wall information and installer requirements before production. The approved drawing should show the wiring route, fixing positions and service access.
 
 [DISCUSS YOUR PROJECT](https://www.zydsign.com/contact)
+
+### Arabic and English signage for Saudi Arabia
+
+Canonical page: https://www.zydsign.com/guides/saudi-arabia-signage
+Markdown mirror: https://www.zydsign.com/guides/saudi-arabia-signage/index.md
+
+Ordering signs for a hospital, hotel or mall? Start with one floor plan and a list of destinations in both languages. ZYD manufactures in Dalian, China, and can quote delivery to your Saudi project site.
+
+[Request a bilingual signage quote](https://www.zydsign.com/contact?product=wayfinding) Share plans on WhatsApp
+
+#### Three bilingual layout examples
+
+The arrow follows the route on the plan, even when the reading direction changes. These examples illustrate the layout. Your team approves the final wording and directions.
+
+قسم الأشعة
+
+Radiology
+
+→
+
+##### [Hospital signage](https://www.zydsign.com/products/medical-care-signage)
+
+Match the department name on the lobby directory, corridor sign and room plate. Flag rooms that need tactile text or Braille.
+
+الاستقبال
+
+Reception
+
+←
+
+##### [Hotel signage](https://www.zydsign.com/guides/hotel-signage)
+
+Mark the approach from the entrance and the lifts separately. Guests coming from opposite sides may need different arrows.
+
+مواقف السيارات
+
+Parking
+
+↑
+
+##### [Mall signage](https://www.zydsign.com/guides/mall-wayfinding-signage)
+
+Add the parking level or zone to the sign list. Specify which tenant names need replaceable panels when leases change.
+
+#### Build a sign schedule
+
+Replace the sample rows with your own locations. Give each physical sign an ID and use a separate row for each face. For a double-sided panel, keep the same ID on both rows so the supplier counts one frame.
+
+Send the longest Arabic and English names first to check line breaks. Include your approved fonts, wall or ceiling photos and any accessibility requirements.
+
+[Download the bilingual schedule (CSV)](https://www.zydsign.com/saudi-sign-schedule.csv)
+
+#### Compare production and shipping costs
+
+For Riyadh, Jeddah or another destination, include the site postcode, unloading access and opening date. Ask for separate prices for fabrication, mounting hardware, crating and freight. Your local installer confirms the fixing surfaces and handles site work.
+
+Email your schedule and drawings to zhengran@zydsign.cn. If quantities are still open, mark them as estimates.
+
+[Check packing and delivery options](https://www.zydsign.com/packaging-shipping)
 
 ### Signage Glossary: Common Terms for Buyers and Project Teams
 

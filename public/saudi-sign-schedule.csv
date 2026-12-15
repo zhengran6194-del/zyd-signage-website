@@ -1,0 +1,4 @@
+﻿Project,Sign ID,Location,Type,Face,English,Arabic,Direction,Quantity,Width mm,Height mm,Mounting,Finish,Lighting,Delivery city,Postcode,Required arrival,Notes
+Hospital,H01,East corridor,Directional,A,Radiology,قسم الأشعة,Right,1,800,300,Suspended,Matte aluminum,None,Riyadh,,,Example only
+Hotel,T01,Lobby,Directional,A,Reception,الاستقبال,Left,1,700,250,Wall,Brushed metal,None,Jeddah,,,Example only
+Mall,M01,Level 1,Directional,A,Parking,مواقف السيارات,Ahead,1,1200,400,Suspended,Aluminum,Internal LED,Dammam,,,Example only

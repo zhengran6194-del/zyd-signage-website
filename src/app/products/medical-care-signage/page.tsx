@@ -113,6 +113,7 @@ export default function MedicalSignagePage() {
             </div>
             <div className="mt-8 flex flex-wrap gap-x-8 gap-y-4 font-bold text-blue-800 underline underline-offset-4">
               <Link href="/guides/hospital-wayfinding-signage">Plan a hospital wayfinding system</Link>
+              <Link href="/guides/saudi-arabia-signage">Prepare a bilingual sign order for Saudi Arabia</Link>
               <Link href="/guides/custom-braille-door-signs">Compare tactile door signs</Link>
             </div>
           </div>
