@@ -361,10 +361,10 @@ button { cursor: pointer; font: inherit; border: none; background: none; }
     border-radius: 12px;
     transition: color .18s, background-color .18s;
   }
-  .contact-rail a[href^="mailto:"]::after {
+  .contact-rail a[href^="tel:"]::before {
     content: "";
     position: absolute;
-    bottom: 0;
+    top: 0;
     width: 24px;
     height: 1px;
     background: #ffffff38;

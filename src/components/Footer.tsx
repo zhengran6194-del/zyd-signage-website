@@ -32,18 +32,18 @@ export default function Footer() {
     : 'Hi Aaron, I have a question about signage.';
   const whatsappHref = `https://wa.me/${siteConfig.whatsappNumber}?text=${encodeURIComponent(whatsappMessage)}`;
   const shortcuts = [
-    { label: '+' + siteConfig.whatsappNumber, href: 'tel:+' + siteConfig.whatsappNumber,
-      icon: <path d="M15 3a7 7 0 0 1 6 6m-6-2a3 3 0 0 1 2 2M5 3h3l2 5-2.5 2a16 16 0 0 0 6.5 6.5l2-2.5 5 2v3a2 2 0 0 1-2 2C11 21 3 13 3 5a2 2 0 0 1 2-2Z"/> },
-    { label: copy.whatsappAria, href: whatsappHref,
-      icon: <><path d="M3 21l1.3-4.7a9 9 0 1 1 3.4 3.4Z"/><path fill="currentColor" stroke="none" d="M8 7q-2 2 0 5t5 4q3 1 4-2l-3-1.5-1 1.3q-2-1-3-3L11 9 9.8 6.8Z"/></> },
-    { label: siteConfig.salesEmail, href: 'mailto:' + siteConfig.salesEmail,
-      icon: <><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></> },
     { label: 'X · @ZYDsign', href: siteConfig.links.twitter,
       icon: <path d="M3 3h5l13 18h-5ZM21 3l-7.6 8.6M3 21l7.6-8.6"/> },
     { label: 'LinkedIn', href: siteConfig.links.linkedin,
       icon: <path fill="currentColor" stroke="none" d="M3 8h4v13H3zm2-6a2.3 2.3 0 1 1 0 4.6A2.3 2.3 0 0 1 5 2m5 6h3.8v1.8C15 7 22 6 22 13v8h-4v-7q0-3-2-3t-2 3v7h-4Z"/> },
     { label: 'TikTok · @zydsign', href: siteConfig.links.tiktok,
       icon: <path fill="currentColor" stroke="none" d="M13 2h3.5A5.5 5.5 0 0 0 22 7.5V11a9 9 0 0 1-5.5-1.9v6.4A6.5 6.5 0 1 1 10 9v3.5a3 3 0 1 0 3 3Z"/> },
+    { label: '+' + siteConfig.whatsappNumber, href: 'tel:+' + siteConfig.whatsappNumber,
+      icon: <path d="M15 3a7 7 0 0 1 6 6m-6-2a3 3 0 0 1 2 2M5 3h3l2 5-2.5 2a16 16 0 0 0 6.5 6.5l2-2.5 5 2v3a2 2 0 0 1-2 2C11 21 3 13 3 5a2 2 0 0 1 2-2Z"/> },
+    { label: copy.whatsappAria, href: whatsappHref,
+      icon: <><path d="M3 21l1.3-4.7a9 9 0 1 1 3.4 3.4Z"/><path fill="currentColor" stroke="none" d="M8 7q-2 2 0 5t5 4q3 1 4-2l-3-1.5-1 1.3q-2-1-3-3L11 9 9.8 6.8Z"/></> },
+    { label: siteConfig.salesEmail, href: 'mailto:' + siteConfig.salesEmail,
+      icon: <><rect x="2" y="5" width="20" height="14" rx="2"/><path d="m3 6 9 7 9-7"/></> },
     { label: copy.quoteLabel, href: contactHref,
       icon: <><rect x="5" y="3" width="14" height="18" rx="2"/><path d="M9 8h6m-6 4h6m-6 4h3"/></> },
   ];
