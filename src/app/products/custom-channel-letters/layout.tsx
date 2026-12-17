@@ -7,7 +7,7 @@ import ProductJsonLd from "@/components/ProductJsonLd";
 // URL that does not exist. The pair is added when the Japanese page is built.
 const title = "Front-Lit LED Channel Letter Signs | Custom Manufacturer";
 const description =
-  "Custom front-lit LED channel letter signs for commercial projects. ZYD manufactures acrylic-face and metal-return letters; send artwork, size, quantity and destination for a free design review.";
+  "ZYD makes front-lit LED channel letters with acrylic faces and metal returns. Send artwork, size and quantity for a free design review.";
 
 export const metadata: Metadata = buildPageMetadata({
   title,

@@ -4,7 +4,7 @@ import ProductJsonLd from "@/components/ProductJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Architectural Wayfinding Signage Systems | ZYD",
-  description: "Custom architectural wayfinding signage for hospitals, airports, campuses and mixed-use sites. Coordinate directories, directional signs, tactile and Braille details; share plans and quantities for a project quote. Accessibility requirements are confirmed for each project.",
+  description: "Plan architectural wayfinding for hospitals, airports and campuses. Get a quote for directories, directional signs and tactile or Braille signs.",
   path: "/products/architectural-wayfinding-system",
   image: ogImages.wayfinding,
   languages: { en: "/products/architectural-wayfinding-system", ja: "/ja/products/architectural-wayfinding-system" },

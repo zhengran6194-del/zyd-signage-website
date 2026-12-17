@@ -3,7 +3,7 @@ import { buildPageMetadata, ogImages } from "@/config/site";
 import ProductJsonLd from "@/components/ProductJsonLd";
 
 const name = "Outdoor Trash Can Manufacturer | Custom Waste Bins";
-const description = "ZYD manufactures custom outdoor trash cans and commercial waste bins for public spaces. Browse 48 designs, then request a quote with your code, quantity, finish, and destination.";
+const description = "Browse 48 outdoor trash can and commercial waste bin designs for public spaces. Send the model, quantity, finish and destination for a quote.";
 const path = "/products/outdoor-waste-bin";
 const image = "/assets/images/outdoor-waste-bin.jpg";
 

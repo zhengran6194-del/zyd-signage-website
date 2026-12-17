@@ -4,7 +4,7 @@ import ProductJsonLd from "@/components/ProductJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Custom Acrylic & Metal Logo Panels | ZYD Signage",
-  description: "Compare raised metal logos and layered acrylic panels for reception walls and storefronts. Order from one set. Send your logo and size for a free mockup and quote.",
+  description: "Compare raised metal logos and layered acrylic panels for reception walls and storefronts. Send your logo and size for a free mockup and quote.",
   path: "/products/metal-acrylic-logo-sign",
   image: ogImages.logoPanel,
 });

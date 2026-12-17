@@ -4,7 +4,7 @@ import { buildPageMetadata, ogImages, siteConfig } from '@/config/site';
 
 export const metadata = buildPageMetadata({
   title: 'Arabic & English Signage for Saudi Arabia | ZYD Signage',
-  description: 'Plan bilingual signs for Saudi hospitals, hotels and malls. Compare Arabic and English examples, download a sign schedule and request production and freight prices.',
+  description: 'Plan bilingual signs for Saudi hospitals, hotels and malls. See Arabic and English examples, download a sign schedule and request a freight quote.',
   path: '/guides/saudi-arabia-signage',
   image: ogImages.wayfinding,
 });

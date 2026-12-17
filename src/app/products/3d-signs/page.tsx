@@ -6,7 +6,7 @@ import { buildPageMetadata } from '@/config/site';
 
 const pageTitle = 'Custom 3D Signs Manufacturer | Dimensional Letters & Logos';
 const pageDescription =
-  'Compare custom 3D sign options for commercial projects: front-lit channel letters, halo-lit metal letters, and dimensional acrylic or metal logo panels, made to project drawings by ZYD in Dalian, China.';
+  'Compare custom 3D signs, from front-lit channel letters and halo-lit metal letters to raised acrylic logos. ZYD builds to your drawings in Dalian, China.';
 
 export const metadata: Metadata = buildPageMetadata({
   title: pageTitle,

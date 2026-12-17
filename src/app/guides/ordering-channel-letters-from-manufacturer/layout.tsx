@@ -3,7 +3,7 @@ import { buildPageMetadata, siteConfig } from '@/config/site';
 import JsonLd from '@/components/JsonLd';
 const path="/guides/ordering-channel-letters-from-manufacturer";
 const title="Ordering Channel Letters from a Manufacturer: What to Send";
-const description="Get free channel letter design support from Aaron. Prepare artwork, dimensions, lighting, mounting details and destination to confirm drawings, timing and freight.";
+const description="Order channel letters from a manufacturer. Check artwork, sizes, lighting and mounting details before you approve drawings and arrange freight.";
 export const metadata: Metadata=buildPageMetadata({title,description,path,type:'article',image:{path:"/assets/images/guides/halo-lit-channel-letters-installation-template.jpg",width:1441,height:1080,alt:"Channel letters and logo arranged on a full-size workshop positioning template"}});
 export default function Layout({children}:Readonly<{children:React.ReactNode}>){
 const url=siteConfig.url+path;

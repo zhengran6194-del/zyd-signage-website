@@ -4,7 +4,7 @@ import ProductJsonLd from '@/components/ProductJsonLd';
 
 const title = 'Custom Residential House Number Signs | ZYD Signage';
 const description =
-  'Custom exterior house number plaques for villas and landscaped residential developments, with textured metal, dimensional lettering and integrated lighting options.';
+  'Explore custom house number plaques for villas and residential developments, with textured metal, raised lettering and integrated lighting options.';
 const image: OgImageSpec = {
   path: '/assets/images/products/custom-residential-door-signs/paired-materials.webp',
   width: 1366,

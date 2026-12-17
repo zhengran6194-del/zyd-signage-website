@@ -3,7 +3,7 @@ import { buildPageMetadata } from "@/config/site";
 import ProductJsonLd from "@/components/ProductJsonLd";
 
 const title = "Custom Pylon Signs & Monument Signs Manufacturer | ZYD";
-const description = "Custom outdoor pylon signs and monument sign systems for commercial properties. Share the site, approximate dimensions, tenant layout, lighting, quantity and destination for a project-specific quote.";
+const description = "Custom outdoor pylon signs and monument signs for commercial sites. Send dimensions, tenant layout and lighting needs for a project quote.";
 
 export const metadata: Metadata = buildPageMetadata({
   title,
