@@ -284,6 +284,7 @@ const guide: GuideArticleData = {
     }
   ],
   "relatedLinks": [
+    { "href": "/guides/ordering-channel-letters-from-manufacturer", "label": "Order channel letters directly from a manufacturer" },
     {
       "href": "/products/custom-channel-letters",
       "label": "Front-lit letter specifications"

@@ -12,6 +12,7 @@ import { siteConfig } from "@/config/site";
 // one, otherwise the date of the last commit that touched the route. Update the
 // relevant entry whenever a route's content changes.
 const lastModifiedByRoute: Record<string, string> = {
+  "/guides/signage-installation-height": "2026-12-10",
   "/guides/wayfinding-signage-levels": "2026-11-12",
   "/guides/saudi-arabia-signage": "2026-12-15",
   "/guides/hospital-wayfinding-signage": "2026-11-28",
@@ -124,6 +125,7 @@ const englishAndJapanese = (path: string): Record<string, string> => ({
 });
 
 const routes: SitemapRoute[] = [
+  { path: "/guides/signage-installation-height", priority: 0.8 },
   { path: "/videos/factory-tour", priority: 0.7 },
   { path: "", priority: 1.0, languages: homePageLanguages },
   {

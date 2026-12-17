@@ -165,6 +165,8 @@ const guide: GuideArticleData = {
     { name: 'ZYD Signage signage glossary', url: '/guides/signage-glossary', note: 'Definitions of tactile sign, Braille signage and other terms used in this guide.' },
   ],
   relatedLinks: [
+    { href: '/products/custom-residential-door-signs', label: 'Compare illuminated apartment door numbers' },
+    { href: '/products/custom-restaurant-door-signs', label: 'Explore private dining room signs' },
     { href: '/guides/signage-material-selection-guide', label: 'Materials and finishes' },
     { href: '/guides/ada-braille-signage-planning-guide', label: 'ADA and Braille planning' },
     { href: '/guides/hotel-signage', label: 'Hotel signage systems' },

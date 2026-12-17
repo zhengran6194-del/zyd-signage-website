@@ -5,11 +5,13 @@ import Link from 'next/link';
 import Image from 'next/image';
 import { usePathname } from 'next/navigation';
 import { siteConfig } from '@/config/site';
-import { footerCopy, footerStatic, headerCta, localeFromPath } from '@/config/i18n';
+import { footerCopy, footerStatic, headerCta, localeFromPath, languageNames, translatedPathFor } from '@/config/i18n';
 
 export default function Footer() {
   const pathname = usePathname();
   const locale = localeFromPath(pathname);
+  const otherLocale = locale === 'ja' ? 'en' : 'ja';
+  const translation = translatedPathFor(pathname, otherLocale);
   const [formVisible, setFormVisible] = useState(false);
   useEffect(() => {
     const forms = Array.from(document.querySelectorAll('main form'));
@@ -136,8 +138,14 @@ export default function Footer() {
             <span className="h-px w-12 bg-slate-300 hidden md:block"></span>
             <span className="text-[10px] text-slate-600 font-black uppercase tracking-[0.4em]">{copy.delivery}</span>
           </div>
-          <a 
-            href="#top" 
+          {translation && (
+            <Link href={translation} lang={otherLocale} hrefLang={otherLocale}
+              className="text-sm font-bold text-blue-800 hover:underline whitespace-nowrap">
+              {languageNames[otherLocale]}
+            </Link>
+          )}
+          <a
+            href="#top"
             onClick={scrollToTop}
             className="text-[10px] text-blue-600 font-black uppercase tracking-widest hover:text-blue-800 transition-all group flex items-center gap-4"
           >

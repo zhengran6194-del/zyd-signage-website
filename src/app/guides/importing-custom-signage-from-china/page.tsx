@@ -316,6 +316,7 @@ const guide: GuideArticleData = {
     },
   ],
   relatedLinks: [
+    { href: '/guides/saudi-arabia-signage', label: 'Prepare an Arabic and English sign schedule for Saudi Arabia' },
     { href: '/guides/complete-site-signage-procurement-checklist', label: 'The full procurement sequence' },
     { href: '/guides/how-much-do-custom-channel-letters-cost', label: 'What shapes the factory quotation itself' },
     { href: '/guides/custom-signage-manufacturing-process', label: 'How custom signage is manufactured' },

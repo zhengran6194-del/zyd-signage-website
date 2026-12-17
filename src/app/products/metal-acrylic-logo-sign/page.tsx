@@ -116,7 +116,7 @@ export default function MetalAcrylicLogoSignPage() {
               </div>
               <div className="border-t-2 border-blue-600 pt-4">
                 <h3 className="text-lg font-bold text-slate-950">Individual metal letters</h3>
-                <p className="mt-2 leading-relaxed text-slate-700">Choose separate letters to leave the wall visible between strokes. Send a close-up of the wall so we can review fixing points and prepare a mounting template.</p>
+                <p className="mt-2 leading-relaxed text-slate-700">Choose individual <Link href="/products/3d-signs" className="font-bold text-blue-800 underline underline-offset-4">3D letters and logos</Link> to leave the wall visible between strokes. Send a close-up of the wall so we can review fixing points and prepare a mounting template.</p>
               </div>
               <div className="border-t-2 border-blue-600 pt-4">
                 <h3 className="text-lg font-bold text-slate-950">Layered metal and acrylic</h3>

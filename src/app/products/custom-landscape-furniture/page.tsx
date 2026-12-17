@@ -84,7 +84,7 @@ export default function LandscapeFurniturePage() {
             <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
               <h2 className="text-2xl lg:text-3xl font-black uppercase tracking-tight text-slate-900 mb-5">How is custom landscape furniture planned for a site?</h2>
               <p className="text-slate-600 leading-relaxed mb-6">
-                Planning starts from the site plan: circulation, gathering points, planting zones, and service access define where seating and planters belong. The dimensions and quantities then follow the layout rather than a fixed module. The general selection guide explains how to match sign and street elements to the space.
+                Mark pedestrian routes, gathering points and service access on the site plan. For <Link href="/products/custom-planter-box" className="font-bold text-blue-800 underline underline-offset-4">custom planter boxes</Link>, specify the planting depth and drainage location, then check how much walking space remains beside the seating.
               </p>
               <div className="mt-auto">
                 <Link href="/guides/how-to-choose-the-right-sign-for-your-business" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Read the selection guide</Link>

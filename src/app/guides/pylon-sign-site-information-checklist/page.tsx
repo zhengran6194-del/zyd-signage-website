@@ -427,6 +427,7 @@ const guide: GuideArticleData = {
     }
   ],
   "relatedLinks": [
+    { "href": "/guides/pylon-sign-cost", "label": "How site conditions affect pylon sign costs" },
     {
       "href": "/products/outdoor-pylon-monument-sign",
       "label": "Custom Pylon Signs"
