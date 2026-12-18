@@ -93,7 +93,7 @@ export default function MetalAcrylicLogoSignPage() {
                 >
                   Get a logo panel quote
                 </Link>
-                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, I’d like a quote for a custom logo panel. Can you help me choose a finish and mounting method?" />
+                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, I’d like a quote for a custom logo panel. Can you help me choose a finish and mounting method?" className="inline-flex min-h-12 items-center justify-center rounded-full border border-emerald-300 bg-emerald-950 px-6 py-4 text-sm font-bold text-white transition-colors hover:bg-emerald-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-300" />
               </div>
               <p className="mt-5 text-sm text-slate-300">
                 Order from 1 set <span className="px-2 text-blue-400">·</span> Typical production takes 7–15 days after design approval.

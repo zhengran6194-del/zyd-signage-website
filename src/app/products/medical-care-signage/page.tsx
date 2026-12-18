@@ -69,7 +69,7 @@ export default function MedicalSignagePage() {
                 >
                   Get a signage quote
                 </Link>
-                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, I need a healthcare signage quote. Can I send you our room list or floor plan?" />
+                <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, I need a healthcare signage quote. Can I send you our room list or floor plan?" className="inline-flex min-h-12 items-center justify-center rounded-full border border-emerald-300 bg-emerald-950 px-6 py-4 text-sm font-bold text-white transition-colors hover:bg-emerald-900 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-emerald-300" />
               </div>
               <p className="mt-5 text-sm text-slate-300">
                 MOQ 1 set <span className="px-2 text-blue-400">·</span> Typical production 7–15 days after artwork and specifications are confirmed
