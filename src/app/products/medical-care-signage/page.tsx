@@ -84,7 +84,7 @@ export default function MedicalSignagePage() {
 
         <section className="bg-white py-16">
           <div className="container">
-            <h2 className="text-3xl font-black tracking-tight text-slate-950">From the entrance to the exam room</h2>
+            <h2 className="text-3xl font-black tracking-tight text-slate-950">Hospital wayfinding signage from entrance to exam room</h2>
             <p className="mt-3 mb-8 max-w-3xl leading-relaxed text-slate-600">Use the same department name on the entrance directory, at each turn and beside the door. A visitor looking for Radiology should see that name all the way there.</p>
             <div className="grid gap-8 md:grid-cols-3">
               <article>
@@ -116,6 +116,26 @@ export default function MedicalSignagePage() {
               <Link href="/guides/saudi-arabia-signage">Prepare a bilingual sign order for Saudi Arabia</Link>
               <Link href="/guides/custom-braille-door-signs">Compare tactile door signs</Link>
             </div>
+          </div>
+        </section>
+
+        <section className="bg-white pb-16" aria-labelledby="hospital-sign-updates">
+          <div className="container">
+            <h2 id="hospital-sign-updates" className="text-3xl font-black text-slate-950">Plan for room changes and replacement signs</h2>
+            <p className="mt-3 max-w-3xl leading-relaxed text-slate-700">A healthcare signage order needs a consistent specification for the next department change as well as opening day. Separate permanent room identifiers from names and information that may change.</p>
+            <div className="mt-7 grid gap-6 md:grid-cols-3">
+              {[
+                ['Room identification', 'Assign each sign a location code. Keep the room number, approved text, size and finish together so replacement orders refer to the same design.'],
+                ['Changeable names', 'For shared consulting rooms or changing departments, request a replaceable name strip or insert holder. Confirm the insert dimensions and access method on the drawing.'],
+                ['Cleaning and finish review', 'Provide the cleaning products and routine used by the facility. Ask which sample, finish and graphic construction should be reviewed before approving the production specification.'],
+              ].map(([title, text]) => (
+                <article key={title} className="rounded-2xl border border-slate-200 bg-slate-50 p-6">
+                  <h3 className="text-xl font-bold text-slate-950">{title}</h3>
+                  <p className="mt-3 leading-relaxed text-slate-700">{text}</p>
+                </article>
+              ))}
+            </div>
+            <a href="/healthcare-sign-schedule.csv" download className="mt-6 inline-block font-bold text-blue-800 underline underline-offset-4">Build your hospital sign schedule (CSV)</a>
           </div>
         </section>
 

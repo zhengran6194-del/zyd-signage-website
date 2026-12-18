@@ -5,7 +5,7 @@ import JsonLd from "@/components/JsonLd";
 const path = "/guides/raceway-vs-individually-mounted-channel-letters";
 const title = "Raceway vs. Individually Mounted Channel Letters: Wiring, Wall Fixings and Installation Planning";
 const seoTitle = "Raceway vs Individually Mounted Channel Letters";
-const description = "How raceway and individually mounted channel letters differ in wiring routes, wall penetrations, fixings, servicing and installation planning.";
+const description = "Compare raceway, wireway and individually mounted channel letters. Review wiring, power supply access and wall fixings before requesting a quote.";
 
 export const metadata: Metadata = buildPageMetadata({ title: seoTitle, description, path, image: ogImages.channelLetters, type: "article" });
 
@@ -31,7 +31,7 @@ export default function Layout({ children }: Readonly<{ children: React.ReactNod
         author: { "@id": `${siteConfig.url}/#aaron` },
         publisher: { "@id": `${siteConfig.url}/#organization` },
         datePublished: "2026-10-21",
-        dateModified: "2026-10-21",
+        dateModified: "2026-12-18",
         image: `${siteConfig.url}/assets/images/guides/raceway-vs-individually-mounted-overview.jpg`,
       },
     ],

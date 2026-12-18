@@ -3,8 +3,8 @@ import GuideArticle, { type GuideArticleData } from '@/components/GuideArticle';
 const guide: GuideArticleData = {
   title: 'Raceway vs. Individually Mounted Channel Letters: Wiring, Wall Fixings and Installation Planning',
   category: 'Channel Letter Installation Planning',
-  description: 'How raceway and individually mounted channel letters differ in wiring routes, wall penetrations, fixings, servicing and installation planning.',
-  updated: 'Oct 21, 2026',
+  description: 'Compare raceway, wireway and individually mounted channel letters. Review wiring, power supply access and wall fixings before requesting a quote.',
+  updated: 'Dec 18, 2026',
   directAnswer: 'Individually mounted channel letters provide a clean appearance without a visible supporting enclosure. Raceway-mounted letters place the letters on a shared enclosure that can accommodate wiring and, where designed for it, power supplies.',
   sections: [
     {
@@ -33,6 +33,23 @@ const guide: GuideArticleData = {
             'The raceway provides a coordinated location for interconnecting wiring. Depending on its construction and electrical specification, it may also accommodate power supplies.',
             'A raceway remains a visible part of the sign, even when painted to coordinate with the facade.',
           ],
+        },
+        {
+          heading: 'Wireway vs. Raceway: What Should the Drawing Show?',
+          paragraphs: [
+            'In sign fabrication, a raceway commonly combines letter support with space for wiring and, where specified, power supplies. A wireway commonly provides a shallower route for interconnecting cables, with the power supply located elsewhere. Suppliers use these terms differently, so compare the section drawing and included components.',
+            'Ask for the enclosure depth, letter attachment points, power supply position, cable entry and removable access panel. A slim exterior profile still needs a practical route to the remote power supply and access for later service.',
+          ],
+          columns: {
+            headers: ['Quote detail', 'Ask the manufacturer to confirm'],
+            rows: [
+              ['Power supplies', 'Inside the enclosure or remote, with the proposed service location identified'],
+              ['Letter support', 'How the letters attach and how the complete assembly fixes to the wall'],
+              ['Visible profile', 'Enclosure width, height, depth and finish on the elevation and section'],
+              ['Packing and assembly', 'Whether letters ship assembled, or separately with identified fixing positions'],
+            ],
+          },
+          closingParagraphs: ['Have your local installer review the actual wall, cable route and service access before approving either arrangement. Confirm which enclosure and accessories are included in the ZYD quotation.'],
         },
         {
           heading: 'Is a Raceway the Same as a Backing Panel?',

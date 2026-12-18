@@ -81,10 +81,10 @@ export default function MetalAcrylicLogoSignPage() {
             <div className="reveal visible">
               <div className="eyebrow text-blue-300 font-black tracking-widest uppercase mb-4 text-sm">Sign manufacturer · Dalian, China</div>
               <h1 className="text-4xl lg:text-5xl font-black mb-6 leading-tight tracking-tight uppercase">
-                Acrylic &amp; <span className="text-blue-300 italic">Metal</span> <br/>Logo Panels
+                Acrylic &amp; <span className="text-blue-300 italic">Metal</span> <br/>Logo Signs
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                We make custom logo panels for reception walls, office entrances and storefronts. Send your logo and the available wall width for a free mockup and a quote.
+                Custom lobby signs and logo panels for reception walls, office entrances and storefronts, made in Dalian, China. Send your logo and the available wall width for a free mockup and a quote.
               </p>
               <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link
@@ -108,7 +108,7 @@ export default function MetalAcrylicLogoSignPage() {
 
         <section className="bg-slate-100 py-12 lg:py-16">
           <div className="container">
-            <h2 className="text-3xl font-black tracking-tight text-slate-950">Which logo sign fits your wall?</h2>
+            <h2 className="text-3xl font-black tracking-tight text-slate-950">Choose a lobby sign for your reception wall</h2>
             <div className="mt-7 grid gap-6 md:grid-cols-3 md:gap-10">
               <div className="border-t-2 border-blue-600 pt-4">
                 <h3 className="text-lg font-bold text-slate-950">Acrylic backing panel</h3>
@@ -145,6 +145,22 @@ export default function MetalAcrylicLogoSignPage() {
                   </figcaption>
                 </figure>
               ))}
+            </div>
+          </div>
+        </section>
+
+        <section className="bg-white pb-12 lg:pb-16" aria-labelledby="lobby-sign-brief">
+          <div className="container">
+            <div className="grid gap-8 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8 lg:grid-cols-2">
+              <div>
+                <h2 id="lobby-sign-brief" className="text-2xl font-black text-slate-950">Size your logo around the reception space</h2>
+                <p className="mt-4 leading-relaxed text-slate-700">Photograph the whole wall with the desk in view, then measure the usable width and height. Mark sockets, joints and other obstructions. Tell us where visitors first see the logo so the mockup reflects the intended viewing position.</p>
+              </div>
+              <div>
+                <h3 className="text-xl font-bold text-slate-950">Choose the appearance before approving the quote</h3>
+                <p className="mt-4 leading-relaxed text-slate-700">For acrylic logo signs, confirm clear or colored material and whether a backing panel is needed. For metal logo signs, compare brushed, mirror or painted finishes under the lobby lighting. If lighting is required, confirm the cable exit and service access with your installer.</p>
+                <a href="/logo-sign-quote-brief.csv" download className="mt-5 inline-block font-bold text-blue-800 underline underline-offset-4">Download the lobby logo sign brief (CSV)</a>
+              </div>
             </div>
           </div>
         </section>

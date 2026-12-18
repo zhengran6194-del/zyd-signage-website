@@ -2271,6 +2271,22 @@ Send vector artwork if available, overall width and letter height, set quantity,
 
 [Get a channel letter quote](https://www.zydsign.com/contact?product=letters)
 
+#### Wholesale channel letters for sign companies
+
+Send one storefront or a multi-site sign list for factory pricing. We manufacture to your approved artwork in Dalian, China, with an order minimum of one set. Your local team handles installation and site connections.
+
+For repeat locations, identify which sizes, wording and mounting details change. Quote fabrication, packing and freight against the same sign schedule so you can compare the complete supply cost.
+
+[Compare channel letters on a raceway, a wireway or individual fixings](https://www.zydsign.com/guides/raceway-vs-individually-mounted-channel-letters)
+
+##### Prepare a comparable manufacturing quote
+
+- Artwork, overall width, letter height and number of sets
+- Daytime finish, lighting effect and wall photographs
+- Mounting preference, power supply location and delivery postcode
+
+[Download the channel letter quote brief (CSV)](https://www.zydsign.com/channel-letter-quote-brief.csv) [Request wholesale project pricing](https://www.zydsign.com/contact?product=letters)
+
 Workshop photographs
 
 #### See the faces, depth and illumination before installation
@@ -3187,7 +3203,7 @@ MOQ 1 set · Typical production 7–15 days after artwork and specifications are
 
 ![Freestanding department directory beside the clinic entrance](https://www.zydsign.com/assets/images/medical-directory.webp)
 
-#### From the entrance to the exam room
+#### Hospital wayfinding signage from entrance to exam room
 
 Use the same department name on the entrance directory, at each turn and beside the door. A visitor looking for Radiology should see that name all the way there.
 
@@ -3212,6 +3228,24 @@ A wall plate beside the door keeps the number visible when the door opens. Add a
 For raised lettering and Braille, identify the rooms that need tactile signs and provide the language and accessibility specifications for your project.
 
 [Plan a hospital wayfinding system](https://www.zydsign.com/guides/hospital-wayfinding-signage) [Prepare a bilingual sign order for Saudi Arabia](https://www.zydsign.com/guides/saudi-arabia-signage) [Compare tactile door signs](https://www.zydsign.com/guides/custom-braille-door-signs)
+
+#### Plan for room changes and replacement signs
+
+A healthcare signage order needs a consistent specification for the next department change as well as opening day. Separate permanent room identifiers from names and information that may change.
+
+##### Room identification
+
+Assign each sign a location code. Keep the room number, approved text, size and finish together so replacement orders refer to the same design.
+
+##### Changeable names
+
+For shared consulting rooms or changing departments, request a replaceable name strip or insert holder. Confirm the insert dimensions and access method on the drawing.
+
+##### Cleaning and finish review
+
+Provide the cleaning products and routine used by the facility. Ask which sample, finish and graphic construction should be reviewed before approving the production specification.
+
+[Build your hospital sign schedule (CSV)](https://www.zydsign.com/healthcare-sign-schedule.csv)
 
 #### Arabic and English signage for Saudi hospitals
 
@@ -3267,12 +3301,12 @@ Send the department list, sign types, mounting surfaces, and any accessibility r
 
 [DISCUSS YOUR PROJECT](https://www.zydsign.com/contact?product=medical) [All Products](https://www.zydsign.com/products)
 
-### Acrylic & Metal Logo Panels
+### Acrylic & Metal Logo Signs
 
 Canonical page: https://www.zydsign.com/products/metal-acrylic-logo-sign
 Markdown mirror: https://www.zydsign.com/products/metal-acrylic-logo-sign/index.md
 
-We make custom logo panels for reception walls, office entrances and storefronts. Send your logo and the available wall width for a free mockup and a quote.
+Custom lobby signs and logo panels for reception walls, office entrances and storefronts, made in Dalian, China. Send your logo and the available wall width for a free mockup and a quote.
 
 [Get a logo panel quote](https://www.zydsign.com/contact?product=metal) Ask on WhatsApp
 
@@ -3280,7 +3314,7 @@ Order from 1 set · Typical production takes 7–15 days after design approval.
 
 ![Raised bird emblem and bilingual Lianlu Seafood lettering on a cream wall panel](https://www.zydsign.com/assets/images/projects/wechat-gvyPm4Ji/brushed-metal-wall-logo.jpg)
 
-#### Which logo sign fits your wall?
+#### Choose a lobby sign for your reception wall
 
 ##### Acrylic backing panel
 
@@ -3313,6 +3347,16 @@ Compare the depth of raised letters up close with the scale of a storefront logo
 ![Concept visualization of a dimensional metal and acrylic logo beside a glass office entrance](https://www.zydsign.com/assets/images/metal-acrylic/office-entry-logo-concept.png)
 
 *Concept visualization Office entrance logo application*
+
+#### Size your logo around the reception space
+
+Photograph the whole wall with the desk in view, then measure the usable width and height. Mark sockets, joints and other obstructions. Tell us where visitors first see the logo so the mockup reflects the intended viewing position.
+
+##### Choose the appearance before approving the quote
+
+For acrylic logo signs, confirm clear or colored material and whether a backing panel is needed. For metal logo signs, compare brushed, mirror or painted finishes under the lobby lighting. If lighting is required, confirm the cable exit and service access with your installer.
+
+[Download the lobby logo sign brief (CSV)](https://www.zydsign.com/logo-sign-quote-brief.csv)
 
 #### When should a brand choose a metal logo sign over printed graphics?
 
@@ -8195,9 +8239,9 @@ Send the site photos, marked location, preferred dimensions and artwork. Identif
 Canonical page: https://www.zydsign.com/guides/raceway-vs-individually-mounted-channel-letters
 Markdown mirror: https://www.zydsign.com/guides/raceway-vs-individually-mounted-channel-letters/index.md
 
-How raceway and individually mounted channel letters differ in wiring routes, wall penetrations, fixings, servicing and installation planning.
+Compare raceway, wireway and individually mounted channel letters. Review wiring, power supply access and wall fixings before requesting a quote.
 
-Guide • Updated Oct 21, 2026 • By Aaron, ZYD Signage
+Guide • Updated Dec 18, 2026 • By Aaron, ZYD Signage
 
 Individually mounted channel letters provide a clean appearance without a visible supporting enclosure. Raceway-mounted letters place the letters on a shared enclosure that can accommodate wiring and, where designed for it, power supplies.
 
@@ -8226,6 +8270,21 @@ The letters attach to a shared enclosure, which then attaches to the building.
 The raceway provides a coordinated location for interconnecting wiring. Depending on its construction and electrical specification, it may also accommodate power supplies.
 
 A raceway remains a visible part of the sign, even when painted to coordinate with the facade.
+
+##### Wireway vs. Raceway: What Should the Drawing Show?
+
+In sign fabrication, a raceway commonly combines letter support with space for wiring and, where specified, power supplies. A wireway commonly provides a shallower route for interconnecting cables, with the power supply located elsewhere. Suppliers use these terms differently, so compare the section drawing and included components.
+
+Ask for the enclosure depth, letter attachment points, power supply position, cable entry and removable access panel. A slim exterior profile still needs a practical route to the remote power supply and access for later service.
+
+| Quote detail | Ask the manufacturer to confirm |
+| --- | --- |
+| Power supplies | Inside the enclosure or remote, with the proposed service location identified |
+| Letter support | How the letters attach and how the complete assembly fixes to the wall |
+| Visible profile | Enclosure width, height, depth and finish on the elevation and section |
+| Packing and assembly | Whether letters ship assembled, or separately with identified fixing positions |
+
+Have your local installer review the actual wall, cable route and service access before approving either arrangement. Confirm which enclosure and accessories are included in the ZYD quotation.
 
 ##### Is a Raceway the Same as a Backing Panel?
 

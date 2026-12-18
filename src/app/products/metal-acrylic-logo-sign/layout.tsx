@@ -3,8 +3,8 @@ import { buildPageMetadata, ogImages } from "@/config/site";
 import ProductJsonLd from "@/components/ProductJsonLd";
 
 export const metadata: Metadata = buildPageMetadata({
-  title: "Custom Acrylic & Metal Logo Panels | ZYD Signage",
-  description: "Compare raised metal logos and layered acrylic panels for reception walls and storefronts. Send your logo and size for a free mockup and quote.",
+  title: "Custom Lobby Signs | Acrylic & Metal Logo Signs | ZYD",
+  description: "Custom lobby signs in acrylic and metal for reception walls and office entrances. Send your logo, wall photo and size for a free mockup and quote.",
   path: "/products/metal-acrylic-logo-sign",
   image: ogImages.logoPanel,
 });

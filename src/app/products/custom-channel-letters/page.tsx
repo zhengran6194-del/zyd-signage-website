@@ -114,6 +114,27 @@ export default function FrontLitChannelLettersPage() {
 
         <ProductPurchaseDetails product="letters" />
 
+        <section className="bg-white py-12 lg:py-16" aria-labelledby="trade-orders">
+          <div className="container grid gap-8 lg:grid-cols-2">
+            <div>
+              <h2 id="trade-orders" className="text-3xl font-black tracking-tight text-slate-950">Wholesale channel letters for sign companies</h2>
+              <p className="mt-4 leading-relaxed text-slate-700">Send one storefront or a multi-site sign list for factory pricing. We manufacture to your approved artwork in Dalian, China, with an order minimum of one set. Your local team handles installation and site connections.</p>
+              <p className="mt-4 leading-relaxed text-slate-700">For repeat locations, identify which sizes, wording and mounting details change. Quote fabrication, packing and freight against the same sign schedule so you can compare the complete supply cost.</p>
+              <Link href="/guides/raceway-vs-individually-mounted-channel-letters" className="mt-5 inline-block font-bold text-blue-800 underline underline-offset-4">Compare channel letters on a raceway, a wireway or individual fixings</Link>
+            </div>
+            <div className="rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8">
+              <h3 className="text-xl font-bold text-slate-950">Prepare a comparable manufacturing quote</h3>
+              <ul className="mt-4 list-disc space-y-3 pl-5 text-slate-700">
+                <li>Artwork, overall width, letter height and number of sets</li>
+                <li>Daytime finish, lighting effect and wall photographs</li>
+                <li>Mounting preference, power supply location and delivery postcode</li>
+              </ul>
+              <a href="/channel-letter-quote-brief.csv" download className="my-5 block font-bold text-blue-800 underline underline-offset-4">Download the channel letter quote brief (CSV)</a>
+              <Link href="/contact?product=letters" className="button button-green-base rounded-full px-6 py-4 font-bold text-white">Request wholesale project pricing</Link>
+            </div>
+          </div>
+        </section>
+
         <LetterProjectEvidence variant="front" />
 
         <PackingDeliverySummary />
