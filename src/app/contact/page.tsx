@@ -55,6 +55,7 @@ export default function ContactPage() {
   const [submitMessageType, setSubmitMessageType] = useState<'success' | 'error'>('success');
   const [leadReceived, setLeadReceived] = useState(false);
   const [lastSubmitted, setLastSubmitted] = useState<InquiryPayload | null>(null);
+  const [failedInquiry, setFailedInquiry] = useState<InquiryPayload | null>(null);
 
   // Anti-abuse fields are populated after mount so server and client markup match.
   const inquiryFormRef = useRef<HTMLFormElement>(null);
@@ -69,6 +70,7 @@ export default function ContactPage() {
   const handleChange = (e: React.ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
     const { name, value } = e.target;
     setFormData(prev => ({ ...prev, [name]: value }));
+    setFailedInquiry(null);
     if (submitMessageType === 'error') setSubmitMessage('');
   };
 
@@ -117,6 +119,7 @@ export default function ContactPage() {
     if (!validated) return;
 
     setIsSubmitting(true);
+    setFailedInquiry(null);
     setLeadReceived(false);
     setSubmitMessageType('success');
     setSubmitMessage('Sending your inquiry...');
@@ -129,6 +132,7 @@ export default function ContactPage() {
     });
 
     if (!response.ok) {
+      setFailedInquiry(validated);
       setSubmitMessageType('error');
       setSubmitMessage(response.message);
       setIsSubmitting(false);
@@ -273,6 +277,22 @@ export default function ContactPage() {
                   <p role="status" aria-live="polite" className={`text-center text-sm font-bold ${submitMessageType === 'error' ? 'text-red-600' : 'text-emerald-600'}`}>
                     {submitMessage}
                   </p>
+                )}
+                {failedInquiry && submitMessageType === 'error' && (
+                  <div className="rounded-2xl border border-emerald-200 bg-emerald-50 p-4 space-y-3">
+                    <p className="text-sm leading-relaxed text-slate-700">
+                      Your details are still in the form. You can retry, or open WhatsApp with the details from your last attempt ready to send.
+                    </p>
+                    <a
+                      href={buildWhatsAppUrl(failedInquiry)}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      onClick={() => pushContactIntent('whatsapp')}
+                      className="flex min-h-12 items-center justify-center rounded-xl bg-emerald-700 px-4 py-3 text-center font-bold text-white hover:bg-emerald-800 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-emerald-700"
+                    >
+                      Continue on WhatsApp
+                    </a>
+                  </div>
                 )}
                 {leadReceived && lastSubmitted && (
                   <a
