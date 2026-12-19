@@ -250,15 +250,19 @@ export default function ContactPage() {
                 </div>
                 <div className="space-y-3">
                   <label htmlFor="project-details" className="text-sm font-black uppercase tracking-widest text-slate-600 pl-2">Project Details</label>
+                  <p id="project-details-help" className="text-sm leading-relaxed text-slate-600 pl-2">
+                    Tell us the sign type, approximate size, quantity and delivery country. Not sure about sizes or materials? Share what you know and we’ll help confirm the details.
+                  </p>
                   <textarea 
                     id="project-details"
                     name="details"
                     value={formData.details}
                     onChange={handleChange}
                     rows={5} 
-                     placeholder="Sign type, approximate dimensions, quantity and delivery country. Share what you know; dimensions and other details can be confirmed together."
+                     placeholder="Example: 1 illuminated reception logo, about 120 cm wide, for delivery to France. Please advise on materials."
+                     aria-describedby="project-details-help"
                      aria-label="Project details for your signage inquiry"
-                     className="w-full px-4 sm:px-8 py-4 sm:py-5 rounded-2xl sm:rounded-3xl bg-slate-50 border-none focus:ring-4 focus:ring-blue-600 font-bold transition-all resize-none"
+                     className="w-full px-4 sm:px-8 py-4 sm:py-5 rounded-2xl sm:rounded-3xl bg-slate-50 border-none focus:ring-4 focus:ring-blue-600 font-bold transition-all resize-y min-h-40"
                      required
                   ></textarea>
                 </div>
