@@ -1,9 +1,9 @@
 import GuideArticle, { type GuideArticleData } from '@/components/GuideArticle';
 
 const guide: GuideArticleData = {
-  title: 'Wayfinding Sign Installation Height: Practical Reference Lines',
+  title: 'Sign Installation Height Guide: Wall & Overhead Signs',
   category: 'Wayfinding Signage Planning',
-  description: 'A practical guide to eye-level, overhead, freestanding and accessible wayfinding signs, with installation heights explained as project references rather than universal code.',
+  description: 'Compare mounting heights for wall, overhead and freestanding wayfinding signs in a practical reference table. Check viewing position, accessibility and local requirements before installation.',
   updated: 'Dec 10, 2026',
   byline: 'ZYD Signage Editorial Team',
   directAnswer: 'There is no single installation height for every wayfinding sign. As a planning reference drawn from China’s GB/T 38655-2020, consider an eye-level zone around 1.5–1.6 m for close-reading information, keep the bottom of overhead signs at least 2.2 m above the floor, place many freestanding directories around a 1.6 m top edge, and provide a separate accessible reading or tactile zone where the project requires it. Confirm every dimension against local codes, accessibility rules, ceiling conditions and the approved sign schedule.',

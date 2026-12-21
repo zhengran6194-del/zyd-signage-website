@@ -3,8 +3,8 @@ import { buildPageMetadata, ogImages, siteConfig } from '@/config/site';
 import JsonLd from '@/components/JsonLd';
 
 const path = '/guides/signage-installation-height';
-const title = 'Wayfinding Sign Installation Height: Practical Reference Lines';
-const description = 'Plan wall, overhead, freestanding and accessible wayfinding sign heights with practical references and a clear reminder to confirm local code.';
+const title = 'Sign Installation Height Guide: Wall & Overhead Signs';
+const description = 'How high should wayfinding signs be mounted? Compare wall, overhead and freestanding sign heights in a reference table, with accessibility and site checks.';
 
 export const metadata: Metadata = buildPageMetadata({ title, description, path, image: ogImages.system, type: 'article' });
 
