@@ -44,12 +44,15 @@ export default function HaloLitLettersPage() {
         <section className="bg-slate-900 text-white py-20 lg:py-24 relative overflow-hidden">
           <div className="container grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="reveal visible">
-              <div className="eyebrow text-blue-400 font-black tracking-widest uppercase mb-4 text-sm">Rear-Glow Fabrication</div>
+              <div className="eyebrow text-blue-300 font-black tracking-widest uppercase mb-4 text-sm">Sign manufacturer · Dalian, China</div>
               <h1 className="text-4xl lg:text-5xl font-black mb-6 leading-tight tracking-tight uppercase">
                 Custom <span className="text-blue-500 italic">Halo-Lit</span> <br/>Channel Letters
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                Rear-glow illumination for architectural branding, fabricated as dimensional metal letters with LED modules.
+                Custom metal letters with LEDs that cast a soft halo onto the wall, also called reverse-lit channel letters. Manufactured in Dalian, China for storefronts, hotel entrances and reception walls, with finishes and mounting details agreed for your project.
+              </p>
+              <p className="text-sm text-slate-300 mb-6 leading-relaxed">
+                For a quote, send your logo, approximate size, quantity, wall photo and delivery country. We can help confirm the details you are unsure about.
               </p>
               <div className="flex flex-col sm:flex-row sm:flex-wrap gap-4">
                 <Link
@@ -58,7 +61,7 @@ export default function HaloLitLettersPage() {
                 >
                   GET A HALO-LIT LETTER QUOTE
                 </Link>
-                <WhatsAppCta label="Check Feasibility" message="Hi Aaron, can you check feasibility for custom halo-lit metal letters?" className="inline-flex items-center justify-center rounded-full border border-blue-300 px-6 py-4 text-sm font-black text-white hover:bg-white/10" />
+                <WhatsAppCta label="Discuss My Sign on WhatsApp" message="Hi Aaron, I would like a quote for custom halo-lit channel letters. I can share my logo, approximate size, quantity, wall photo and delivery country." className="inline-flex items-center justify-center rounded-full border border-blue-300 px-6 py-4 text-sm font-black text-white hover:bg-white/10" />
               </div>
             </div>
             <div className="reveal visible relative">

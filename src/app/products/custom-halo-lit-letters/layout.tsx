@@ -5,7 +5,7 @@ import ProductJsonLd from "@/components/ProductJsonLd";
 // This page targets halo-lit / reverse-lit channel-letter searches; front-lit
 // queries remain focused on the separate front-lit product page.
 const description =
-  "Custom halo-lit channel letters in aluminum, stainless steel or coated metal. Get free design support, a one-set minimum and 7–15 day production.";
+  "Custom halo-lit channel letters made in China in stainless steel or aluminum. Send your logo, size and wall photo for a mounting review and project quote.";
 
 export const metadata: Metadata = buildPageMetadata({
   title: "Halo-Lit Channel Letters Manufacturer | Custom Metal",
