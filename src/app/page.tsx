@@ -250,7 +250,7 @@ export default function Home() {
                   className="group inline-flex min-h-[72px] items-center justify-center gap-4 rounded-sm bg-[#f0e8dc] px-10 py-5 text-lg font-bold text-slate-950 shadow-[0_12px_40px_rgba(0,0,0,0.24)] transition duration-300 hover:-translate-y-0.5 hover:bg-white hover:shadow-[0_18px_48px_rgba(0,0,0,0.32)] sm:min-w-[320px]"
                   style={{ color: '#0f172a' }}
                 >
-                  Start Your Project
+                  Get a Signage Quote
                   <span aria-hidden="true" className="text-xl transition-transform duration-300 group-hover:translate-x-1">→</span>
                 </Link>
                 <a
