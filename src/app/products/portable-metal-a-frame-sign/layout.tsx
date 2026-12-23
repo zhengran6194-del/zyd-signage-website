@@ -2,8 +2,8 @@ import type { Metadata } from "next";
 import { buildPageMetadata, ogImages } from "@/config/site";
 import ProductJsonLd from "@/components/ProductJsonLd";
 
-const title = "Portable Metal A-Frame Signs for Sidewalks";
-const description = "Portable metal A-frame signs for sidewalks, entrances and events, fabricated factory-direct for global B2B projects.";
+const title = "Metal A-Frame Signs | Custom Double-Sided Sidewalk Signs";
+const description = "Order custom metal A-frame signs for storefronts and events from one set. Compare panel size and open footprint, then request a quote for one or two designs.";
 const path = "/products/portable-metal-a-frame-sign";
 
 // Dimensions come from the ogImages registry, so the asset is declared in the

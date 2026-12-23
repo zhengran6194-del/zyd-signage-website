@@ -160,6 +160,22 @@ const guide: GuideArticleData = {
       ]
     },
     {
+      "heading": "How can a lower channel letter price cost more?",
+      "paragraphs": [
+        "Suppose two suppliers quote the same eight letters and logo, with identical lighting and mounting hardware. These figures are hypothetical and illustrate the calculation only. They do not represent ZYD prices or a market average."
+      ],
+      "columns": {
+        "headers": ["Cost for one sign set", "Quote A", "Quote B"],
+        "rows": [
+          ["Letters and logo", "$1,200", "$1,350"],
+          ["Export packing", "$100", "Included"],
+          ["Freight to the same destination", "$250", "$150"],
+          ["Total before import charges and local work", "$1,550", "$1,500"]
+        ]
+      },
+      "callout": "Quote A starts $150 lower but costs $50 more after packing and freight. Before choosing a supplier, check that both quotes cover the same delivery point and add any import charges, permits and local installation costs separately."
+    },
+    {
       "heading": "Compare two channel letter quotes line by line",
       "paragraphs": [
         "Send both suppliers the same artwork and scope. Use this comparison sheet before treating a lower total as a saving. A missing line is a question to resolve, not a zero cost."

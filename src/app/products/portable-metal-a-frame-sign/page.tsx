@@ -93,17 +93,17 @@ export default function PortableMetalAFrameSignPage() {
             <div className="reveal visible">
               <div className="eyebrow text-blue-400 font-black tracking-widest uppercase mb-4 text-sm">Portable &amp; Free-Standing Signage</div>
               <h1 className="text-4xl lg:text-5xl font-black mb-6 leading-tight tracking-tight uppercase">
-                Portable Metal <span className="text-blue-500 italic">A-Frame</span> <br/>Signs
+                Custom Metal <span className="text-blue-300 italic">A-Frame Signs</span>
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                Free-standing A-frame signs that stand on the pavement, forecourt, or event floor and come back in at night, fabricated factory-direct for global B2B projects.
+                Reach people walking in both directions with a portable, double-sided sidewalk sign. Use the same design on both sides or give each approach its own message. Order from one set.
               </p>
               <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link
                   href="/contact?product=portable"
                   className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide"
                 >
-                  GET A QUOTE
+                  GET AN A-FRAME SIGN QUOTE
                 </Link>
                 <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, can you check feasibility for a portable metal A-frame sign?" brief={{ product: 'a portable metal A-frame sign', items: ['Artwork or message file', 'Overall dimensions and quantity', 'Finish, double-sided or fold direction', 'Pavement/site photos and ship-to country'] }} />
               </div>
@@ -188,9 +188,9 @@ export default function PortableMetalAFrameSignPage() {
           <div className="container">
             <div className="max-w-3xl mb-14">
               <div className="eyebrow text-blue-600 font-black tracking-widest uppercase mb-4 text-xs">Specification &amp; Options</div>
-              <h2 className="text-3xl lg:text-4xl font-black uppercase tracking-tight text-slate-900 mb-5">Confirmed against your project, not assumed</h2>
+              <h2 className="text-3xl lg:text-4xl font-black uppercase tracking-tight text-slate-900 mb-5">What size A-frame sign will fit your sidewalk?</h2>
               <p className="text-slate-600 leading-relaxed font-medium">
-                A-frame signs are quoted from the artwork, the quantity, and the site the sign will stand on, so the options below are settled with you rather than published as fixed figures. Send the brief and we will come back with a build to review.
+                Measure the space available with the door fully open and the walkway clear. Ask for two dimensions on the drawing. The visible panel width and height tell you how much room you have for artwork. The open footprint is the width and depth the feet occupy on the ground.
               </p>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-10">
@@ -267,7 +267,7 @@ export default function PortableMetalAFrameSignPage() {
         <section className="bg-slate-50 py-20">
           <div className="container text-center">
             <h2 className="text-3xl font-black uppercase tracking-tight text-slate-900 mb-4">Planning an A-frame sign?</h2>
-            <p className="text-slate-600 font-medium mb-8">Send the artwork, the number of units, and the pavement or site the sign will stand on for a project-specific review.</p>
+            <p className="text-slate-600 font-medium mb-8">Send a site photo, available floor space, quantity and delivery postcode. If the two sides differ, label the artwork Side A and Side B so we can check the direction of each arrow before production.</p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Link href="/contact?product=portable" className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide">DISCUSS YOUR PROJECT</Link>
               <Link href="/products" className="px-10 py-5 rounded-full border-2 border-slate-300 text-slate-700 font-black uppercase tracking-widest text-sm hover:border-blue-600 hover:text-blue-700 transition-all">All Products</Link>
