@@ -1,0 +1,4 @@
+Sign ID,Floor,Location,Sign type,Message,Arrow as viewed,Width (mm),Height (mm),Quantity,Mounting,Finish,Languages,Accessibility requirements,Notes
+EX-01,Ground,Lobby,Directory,Meeting Room 201 - Level 2,None,TBD,TBD,1,Wall,TBD,English,TBD,Example only - confirm floor naming
+EX-02,Level 2,Elevator lobby,Directional sign,Meeting Room 201,Right,TBD,TBD,1,Suspended,TBD,English,TBD,Example only - verify arrow from elevator exit
+EX-03,Level 2,Outside Room 201,Room identification,Meeting Room 201,None,TBD,TBD,1,Wall,TBD,English,TBD,Example only - confirm tactile and Braille requirements

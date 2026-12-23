@@ -47,10 +47,10 @@ export default function WayfindingSystemPage() {
             <div className="reveal visible">
               <div className="eyebrow text-blue-400 font-black tracking-widest uppercase mb-4 text-sm">System Planning &amp; Fabrication</div>
               <h1 className="text-4xl lg:text-5xl font-black mb-6 leading-tight tracking-tight uppercase">
-                Architectural <span className="text-blue-500 italic">Wayfinding</span> <br/>Systems
+                Architectural Signage Systems <span className="text-blue-300 italic">&amp; Wayfinding</span>
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                Custom architectural wayfinding signage systems for airports, hospitals, campuses, and mixed-use developments. Coordinate directories, directional signs, tactile details, and Braille requirements from one project brief.
+                We design and manufacture coordinated signs for hospitals, airports, campuses and mixed-use buildings. From the lobby directory to the room sign, visitors see the same destination names and symbols at every turn.
               </p>
               <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link
@@ -109,8 +109,13 @@ export default function WayfindingSystemPage() {
             <div className="bg-white rounded-[2.5rem] border border-slate-200 p-10 shadow-sm flex flex-col">
               <h2 className="text-2xl lg:text-3xl font-black uppercase tracking-tight text-slate-900 mb-5">How is a wayfinding quotation prepared?</h2>
               <p className="text-slate-600 leading-relaxed mb-6">
-                A comparable quotation needs the site plan or floor plans, the list of sign types and quantities, the mounting conditions, the artwork or brand standards, and any accessibility requirement the project specifies. Sending those items together lets the schedule and scope be reviewed in one pass.
+                Mark each sign on your floor plan and use the same ID in the sign schedule. List the message, arrow direction, size, mounting method and quantity for each location. Mark unknowns as TBD. Include your brand guidelines, accessibility requirements and delivery destination when requesting a quote.
               </p>
+              <div className="mb-6 rounded-2xl bg-slate-50 p-5">
+                <h3 className="font-bold text-slate-900">Sample sign schedule for one visitor route</h3>
+                <p className="my-2 text-sm leading-relaxed text-slate-700">Follow a visitor from the lobby to Meeting Room 201. Replace the three example rows with your own locations and messages.</p>
+                <a href="/wayfinding-sign-schedule.csv" download className="inline-block py-2 font-bold text-blue-800 underline underline-offset-4">Download the editable sign schedule (CSV)</a>
+              </div>
               <div className="mt-auto flex flex-wrap gap-x-6 gap-y-3">
                 <Link href="/contact?product=wayfinding" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Send your project brief</Link>
                 <Link href="/guides/ada-braille-signage-planning-guide" className="text-sm font-black uppercase tracking-widest text-blue-700 hover:text-blue-900">Plan accessible signage</Link>
