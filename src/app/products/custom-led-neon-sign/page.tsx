@@ -41,19 +41,19 @@ export default function LedNeonSignPage() {
         <section className="bg-slate-900 text-white py-20 lg:py-24 relative overflow-hidden">
           <div className="container grid grid-cols-1 lg:grid-cols-2 gap-12 lg:gap-16 items-center">
             <div className="reveal visible">
-              <div className="eyebrow text-blue-400 font-black tracking-widest uppercase mb-4 text-sm">Flexible Tubing Fabrication</div>
+              <div className="eyebrow text-blue-300 font-black tracking-widest uppercase mb-4 text-sm">Sign manufacturer · Dalian, China</div>
               <h1 className="text-4xl lg:text-5xl font-black mb-6 leading-tight tracking-tight uppercase">
-                Custom <span className="text-blue-500 italic">LED Neon</span> <br/>Signs
+                Custom <span className="text-blue-300 italic">LED Neon</span> Signs
               </h1>
               <p className="text-lg text-slate-300 mb-8 max-w-xl leading-relaxed font-medium">
-                Flexible LED neon logos for retail interiors, hospitality walls, and brand displays.
+                We make LED neon logos and lettering for shop windows, cafés and hotel interiors. Choose clear acrylic for a floating effect or a coated backing to frame your design.
               </p>
               <div className="product-inquiry-actions flex flex-col gap-4 sm:flex-row sm:flex-wrap">
                 <Link
                   href="/contact?product=neon"
                   className="button button-green-base px-10 py-5 rounded-full text-white font-black text-base tracking-wide"
                 >
-                  GET A QUOTE
+                  GET AN LED NEON QUOTE
                 </Link>
                 <WhatsAppCta label="Ask on WhatsApp" message="Hi Aaron, can you check feasibility for a custom LED neon sign?" brief={{ product: 'a custom LED neon sign', items: ['Vector artwork', 'Overall dimensions and quantity', 'Colour, lighting and power direction', 'Wall/mounting photo and ship-to country'] }} />
               </div>
@@ -74,6 +74,26 @@ export default function LedNeonSignPage() {
               <p className="text-xl lg:text-2xl text-slate-200 leading-relaxed font-semibold max-w-4xl">
                 Choose LED neon when the brand mark should glow in a hand-drawn, continuous-line form on an interior wall or window. The flexible tubing follows script and logo outlines closely, mounts light on most surfaces, and gives a softer decorative effect than rigid illuminated letters or panels.
               </p>
+            </div>
+          </div>
+        </section>
+
+        <section aria-labelledby="neon-wholesale" className="bg-slate-100 pb-10">
+          <div className="container">
+            <div className="grid gap-6 rounded-3xl bg-slate-900 p-6 text-white sm:p-10 lg:grid-cols-2 lg:items-center lg:gap-12">
+              <div>
+                <h2 id="neon-wholesale" className="mb-4 text-2xl font-black tracking-tight sm:text-3xl">Wholesale LED neon signs for multiple stores</h2>
+                <p className="leading-relaxed text-slate-200">
+                  Group identical signs by size and quantity. If two stores need different cable exits or mounting hardware, list them separately. Include each delivery postcode so you can compare freight to one warehouse with delivery to individual stores.
+                </p>
+              </div>
+              <div className="rounded-2xl bg-white p-5 text-slate-900 sm:p-6">
+                <h3 className="mb-2 font-bold">Sample request for 12 signs in two sizes</h3>
+                <blockquote className="mb-4 leading-relaxed text-slate-700">
+                  Please quote 8 signs at 90 cm wide and 4 at 120 cm wide, all with the same warm white logo on clear acrylic. The cable should exit at the lower right when viewed from the front. Please show the unit price for each size and freight to one warehouse in Dallas, TX 75201, USA.
+                </blockquote>
+                <Link href="/contact?product=neon" className="inline-block py-2 font-bold text-blue-800 underline underline-offset-4">Request a wholesale LED neon quote</Link>
+              </div>
             </div>
           </div>
         </section>

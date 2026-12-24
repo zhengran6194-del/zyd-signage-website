@@ -153,7 +153,8 @@ export default function MetalAcrylicLogoSignPage() {
           <div className="container">
             <div className="grid gap-8 rounded-2xl border border-slate-200 bg-slate-50 p-6 sm:p-8 lg:grid-cols-2">
               <div>
-                <h2 id="lobby-sign-brief" className="text-2xl font-black text-slate-950">Size your logo around the reception space</h2>
+                <h2 id="lobby-sign-brief" className="scroll-mt-40 text-2xl font-black text-slate-950">How high should a logo sit above a reception desk?</h2>
+                <p className="mt-4 leading-relaxed text-slate-700">Mark the proposed logo outline on the wall with removable tape. Check it from the entrance and the waiting area. If the desk or monitors hide the bottom of the logo, move the outline up or reduce its size. Record the distance from the finished floor to the bottom edge for your installer.</p>
                 <p className="mt-4 leading-relaxed text-slate-700">Photograph the whole wall with the desk in view, then measure the usable width and height. Mark sockets, joints and other obstructions. Tell us where visitors first see the logo so the mockup reflects the intended viewing position.</p>
               </div>
               <div>

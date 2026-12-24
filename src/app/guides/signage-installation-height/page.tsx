@@ -143,6 +143,7 @@ const guide: GuideArticleData = {
     { href: '/guides/wayfinding-signage-levels', label: 'Understand wayfinding sign levels' },
     { href: '/guides/ada-braille-signage-planning-guide', label: 'Plan accessible and Braille signage' },
     { href: '/products/architectural-wayfinding-system', label: 'Explore architectural wayfinding systems' },
+    { href: '/products/metal-acrylic-logo-sign#lobby-sign-brief', label: 'Check logo height and sightlines above a reception desk' },
   ],
   asideTitle: 'Coordinate sign heights for your project',
   asideText: 'Share the building type, destination market, floor plan and sign schedule. We can help map sign types, viewing positions and mounting details for design coordination.',
