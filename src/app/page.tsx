@@ -683,7 +683,7 @@ export default function Home() {
                   <Image src="/assets/images/team-annual-event.jpg" alt="ZYD team gathered at an annual company event" width={1920} height={1280} sizes="(min-width: 640px) 25vw, 100vw" className="w-full h-64 object-cover" />
                 </div>
                 <div className="reveal bg-white rounded-[2rem] overflow-hidden border border-slate-200 shadow-sm">
-                  <Image src="/assets/images/team-outdoor.jpg" alt="ZYD team gathered outdoors with a company banner" width={1920} height={1280} sizes="(min-width: 640px) 25vw, 100vw" className="w-full h-64 object-cover" />
+                  <Image src="/assets/images/team-15th-anniversary.jpg" alt="ZYD Signage team listening to a speech at the company’s 15th anniversary celebration" width={6000} height={4000} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="w-full h-64 object-cover object-[45%_55%]" />
                 </div>
               </div>
               <div className="grid grid-cols-2 gap-6 content-start">
