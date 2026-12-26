@@ -676,25 +676,25 @@ export default function Home() {
             </div>
             <div className="grid grid-cols-1 lg:grid-cols-[1.15fr_0.85fr] gap-6 lg:gap-8 items-stretch">
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                <div className="reveal relative sm:row-span-2 min-h-[360px] bg-white rounded-[2rem] overflow-hidden border border-slate-200 shadow-sm">
-                  <Image src="/assets/images/team-collage.jpg" alt="ZYD team and signage production equipment collage" fill sizes="(min-width: 1024px) 33vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
+                <div className="reveal relative sm:row-span-2 aspect-[3/2] sm:aspect-auto sm:min-h-[360px] bg-white rounded-[2rem] overflow-hidden border border-slate-200 shadow-sm">
+                  <Image src="/assets/images/team-collage.jpg" alt="Entrance and courtyard of the ZYD Signage factory in Dalian" fill sizes="(min-width: 1024px) 28vw, (min-width: 640px) 50vw, 100vw" className="object-cover" />
                 </div>
                 <div className="reveal bg-white rounded-[2rem] overflow-hidden border border-slate-200 shadow-sm">
-                  <Image src="/assets/images/team-annual-event.jpg" alt="ZYD team gathered at an annual company event" width={1920} height={1280} sizes="(min-width: 640px) 25vw, 100vw" className="w-full h-64 object-cover" />
+                  <Image src="/assets/images/team-annual-event.jpg" alt="ZYD team gathered at an annual company event" width={1920} height={1280} sizes="(min-width: 1024px) 28vw, (min-width: 640px) 50vw, 100vw" className="w-full h-auto aspect-[3/2] sm:aspect-auto sm:h-64 object-cover" />
                 </div>
                 <div className="reveal bg-white rounded-[2rem] overflow-hidden border border-slate-200 shadow-sm">
-                  <Image src="/assets/images/team-15th-anniversary.jpg" alt="ZYD Signage team listening to a speech at the company’s 15th anniversary celebration" width={6000} height={4000} sizes="(min-width: 1024px) 25vw, (min-width: 640px) 50vw, 100vw" className="w-full h-64 object-cover object-[45%_55%]" />
+                  <Image src="/assets/images/team-15th-anniversary.jpg" alt="ZYD Signage team listening to a speech at the company’s 15th anniversary celebration" width={6000} height={4000} sizes="(min-width: 1024px) 28vw, (min-width: 640px) 50vw, 100vw" className="w-full h-auto aspect-[3/2] sm:aspect-auto sm:h-64 object-cover object-[45%_55%]" />
                 </div>
               </div>
               <div className="grid grid-cols-2 gap-6 content-start">
                 <div className="reveal col-span-2 bg-white rounded-[2rem] overflow-hidden border border-slate-200 shadow-sm">
-                  <Image src="/assets/images/team-training.jpg" alt="Team members attending a signage training and display session" width={1920} height={1280} sizes="(min-width: 1024px) 33vw, 100vw" className="w-full h-72 object-cover" />
+                  <Image src="/assets/images/team-training.jpg" alt="ZYD team in green shirts holding a company banner beneath a bridge" width={1920} height={1280} sizes="(min-width: 1024px) 42vw, 100vw" className="w-full h-auto aspect-[3/2] sm:aspect-auto sm:h-72 object-cover" />
                 </div>
                 <div className="reveal bg-white rounded-[2rem] overflow-hidden border border-slate-200 shadow-sm">
-                  <Image src="/assets/images/team-group-small.jpg" alt="ZYD team group photo at a company gathering" width={320} height={213} sizes="(min-width: 1024px) 16vw, 50vw" className="w-full h-40 object-cover" />
+                  <Image src="/assets/images/team-group-small.jpg" alt="ZYD team group photo at a company gathering" width={320} height={213} sizes="(min-width: 1024px) 20vw, 50vw" className="w-full h-auto aspect-[3/2] sm:aspect-auto sm:h-40 object-cover" />
                 </div>
                 <div className="reveal bg-white rounded-[2rem] overflow-hidden border border-slate-200 shadow-sm">
-                  <Image src="/assets/images/team-group-green.jpg" alt="ZYD team group photo in coordinated work shirts" width={320} height={213} sizes="(min-width: 1024px) 16vw, 50vw" className="w-full h-40 object-cover" />
+                  <Image src="/assets/images/team-group-green.jpg" alt="ZYD team group photo in coordinated work shirts" width={320} height={213} sizes="(min-width: 1024px) 20vw, 50vw" className="w-full h-auto aspect-[3/2] sm:aspect-auto sm:h-40 object-cover" />
                 </div>
               </div>
             </div>
