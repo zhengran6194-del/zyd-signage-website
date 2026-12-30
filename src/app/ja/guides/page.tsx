@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { sortedSelection } from '@/content/guide-catalog';
 import JsonLd from '@/components/JsonLd';
 import { siteConfig } from '@/config/site';
 
@@ -15,7 +16,7 @@ const title = 'サイネージガイド：価格・素材・設置';
 const description =
   'オーダーメイドサイネージの発注に役立つ実務ガイド。チャンネルレターの価格、照明方式、サインの選び方、屋外素材、MOQとリードタイムを扱います。';
 
-const guides = [
+const guides = sortedSelection([
   {
     tag: '発注ガイド',
     title: 'チャンネルレターの価格は何で決まるのか',
@@ -82,7 +83,7 @@ const guides = [
     desc: '到着時の識別、発光ブランディング、ディレクトリ、来客導線、客室と施設のサイン、機能サインを扱います。',
     href: '/guides/hotel-signage',
   },
-];
+]);
 
 export default function JapaneseGuidesPage() {
   const url = `${siteConfig.url}${path}`;
@@ -130,7 +131,10 @@ export default function JapaneseGuidesPage() {
                 href={guide.href}
                 className="group flex h-full min-h-[240px] min-w-0 flex-col bg-white border border-slate-100 rounded-xl p-6 shadow-sm hover:shadow-xl transition-all duration-300"
               >
-                <div className="text-[11px] font-black text-blue-600 tracking-widest mb-3">{guide.tag}</div>
+                <div className="mb-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+                  <span className="text-[11px] font-black text-blue-600 tracking-widest">{guide.tag}</span>
+                  <time dateTime={guide.published} className="text-xs font-medium text-slate-600">公開日 {guide.published}</time>
+                </div>
                 <h2 className="min-w-0 break-words font-black text-slate-900 mb-3 text-sm leading-snug">{guide.title}</h2>
                 <p className="text-slate-500 text-sm leading-relaxed font-medium mb-4">{guide.desc}</p>
                 <span className="mt-auto text-xs font-bold text-slate-600 tracking-widest group-hover:text-blue-600 transition-colors">

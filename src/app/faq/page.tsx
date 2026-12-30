@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useState, useEffect } from 'react';
+import { sortedSelection } from '@/content/guide-catalog';
 import Link from 'next/link';
 import Image from 'next/image';
 import JsonLd from '@/components/JsonLd';
@@ -43,18 +44,18 @@ const categories = [
   { title: 'General FAQ', icon: <HelpIcon /> },
 ];
 
-const guides = [
-  { category: 'Buying Guide', title: 'How Much Do Custom Channel Letters Cost?', date: 'Sep 7, 2026', image: 'cat-illuminated.jpg' },
-  { category: 'Technical Guide', title: 'Front-Lit vs Halo-Lit Channel Letters', date: 'Sep 7, 2026', image: 'lightbox.jpg' },
-  { category: 'Buying Guide', title: 'How to Choose the Right Sign for Your Business', date: 'Sep 7, 2026', image: 'cat-wayfinding.jpg' },
-  { category: 'Materials', title: '304 Stainless Steel vs Galvanized Steel for Outdoor Signs', date: 'Sep 7, 2026', image: 'cat-metal.jpg' },
-  { category: 'Manufacturing Guide', title: 'How Custom Signage Is Made: 7 Manufacturing Steps', date: 'Jul 22, 2026', image: 'cat-system.jpg' },
-  { category: 'Materials', title: 'How to Choose Materials and Finishes for Illuminated Signage', date: 'Sep 22, 2026', image: 'cat-illuminated.jpg' },
-  { category: 'Procurement', title: 'Low-Bid Signage Tenders: Why the Cheapest Quote Fails at Acceptance', date: 'Sep 23, 2026', image: 'cat-system.jpg' },
-  { category: 'Scenario Planning', title: 'Mall Wayfinding & Directory Signage Systems', date: 'Sep 21, 2026', image: 'projects/dalian-water-plaza-mall-exterior-night.jpg' },
-  { category: 'Scenario Planning', title: 'Industrial Park Signage and Wayfinding Systems', date: 'Sep 21, 2026', image: 'projects/hengli-industrial-park-entrance-image-wall.jpg' },
-  { category: 'Scenario Planning', title: 'Hotel Signage & Guest Wayfinding Systems', date: 'Sep 21, 2026', image: 'hero-wayfinding.jpg' },
-];
+const guides = sortedSelection([
+  { category: 'Buying Guide', title: 'How Much Do Custom Channel Letters Cost?', href: '/guides/how-much-do-custom-channel-letters-cost', image: 'cat-illuminated.jpg' },
+  { category: 'Technical Guide', title: 'Front-Lit vs Halo-Lit Channel Letters', href: '/guides/front-lit-vs-halo-lit-channel-letters', image: 'lightbox.jpg' },
+  { category: 'Buying Guide', title: 'How to Choose the Right Sign for Your Business', href: '/guides/how-to-choose-the-right-sign-for-your-business', image: 'cat-wayfinding.jpg' },
+  { category: 'Materials', title: '304 Stainless Steel vs Galvanized Steel for Outdoor Signs', href: '/guides/304-stainless-steel-vs-galvanized-steel-outdoor-signs', image: 'cat-metal.jpg' },
+  { category: 'Manufacturing Guide', title: 'How Custom Signage Is Made: 7 Manufacturing Steps', href: '/guides/custom-signage-manufacturing-process', image: 'cat-system.jpg' },
+  { category: 'Materials', title: 'How to Choose Materials and Finishes for Illuminated Signage', href: '/guides/signage-material-selection-guide', image: 'cat-illuminated.jpg' },
+  { category: 'Procurement', title: 'Low-Bid Signage Tenders: Why the Cheapest Quote Fails at Acceptance', href: '/guides/signage-procurement-low-bid-pitfalls', image: 'cat-system.jpg' },
+  { category: 'Scenario Planning', title: 'Mall Wayfinding & Directory Signage Systems', href: '/guides/mall-wayfinding-signage', image: 'projects/dalian-water-plaza-mall-exterior-night.jpg' },
+  { category: 'Scenario Planning', title: 'Industrial Park Signage and Wayfinding Systems', href: '/guides/industrial-park-signage', image: 'projects/hengli-industrial-park-entrance-image-wall.jpg' },
+  { category: 'Scenario Planning', title: 'Hotel Signage & Guest Wayfinding Systems', href: '/guides/hotel-signage', image: 'hero-wayfinding.jpg' },
+]);
 
 const faqs = [
   { q: 'Do you offer planning, design and shipping? Is installation included?', a: 'ZYD can provide signage planning and design, production, packing and transport. EXW, FOB, CIF and DDP options are available by quotation. On-site installation is not included; arrange local installation, foundation works, lifting and electrical connection with your project team.' },
@@ -156,23 +157,11 @@ export default function FAQPage() {
             </div>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
-            {guides.map((guide, i) => {
-              const guidePaths = [
-                '/guides/how-much-do-custom-channel-letters-cost',
-                '/guides/front-lit-vs-halo-lit-channel-letters',
-                '/guides/how-to-choose-the-right-sign-for-your-business',
-                '/guides/304-stainless-steel-vs-galvanized-steel-outdoor-signs',
-                '/guides/custom-signage-manufacturing-process',
-                '/guides/signage-material-selection-guide',
-                '/guides/signage-procurement-low-bid-pitfalls',
-                '/guides/mall-wayfinding-signage',
-                '/guides/industrial-park-signage',
-                '/guides/hotel-signage',
-              ];
+            {guides.map((guide) => {
               return (
                 <Link
-                  key={i}
-                  href={guidePaths[i]}
+                  key={guide.href}
+                  href={guide.href}
                   className="reveal group cursor-pointer w-full text-left block"
                 >
                   <div className="bg-slate-100 rounded-[2rem] h-48 mb-6 overflow-hidden relative">
@@ -187,7 +176,7 @@ export default function FAQPage() {
                   </div>
                   <div className="text-[10px] font-black uppercase tracking-widest text-blue-600 mb-3">{guide.category}</div>
                   <h4 className="text-lg font-black text-slate-900 mb-3 leading-tight group-hover:text-blue-600 transition-colors">{guide.title}</h4>
-                  <div className="text-xs text-slate-600 font-bold">{guide.date}</div>
+                  <time dateTime={guide.published} className="text-xs text-slate-600 font-bold">Published {guide.dateLabel}</time>
                 </Link>
               );
             })}

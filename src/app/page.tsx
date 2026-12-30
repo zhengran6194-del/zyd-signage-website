@@ -1,6 +1,7 @@
 'use client';
 
 import React, { useEffect, useRef, useState } from 'react';
+import { guides } from '@/content/guide-catalog';
 import Image from 'next/image';
 import InquiryNextSteps from '@/components/InquiryNextSteps';
 import Link from 'next/link';
@@ -536,40 +537,12 @@ export default function Home() {
               </Link>
             </div>
             <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-x-8 gap-y-12">
-              {[
-                {
-                  tag: 'Buying Guide',
-                  title: 'How Much Do Custom Channel Letters Cost?',
-                  desc: 'The project inputs that shape a channel letter quotation.',
-                  href: '/guides/how-much-do-custom-channel-letters-cost',
-                },
-                {
-                  tag: 'Comparison',
-                  title: 'Front-Lit vs Halo-Lit Channel Letters',
-                  desc: 'Which illumination style suits the wall and the brand.',
-                  href: '/guides/front-lit-vs-halo-lit-channel-letters',
-                },
-                {
-                  tag: 'Buying Guide',
-                  title: 'How to Choose the Right Sign for Your Business',
-                  desc: 'Match the sign format to the site, viewer, and message.',
-                  href: '/guides/how-to-choose-the-right-sign-for-your-business',
-                },
-                {
-                  tag: 'Materials',
-                  title: '304 Stainless Steel vs Galvanized Steel',
-                  desc: 'Material selection logic for outdoor signage.',
-                  href: '/guides/304-stainless-steel-vs-galvanized-steel-outdoor-signs',
-                },
-                {
-                  tag: 'Wayfinding Planning',
-                  title: 'Wayfinding Sign Installation Height',
-                  desc: 'Practical height references for wall, overhead, freestanding, and accessible signs.',
-                  href: '/guides/signage-installation-height',
-                },
-              ].map((g, i) => (
-                <Link href={g.href} key={i} className="reveal group block bg-white border border-slate-100 rounded-xl p-6 shadow-sm hover:shadow-xl transition-all duration-300">
-                  <div className="text-[10px] font-black text-blue-600 uppercase tracking-widest mb-3">{g.tag}</div>
+              {guides.slice(0, 6).map((g) => (
+                <Link href={g.href} key={g.href} className="reveal group block bg-white border border-slate-100 rounded-xl p-6 shadow-sm hover:shadow-xl transition-all duration-300">
+                  <div className="mb-3 flex flex-wrap items-center justify-between gap-x-3 gap-y-1">
+                    <span className="text-[10px] font-black text-blue-600 uppercase tracking-widest">{g.tag}</span>
+                    <time dateTime={g.published} className="text-xs font-medium text-slate-600">Published {g.dateLabel}</time>
+                  </div>
                   <h4 className="font-black text-slate-900 mb-3 uppercase text-xs leading-relaxed">{g.title}</h4>
                   <p className="text-slate-500 text-xs leading-relaxed font-medium mb-4">{g.desc}</p>
                   <span className="text-[10px] font-bold text-slate-600 uppercase tracking-widest group-hover:text-blue-600 transition-colors">Read Guide</span>
