@@ -26,7 +26,8 @@ const lastModifiedByRoute: Record<string, string> = {
   "": "2026-12-15",
   "/products": "2026-12-14",
   "/projects": "2026-10-28",
-  "/guides": "2026-12-15",
+  "/guides": "2026-12-30",
+  "/guides/lobby-signs-materials-sizing-cost": "2026-12-30",
   "/about": "2026-10-29",
   "/contact": "2026-12-14",
   "/faq": "2026-10-29",
@@ -82,7 +83,7 @@ const lastModifiedByRoute: Record<string, string> = {
   "/products/custom-led-neon-sign": "2026-11-28",
   "/products/medical-care-signage": "2026-12-18",
   "/products/3d-signs": "2026-12-03",
-  "/products/metal-acrylic-logo-sign": "2026-12-18",
+  "/products/metal-acrylic-logo-sign": "2026-12-30",
   "/products/outdoor-pylon-monument-sign": "2026-11-06",
   "/products/ultra-slim-led-light-box": "2026-10-29",
   "/products/outdoor-waste-bin": "2026-11-28",
@@ -126,6 +127,7 @@ const englishAndJapanese = (path: string): Record<string, string> => ({
 
 const routes: SitemapRoute[] = [
   { path: "/guides/signage-installation-height", priority: 0.8 },
+  { path: "/guides/lobby-signs-materials-sizing-cost", priority: 0.8 },
   { path: "/videos/factory-tour", priority: 0.7 },
   { path: "", priority: 1.0, languages: homePageLanguages },
   {

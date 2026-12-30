@@ -156,6 +156,7 @@ export default function MetalAcrylicLogoSignPage() {
                 <h2 id="lobby-sign-brief" className="scroll-mt-40 text-2xl font-black text-slate-950">How high should a logo sit above a reception desk?</h2>
                 <p className="mt-4 leading-relaxed text-slate-700">Mark the proposed logo outline on the wall with removable tape. Check it from the entrance and the waiting area. If the desk or monitors hide the bottom of the logo, move the outline up or reduce its size. Record the distance from the finished floor to the bottom edge for your installer.</p>
                 <p className="mt-4 leading-relaxed text-slate-700">Photograph the whole wall with the desk in view, then measure the usable width and height. Mark sockets, joints and other obstructions. Tell us where visitors first see the logo so the mockup reflects the intended viewing position.</p>
+                <Link href="/guides/lobby-signs-materials-sizing-cost" className="mt-5 inline-block font-bold text-blue-800 underline underline-offset-4">Compare lobby sign materials, sizes and costs</Link>
               </div>
               <div>
                 <h3 className="text-xl font-bold text-slate-950">Choose the appearance before approving the quote</h3>
